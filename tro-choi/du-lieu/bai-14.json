@@ -1,0 +1,495 @@
+{
+ "so": 14,
+ "han": "这本书被别人借走了",
+ "sub": "27 từ mới",
+ "pool": [
+  {
+   "h": "图书馆",
+   "p": "túshūguǎn",
+   "v": "thư viện",
+   "hv": "ĐỒ THƯ QUÁN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "词典",
+   "p": "cídiǎn",
+   "v": "từ điển",
+   "hv": "TỪ ĐIỂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "最好",
+   "p": "zuìhǎo",
+   "v": "tốt nhất là, nên",
+   "hv": "TỐI HẢO",
+   "loai": "phó từ"
+  },
+  {
+   "h": "节",
+   "p": "jié",
+   "v": "tiết (học)",
+   "hv": "TIẾT",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "名人",
+   "p": "míngrén",
+   "v": "người nổi tiếng",
+   "hv": "DANH NHÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "故事",
+   "p": "gùshi",
+   "v": "câu chuyện",
+   "hv": "CỐ SỰ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "被",
+   "p": "bèi",
+   "v": "bị (câu bị động)",
+   "hv": "BỊ",
+   "loai": "giới từ"
+  },
+  {
+   "h": "报纸",
+   "p": "bàozhǐ",
+   "v": "tờ báo",
+   "hv": "BÁO CHỈ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "电子书",
+   "p": "diànzǐshū",
+   "v": "sách điện tử",
+   "hv": "ĐIỆN TỬ THƯ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "忘记",
+   "p": "wàngjì",
+   "v": "quên",
+   "hv": "VONG KÝ",
+   "loai": "động từ"
+  },
+  {
+   "h": "然后",
+   "p": "ránhòu",
+   "v": "sau đó",
+   "hv": "NHIÊN HẬU",
+   "loai": "liên từ"
+  },
+  {
+   "h": "女生",
+   "p": "nǚshēng",
+   "v": "nữ sinh, bạn nữ",
+   "hv": "NỮ SINH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "表演",
+   "p": "biǎoyǎn",
+   "v": "biểu diễn",
+   "hv": "BIỂU DIỄN",
+   "loai": "động từ"
+  },
+  {
+   "h": "节目",
+   "p": "jiémù",
+   "v": "tiết mục, chương trình",
+   "hv": "TIẾT MỤC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "怎么办",
+   "p": "zěnme bàn",
+   "v": "làm sao bây giờ",
+   "hv": "CHẨM MA BIỆN",
+   "loai": "cụm cố định"
+  },
+  {
+   "h": "校长",
+   "p": "xiàozhǎng",
+   "v": "hiệu trưởng",
+   "hv": "HIỆU TRƯỞNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "面前",
+   "p": "miànqián",
+   "v": "trước mặt",
+   "hv": "DIỆN TIỀN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "有些",
+   "p": "yǒuxiē",
+   "v": "hơi, có phần",
+   "hv": "HỮU TA",
+   "loai": "phó từ"
+  },
+  {
+   "h": "相信",
+   "p": "xiāngxìn",
+   "v": "tin, tin tưởng",
+   "hv": "TƯƠNG TÍN",
+   "loai": "động từ"
+  },
+  {
+   "h": "新年",
+   "p": "xīnnián",
+   "v": "năm mới",
+   "hv": "TÂN NIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "班级",
+   "p": "bānjí",
+   "v": "lớp (tập thể lớp)",
+   "hv": "BAN CẤP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "跳",
+   "p": "tiào",
+   "v": "nhảy",
+   "hv": "KHIÊU",
+   "loai": "động từ"
+  },
+  {
+   "h": "留学生",
+   "p": "liúxuéshēng",
+   "v": "du học sinh",
+   "hv": "LƯU HỌC SINH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "最后",
+   "p": "zuìhòu",
+   "v": "cuối cùng",
+   "hv": "TỐI HẬU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "一块儿",
+   "p": "yíkuàir",
+   "v": "cùng nhau; cùng một chỗ",
+   "hv": "NHẤT KHỐI NHI",
+   "loai": "phó từ"
+  },
+  {
+   "h": "网站",
+   "p": "wǎngzhàn",
+   "v": "trang web",
+   "hv": "VÕNG TRẠM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "视频",
+   "p": "shìpín",
+   "v": "video",
+   "hv": "THỊ TẦN",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "下午我只有两节课，可以帮你去＿＿还书。",
+   "a": "图书馆",
+   "o": [
+    "相信",
+    "跳",
+    "怎么办"
+   ],
+   "p": "Xiàwǔ wǒ zhǐ yǒu liǎng jié kè, kěyǐ bāng nǐ qù túshūguǎn huán shū.",
+   "v": "Chiều mình chỉ có hai tiết, có thể ra thư viện trả sách giúp cậu."
+  },
+  {
+   "q": "我去图书馆借了一本＿＿。",
+   "a": "词典",
+   "o": [
+    "有些",
+    "一块儿",
+    "然后"
+   ],
+   "p": "Wǒ qù túshūguǎn jiè le yì běn cídiǎn.",
+   "v": "Tôi đến thư viện mượn một cuốn từ điển."
+  },
+  {
+   "q": "我借的这本词典＿＿今天还。",
+   "a": "最好",
+   "o": [
+    "表演",
+    "节目",
+    "忘记"
+   ],
+   "p": "Wǒ jiè de zhè běn cídiǎn zuìhǎo jīntiān huán.",
+   "v": "Cuốn từ điển mình mượn tốt nhất phải trả trong hôm nay."
+  },
+  {
+   "q": "下午我只有两＿＿课，可以帮你去图书馆还书。",
+   "a": "节",
+   "o": [
+    "相信",
+    "跳",
+    "怎么办"
+   ],
+   "p": "Xiàwǔ wǒ zhǐ yǒu liǎng jié kè, kěyǐ bāng nǐ qù túshūguǎn huán shū.",
+   "v": "Chiều mình chỉ có hai tiết, có thể ra thư viện trả sách giúp cậu."
+  },
+  {
+   "q": "《＿＿的故事》？我有这本书。",
+   "a": "名人",
+   "o": [
+    "一块儿",
+    "忘记",
+    "怎么办"
+   ],
+   "p": "《Míngrén de Gùshi》? Wǒ yǒu zhè běn shū.",
+   "v": "“Chuyện về những người nổi tiếng” à? Mình có cuốn này."
+  },
+  {
+   "q": "小时候妈妈每天晚上给我讲＿＿。",
+   "a": "故事",
+   "o": [
+    "节",
+    "忘记",
+    "相信"
+   ],
+   "p": "Xiǎo shíhou māma měi tiān wǎnshang gěi wǒ jiǎng gùshi.",
+   "v": "Hồi nhỏ tối nào mẹ cũng kể chuyện cho tôi nghe."
+  },
+  {
+   "q": "我去了好几次图书馆，这本书都＿＿别人借走了。",
+   "a": "被",
+   "o": [
+    "电子书",
+    "表演",
+    "面前"
+   ],
+   "p": "Wǒ qù le hǎo jǐ cì túshūguǎn, zhè běn shū dōu bèi biérén jiè zǒu le.",
+   "v": "Mình đến thư viện mấy lần rồi, lần nào cuốn này cũng bị người khác mượn mất."
+  },
+  {
+   "q": "我想去图书馆看看中文＿＿。",
+   "a": "报纸",
+   "o": [
+    "最好",
+    "有些",
+    "一块儿"
+   ],
+   "p": "Wǒ xiǎng qù túshūguǎn kànkan Zhōngwén bàozhǐ.",
+   "v": "Mình muốn đến thư viện đọc báo tiếng Trung."
+  },
+  {
+   "q": "进不去图书馆也没关系，上网看看有没有＿＿。",
+   "a": "电子书",
+   "o": [
+    "节",
+    "然后",
+    "相信"
+   ],
+   "p": "Jìn bu qù túshūguǎn yě méi guānxi, shàngwǎng kànkan yǒu méiyǒu diànzǐshū.",
+   "v": "Không vào được thư viện cũng không sao, lên mạng xem có sách điện tử không."
+  },
+  {
+   "q": "我＿＿了，可能被我放在家里了。",
+   "a": "忘记",
+   "o": [
+    "有些",
+    "最后",
+    "故事"
+   ],
+   "p": "Wǒ wàngjì le, kěnéng bèi wǒ fàng zài jiā li le.",
+   "v": "Mình quên rồi, chắc là để ở nhà rồi."
+  },
+  {
+   "q": "我先去超市，＿＿回家做饭。",
+   "a": "然后",
+   "o": [
+    "面前",
+    "电子书",
+    "图书馆"
+   ],
+   "p": "Wǒ xiān qù chāoshì, ránhòu huí jiā zuò fàn.",
+   "v": "Tôi đi siêu thị trước, rồi về nhà nấu cơm."
+  },
+  {
+   "q": "我和几个＿＿要表演一个节目。",
+   "a": "女生",
+   "o": [
+    "然后",
+    "怎么办",
+    "忘记"
+   ],
+   "p": "Wǒ hé jǐ ge nǚshēng yào biǎoyǎn yí ge jiémù.",
+   "v": "Mình với mấy bạn nữ sẽ diễn một tiết mục."
+  },
+  {
+   "q": "我和几个女生要＿＿一个节目。",
+   "a": "表演",
+   "o": [
+    "然后",
+    "怎么办",
+    "新年"
+   ],
+   "p": "Wǒ hé jǐ ge nǚshēng yào biǎoyǎn yí ge jiémù.",
+   "v": "Mình với mấy bạn nữ sẽ diễn một tiết mục."
+  },
+  {
+   "q": "每个班级的同学都表演＿＿了。",
+   "a": "节目",
+   "o": [
+    "一块儿",
+    "最好",
+    "忘记"
+   ],
+   "p": "Měi ge bānjí de tóngxué dōu biǎoyǎn jiémù le.",
+   "v": "Lớp nào cũng có tiết mục biểu diễn."
+  },
+  {
+   "q": "我想唱中文歌，但是还没找到人一起表演，不知道＿＿。",
+   "a": "怎么办",
+   "o": [
+    "词典",
+    "新年",
+    "最好"
+   ],
+   "p": "Wǒ xiǎng chàng Zhōngwén gē, dànshì hái méi zhǎodào rén yìqǐ biǎoyǎn, bù zhīdào zěnme bàn.",
+   "v": "Mình muốn hát bài tiếng Trung, nhưng chưa tìm được ai diễn cùng, không biết làm sao."
+  },
+  {
+   "q": "一想到要在＿＿、老师和那么多同学面前表演，我就有些紧张。",
+   "a": "校长",
+   "o": [
+    "一块儿",
+    "跳",
+    "怎么办"
+   ],
+   "p": "Yì xiǎngdào yào zài xiàozhǎng, lǎoshī hé nàme duō tóngxué miànqián biǎoyǎn, wǒ jiù yǒuxiē jǐnzhāng.",
+   "v": "Cứ nghĩ đến phải diễn trước mặt thầy hiệu trưởng, thầy cô với bao nhiêu bạn, mình lại thấy hơi run."
+  },
+  {
+   "q": "一想到要在校长、老师和那么多同学＿＿表演，我就有些紧张。",
+   "a": "面前",
+   "o": [
+    "一块儿",
+    "跳",
+    "怎么办"
+   ],
+   "p": "Yì xiǎngdào yào zài xiàozhǎng, lǎoshī hé nàme duō tóngxué miànqián biǎoyǎn, wǒ jiù yǒuxiē jǐnzhāng.",
+   "v": "Cứ nghĩ đến phải diễn trước mặt thầy hiệu trưởng, thầy cô với bao nhiêu bạn, mình lại thấy hơi run."
+  },
+  {
+   "q": "一想到要在校长、老师和那么多同学面前表演，我就＿＿紧张。",
+   "a": "有些",
+   "o": [
+    "视频",
+    "名人",
+    "电子书"
+   ],
+   "p": "Yì xiǎngdào yào zài xiàozhǎng, lǎoshī hé nàme duō tóngxué miànqián biǎoyǎn, wǒ jiù yǒuxiē jǐnzhāng.",
+   "v": "Cứ nghĩ đến phải diễn trước mặt thầy hiệu trưởng, thầy cô với bao nhiêu bạn, mình lại thấy hơi run."
+  },
+  {
+   "q": "紧张什么啊，我们都喜欢听你唱歌，你要＿＿自己。",
+   "a": "相信",
+   "o": [
+    "新年",
+    "节",
+    "一块儿"
+   ],
+   "p": "Jǐnzhāng shénme a, wǒmen dōu xǐhuan tīng nǐ chànggē, nǐ yào xiāngxìn zìjǐ.",
+   "v": "Run gì mà run, tụi mình đều thích nghe cậu hát, cậu phải tin vào bản thân chứ."
+  },
+  {
+   "q": "昨天是我们学校的＿＿晚会，每个班级的同学都表演节目了。",
+   "a": "新年",
+   "o": [
+    "忘记",
+    "跳",
+    "然后"
+   ],
+   "p": "Zuótiān shì wǒmen xuéxiào de xīnnián wǎnhuì, měi ge bānjí de tóngxué dōu biǎoyǎn jiémù le.",
+   "v": "Hôm qua là đêm văn nghệ mừng năm mới của trường mình, lớp nào cũng có tiết mục."
+  },
+  {
+   "q": "每个＿＿的同学都表演节目了。",
+   "a": "班级",
+   "o": [
+    "一块儿",
+    "最好",
+    "忘记"
+   ],
+   "p": "Měi ge bānjí de tóngxué dōu biǎoyǎn jiémù le.",
+   "v": "Lớp nào cũng có tiết mục biểu diễn."
+  },
+  {
+   "q": "我一个晚上跟大家一起又唱又＿＿，开心极了。",
+   "a": "跳",
+   "o": [
+    "被",
+    "报纸",
+    "最后"
+   ],
+   "p": "Wǒ yí ge wǎnshang gēn dàjiā yìqǐ yòu chàng yòu tiào, kāixīn jí le.",
+   "v": "Cả buổi tối mình vừa hát vừa nhảy với mọi người, vui hết sức."
+  },
+  {
+   "q": "我最喜欢的节目是＿＿们跳舞。",
+   "a": "留学生",
+   "o": [
+    "一块儿",
+    "相信",
+    "忘记"
+   ],
+   "p": "Wǒ zuì xǐhuan de jiémù shì liúxuéshēngmen tiàowǔ.",
+   "v": "Tiết mục mình thích nhất là màn nhảy của du học sinh."
+  },
+  {
+   "q": "明天是＿＿一天，你一定要带去图书馆。",
+   "a": "最后",
+   "o": [
+    "被",
+    "跳",
+    "一块儿"
+   ],
+   "p": "Míngtiān shì zuìhòu yì tiān, nǐ yídìng yào dài qù túshūguǎn.",
+   "v": "Mai là ngày cuối rồi, cậu nhất định phải mang đến thư viện."
+  },
+  {
+   "q": "最后老师和校长也被叫起来＿＿跳。",
+   "a": "一块儿",
+   "o": [
+    "网站",
+    "班级",
+    "留学生"
+   ],
+   "p": "Zuìhòu lǎoshī hé xiàozhǎng yě bèi jiào qǐlai yíkuàir tiào.",
+   "v": "Cuối cùng thầy cô với thầy hiệu trưởng cũng bị kéo lên nhảy cùng."
+  },
+  {
+   "q": "过几天学校的＿＿上会有晚会的视频。",
+   "a": "网站",
+   "o": [
+    "有些",
+    "节",
+    "被"
+   ],
+   "p": "Guò jǐ tiān xuéxiào de wǎngzhàn shang huì yǒu wǎnhuì de shìpín.",
+   "v": "Mấy hôm nữa trang web của trường sẽ có video đêm văn nghệ."
+  },
+  {
+   "q": "过几天学校的网站上会有晚会的＿＿，我打算再看一遍。",
+   "a": "视频",
+   "o": [
+    "忘记",
+    "一块儿",
+    "最好"
+   ],
+   "p": "Guò jǐ tiān xuéxiào de wǎngzhàn shang huì yǒu wǎnhuì de shìpín, wǒ dǎsuàn zài kàn yí biàn.",
+   "v": "Mấy hôm nữa trang web của trường sẽ có video đêm văn nghệ, mình định xem lại lần nữa."
+  }
+ ]
+}

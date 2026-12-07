@@ -1,0 +1,495 @@
+{
+ "so": 4,
+ "han": "这家宾馆跟别的都不一样",
+ "sub": "27 từ mới",
+ "pool": [
+  {
+   "h": "假期",
+   "p": "jiàqī",
+   "v": "kỳ nghỉ",
+   "hv": "GIẢ KỲ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "海",
+   "p": "hǎi",
+   "v": "biển",
+   "hv": "HẢI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "草原",
+   "p": "cǎoyuán",
+   "v": "thảo nguyên, đồng cỏ",
+   "hv": "THẢO NGUYÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "主意",
+   "p": "zhǔyi",
+   "v": "ý kiến, sáng kiến",
+   "hv": "CHỦ Ý",
+   "loai": "danh từ"
+  },
+  {
+   "h": "马",
+   "p": "mǎ",
+   "v": "ngựa",
+   "hv": "MÃ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "骑",
+   "p": "qí",
+   "v": "cưỡi, đi (xe)",
+   "hv": "KỴ",
+   "loai": "động từ"
+  },
+  {
+   "h": "羊",
+   "p": "yáng",
+   "v": "cừu, dê",
+   "hv": "DƯƠNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "月亮",
+   "p": "yuèliang",
+   "v": "mặt trăng",
+   "hv": "NGUYỆT LƯỢNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "一定",
+   "p": "yídìng",
+   "v": "chắc chắn, nhất định",
+   "hv": "NHẤT ĐỊNH",
+   "loai": "phó từ"
+  },
+  {
+   "h": "刻",
+   "p": "kè",
+   "v": "15 phút (một khắc)",
+   "hv": "KHẮC",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "起飞",
+   "p": "qǐfēi",
+   "v": "cất cánh",
+   "hv": "KHỞI PHI",
+   "loai": "động từ"
+  },
+  {
+   "h": "宾馆",
+   "p": "bīnguǎn",
+   "v": "khách sạn",
+   "hv": "TÂN QUÁN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "别的",
+   "p": "biéde",
+   "v": "khác, cái khác",
+   "hv": "BIỆT ĐÍCH",
+   "loai": "đại từ"
+  },
+  {
+   "h": "一样",
+   "p": "yíyàng",
+   "v": "giống nhau",
+   "hv": "NHẤT DẠNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "特别",
+   "p": "tèbié",
+   "v": "đặc biệt; rất",
+   "hv": "ĐẶC BIỆT",
+   "loai": "phó từ"
+  },
+  {
+   "h": "牛",
+   "p": "niú",
+   "v": "bò, trâu",
+   "hv": "NGƯU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "相机",
+   "p": "xiàngjī",
+   "v": "máy ảnh",
+   "hv": "TƯỚNG CƠ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "欢迎",
+   "p": "huānyíng",
+   "v": "chào mừng, hoan nghênh",
+   "hv": "HOAN NGHÊNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "司机",
+   "p": "sījī",
+   "v": "tài xế",
+   "hv": "TƯ CƠ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "晚点",
+   "p": "wǎndiǎn",
+   "v": "(tàu, máy bay) trễ giờ",
+   "hv": "VÃN ĐIỂM",
+   "loai": "động từ"
+  },
+  {
+   "h": "久",
+   "p": "jiǔ",
+   "v": "lâu",
+   "hv": "CỬU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "先",
+   "p": "xiān",
+   "v": "trước (tiên)",
+   "hv": "TIÊN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "除了",
+   "p": "chúle",
+   "v": "ngoài… ra; trừ…",
+   "hv": "TRỪ LIỄU",
+   "loai": "giới từ"
+  },
+  {
+   "h": "以外",
+   "p": "yǐwài",
+   "v": "ngoài ra",
+   "hv": "DĨ NGOẠI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "一直",
+   "p": "yìzhí",
+   "v": "suốt, liên tục",
+   "hv": "NHẤT TRỰC",
+   "loai": "phó từ"
+  },
+  {
+   "h": "干净",
+   "p": "gānjìng",
+   "v": "sạch sẽ",
+   "hv": "CAN TỊNH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "满意",
+   "p": "mǎnyì",
+   "v": "hài lòng",
+   "hv": "MÃN Ý",
+   "loai": "động từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "这个＿＿咱们去哪儿玩玩吧。",
+   "a": "假期",
+   "o": [
+    "起飞",
+    "骑",
+    "满意"
+   ],
+   "p": "Zhège jiàqī zánmen qù nǎr wánwan ba.",
+   "v": "Kỳ nghỉ này mình đi đâu chơi đi."
+  },
+  {
+   "q": "咱们去＿＿边玩吧。",
+   "a": "海",
+   "o": [
+    "干净",
+    "除了",
+    "一直"
+   ],
+   "p": "Zánmen qù hǎibiān wán ba.",
+   "v": "Mình đi biển chơi đi."
+  },
+  {
+   "q": "在＿＿上骑马、吃羊肉、看月亮，一定很有意思。",
+   "a": "草原",
+   "o": [
+    "一直",
+    "满意",
+    "先"
+   ],
+   "p": "Zài cǎoyuán shang qí mǎ, chī yángròu, kàn yuèliang, yídìng hěn yǒu yìsi.",
+   "v": "Lên thảo nguyên cưỡi ngựa, ăn thịt cừu, ngắm trăng, chắc chắn vui lắm."
+  },
+  {
+   "q": "好＿＿，给她打个电话吧。",
+   "a": "主意",
+   "o": [
+    "久",
+    "起飞",
+    "满意"
+   ],
+   "p": "Hǎo zhǔyi, gěi tā dǎ ge diànhuà ba.",
+   "v": "Ý hay. Gọi điện cho chị ấy đi."
+  },
+  {
+   "q": "这个主意好！我好久没骑＿＿了。",
+   "a": "马",
+   "o": [
+    "满意",
+    "一定",
+    "一样"
+   ],
+   "p": "Zhège zhǔyi hǎo! Wǒ hǎojiǔ méi qí mǎ le.",
+   "v": "Ý hay đấy! Lâu lắm rồi tớ chưa cưỡi ngựa."
+  },
+  {
+   "q": "我好久没＿＿马了。",
+   "a": "骑",
+   "o": [
+    "特别",
+    "别的",
+    "干净"
+   ],
+   "p": "Wǒ hǎojiǔ méi qí mǎ le.",
+   "v": "Lâu lắm rồi tớ chưa cưỡi ngựa."
+  },
+  {
+   "q": "在草原上骑马、吃＿＿肉、看月亮，一定很有意思。",
+   "a": "羊",
+   "o": [
+    "一直",
+    "满意",
+    "先"
+   ],
+   "p": "Zài cǎoyuán shang qí mǎ, chī yángròu, kàn yuèliang, yídìng hěn yǒu yìsi.",
+   "v": "Lên thảo nguyên cưỡi ngựa, ăn thịt cừu, ngắm trăng, chắc chắn vui lắm."
+  },
+  {
+   "q": "在草原上骑马、吃羊肉、看＿＿，一定很有意思。",
+   "a": "月亮",
+   "o": [
+    "一直",
+    "满意",
+    "先"
+   ],
+   "p": "Zài cǎoyuán shang qí mǎ, chī yángròu, kàn yuèliang, yídìng hěn yǒu yìsi.",
+   "v": "Lên thảo nguyên cưỡi ngựa, ăn thịt cừu, ngắm trăng, chắc chắn vui lắm."
+  },
+  {
+   "q": "在草原上骑马、吃羊肉、看月亮，＿＿很有意思。",
+   "a": "一定",
+   "o": [
+    "司机",
+    "以外",
+    "宾馆"
+   ],
+   "p": "Zài cǎoyuán shang qí mǎ, chī yángròu, kàn yuèliang, yídìng hěn yǒu yìsi.",
+   "v": "Lên thảo nguyên cưỡi ngựa, ăn thịt cừu, ngắm trăng, chắc chắn vui lắm."
+  },
+  {
+   "q": "星期六上午十点一＿＿起飞。",
+   "a": "刻",
+   "o": [
+    "久",
+    "主意",
+    "骑"
+   ],
+   "p": "Xīngqīliù shàngwǔ shí diǎn yí kè qǐfēi.",
+   "v": "Sáng thứ Bảy, 10 giờ 15 cất cánh."
+  },
+  {
+   "q": "星期六上午十点一刻＿＿。",
+   "a": "起飞",
+   "o": [
+    "久",
+    "主意",
+    "月亮"
+   ],
+   "p": "Xīngqīliù shàngwǔ shí diǎn yí kè qǐfēi.",
+   "v": "Sáng thứ Bảy, 10 giờ 15 cất cánh."
+  },
+  {
+   "q": "这家＿＿很特别，跟别的都不一样。",
+   "a": "宾馆",
+   "o": [
+    "起飞",
+    "久",
+    "满意"
+   ],
+   "p": "Zhè jiā bīnguǎn hěn tèbié, gēn biéde dōu bù yíyàng.",
+   "v": "Khách sạn này đặc biệt lắm, chẳng giống chỗ nào."
+  },
+  {
+   "q": "除了这个行李箱以外，还有＿＿东西吗？",
+   "a": "别的",
+   "o": [
+    "久",
+    "晚点",
+    "月亮"
+   ],
+   "p": "Chúle zhège xínglixiāng yǐwài, hái yǒu biéde dōngxi ma?",
+   "v": "Ngoài cái vali này ra, còn đồ gì khác không?"
+  },
+  {
+   "q": "这家宾馆很特别，跟别的都不＿＿。",
+   "a": "一样",
+   "o": [
+    "以外",
+    "起飞",
+    "司机"
+   ],
+   "p": "Zhè jiā bīnguǎn hěn tèbié, gēn biéde dōu bù yíyàng.",
+   "v": "Khách sạn này đặc biệt lắm, chẳng giống chỗ nào."
+  },
+  {
+   "q": "这家宾馆很＿＿，跟别的都不一样。",
+   "a": "特别",
+   "o": [
+    "以外",
+    "起飞",
+    "司机"
+   ],
+   "p": "Zhè jiā bīnguǎn hěn tèbié, gēn biéde dōu bù yíyàng.",
+   "v": "Khách sạn này đặc biệt lắm, chẳng giống chỗ nào."
+  },
+  {
+   "q": "一出门就能看见＿＿和羊！",
+   "a": "牛",
+   "o": [
+    "别的",
+    "满意",
+    "干净"
+   ],
+   "p": "Yì chūmén jiù néng kànjiàn niú hé yáng!",
+   "v": "Bước ra cửa là thấy bò với cừu luôn!"
+  },
+  {
+   "q": "别忘了拿上新买的＿＿。",
+   "a": "相机",
+   "o": [
+    "先",
+    "特别",
+    "晚点"
+   ],
+   "p": "Bié wàng le ná shàng xīn mǎi de xiàngjī.",
+   "v": "Đừng quên cầm cái máy ảnh mới mua."
+  },
+  {
+   "q": "＿＿你们！我是你们的司机，我姓李。",
+   "a": "欢迎",
+   "o": [
+    "牛",
+    "相机",
+    "久"
+   ],
+   "p": "Huānyíng nǐmen! Wǒ shì nǐmen de sījī, wǒ xìng Lǐ.",
+   "v": "Chào mừng hai bạn! Tôi là tài xế của hai bạn, tôi họ Lý."
+  },
+  {
+   "q": "他是出租车＿＿。",
+   "a": "司机",
+   "o": [
+    "欢迎",
+    "骑",
+    "一定"
+   ],
+   "p": "Tā shì chūzūchē sījī.",
+   "v": "Bố tôi là tài xế taxi."
+  },
+  {
+   "q": "不好意思，飞机＿＿了，让您久等了。",
+   "a": "晚点",
+   "o": [
+    "司机",
+    "海",
+    "干净"
+   ],
+   "p": "Bù hǎoyìsi, fēijī wǎndiǎn le, ràng nín jiǔ děng le.",
+   "v": "Xin lỗi anh, máy bay trễ giờ, để anh đợi lâu quá."
+  },
+  {
+   "q": "不好意思，飞机晚点了，让您＿＿等了。",
+   "a": "久",
+   "o": [
+    "司机",
+    "海",
+    "别的"
+   ],
+   "p": "Bù hǎoyìsi, fēijī wǎndiǎn le, ràng nín jiǔ děng le.",
+   "v": "Xin lỗi anh, máy bay trễ giờ, để anh đợi lâu quá."
+  },
+  {
+   "q": "两位到了可以＿＿休息休息，晚饭的时候我叫你们。",
+   "a": "先",
+   "o": [
+    "别的",
+    "干净",
+    "相机"
+   ],
+   "p": "Liǎng wèi dào le kěyǐ xiān xiūxi xiūxi, wǎnfàn de shíhou wǒ jiào nǐmen.",
+   "v": "Hai bạn tới nơi cứ nghỉ ngơi trước, tới giờ ăn tối tôi gọi."
+  },
+  {
+   "q": "＿＿这个行李箱以外，还有别的东西吗？",
+   "a": "除了",
+   "o": [
+    "久",
+    "晚点",
+    "月亮"
+   ],
+   "p": "Chúle zhège xínglixiāng yǐwài, hái yǒu biéde dōngxi ma?",
+   "v": "Ngoài cái vali này ra, còn đồ gì khác không?"
+  },
+  {
+   "q": "除了这个行李箱＿＿，还有别的东西吗？",
+   "a": "以外",
+   "o": [
+    "久",
+    "晚点",
+    "起飞"
+   ],
+   "p": "Chúle zhège xínglixiāng yǐwài, hái yǒu biéde dōngxi ma?",
+   "v": "Ngoài cái vali này ra, còn đồ gì khác không?"
+  },
+  {
+   "q": "司机小李＿＿在机场等我们，一点儿也没着急。",
+   "a": "一直",
+   "o": [
+    "马",
+    "主意",
+    "除了"
+   ],
+   "p": "Sījī Xiǎo Lǐ yìzhí zài jīchǎng děng wǒmen, yìdiǎnr yě méi zháojí.",
+   "v": "Tài xế Tiểu Lý đợi bọn mình ở sân bay suốt, chẳng sốt ruột chút nào."
+  },
+  {
+   "q": "宾馆的房间跟我想的一样漂亮，又大又＿＿，我非常满意。",
+   "a": "干净",
+   "o": [
+    "马",
+    "先",
+    "起飞"
+   ],
+   "p": "Bīnguǎn de fángjiān gēn wǒ xiǎng de yíyàng piàoliang, yòu dà yòu gānjìng, wǒ fēicháng mǎnyì.",
+   "v": "Phòng khách sạn đẹp đúng như mình tưởng, vừa rộng vừa sạch, mình rất hài lòng."
+  },
+  {
+   "q": "宾馆的房间又大又干净，我非常＿＿。",
+   "a": "满意",
+   "o": [
+    "一直",
+    "特别",
+    "一定"
+   ],
+   "p": "Bīnguǎn de fángjiān yòu dà yòu gānjìng, wǒ fēicháng mǎnyì.",
+   "v": "Phòng khách sạn vừa rộng vừa sạch, mình rất hài lòng."
+  }
+ ]
+}

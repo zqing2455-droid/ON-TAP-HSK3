@@ -1,0 +1,484 @@
+{
+ "so": 6,
+ "han": "高铁上还可以点外卖",
+ "sub": "26 từ mới + 1 danh từ riêng",
+ "pool": [
+  {
+   "h": "该",
+   "p": "gāi",
+   "v": "nên, phải (tới lúc)",
+   "hv": "CAI",
+   "loai": "trợ động từ"
+  },
+  {
+   "h": "打算",
+   "p": "dǎsuàn",
+   "v": "định, dự định; kế hoạch",
+   "hv": "ĐẢ TOÁN",
+   "loai": "động từ"
+  },
+  {
+   "h": "高铁",
+   "p": "gāotiě",
+   "v": "tàu cao tốc",
+   "hv": "CAO THIẾT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "行",
+   "p": "xíng",
+   "v": "được, ổn",
+   "hv": "HÀNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "路口",
+   "p": "lùkǒu",
+   "v": "ngã tư, giao lộ",
+   "hv": "LỘ KHẨU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "红绿灯",
+   "p": "hóng-lǜdēng",
+   "v": "đèn giao thông",
+   "hv": "HỒNG LỤC ĐĂNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "小心",
+   "p": "xiǎoxīn",
+   "v": "cẩn thận",
+   "hv": "TIỂU TÂM",
+   "loai": "động từ"
+  },
+  {
+   "h": "迟到",
+   "p": "chídào",
+   "v": "đến muộn",
+   "hv": "TRÌ ĐÁO",
+   "loai": "động từ"
+  },
+  {
+   "h": "急",
+   "p": "jí",
+   "v": "vội, gấp",
+   "hv": "CẤP",
+   "loai": "tính từ"
+  },
+  {
+   "h": "后来",
+   "p": "hòulái",
+   "v": "sau đó (quá khứ)",
+   "hv": "HẬU LAI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "以前",
+   "p": "yǐqián",
+   "v": "trước (đây)",
+   "hv": "DĨ TIỀN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "如果",
+   "p": "rúguǒ",
+   "v": "nếu",
+   "hv": "NHƯ QUẢ",
+   "loai": "liên từ"
+  },
+  {
+   "h": "耳机",
+   "p": "ěrjī",
+   "v": "tai nghe",
+   "hv": "NHĨ CƠ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "充电宝",
+   "p": "chōngdiànbǎo",
+   "v": "sạc dự phòng",
+   "hv": "SUNG ĐIỆN BẢO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "常用",
+   "p": "cháng yòng",
+   "v": "hay dùng",
+   "hv": "THƯỜNG DỤNG",
+   "loai": "cụm cố định"
+  },
+  {
+   "h": "越",
+   "p": "yuè",
+   "v": "càng",
+   "hv": "VIỆT",
+   "loai": "phó từ"
+  },
+  {
+   "h": "分开",
+   "p": "fēnkāi",
+   "v": "tách ra, chia ra",
+   "hv": "PHÂN KHAI",
+   "loai": "động từ"
+  },
+  {
+   "h": "检查",
+   "p": "jiǎnchá",
+   "v": "kiểm tra",
+   "hv": "KIỂM TRA",
+   "loai": "động từ"
+  },
+  {
+   "h": "刷",
+   "p": "shuā",
+   "v": "quẹt, quét (thẻ, mã)",
+   "hv": "LOÁT",
+   "loai": "động từ"
+  },
+  {
+   "h": "检票",
+   "p": "jiǎnpiào",
+   "v": "soát vé",
+   "hv": "KIỂM PHIẾU",
+   "loai": "động từ"
+  },
+  {
+   "h": "电梯",
+   "p": "diàntī",
+   "v": "thang máy, thang cuốn",
+   "hv": "ĐIỆN THÊ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "放假",
+   "p": "fàngjià",
+   "v": "được nghỉ",
+   "hv": "PHÓNG GIẢ",
+   "loai": "động từ"
+  },
+  {
+   "h": "沙发",
+   "p": "shāfā",
+   "v": "ghế sofa",
+   "hv": "SA PHÁT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "安静",
+   "p": "ānjìng",
+   "v": "yên tĩnh",
+   "hv": "AN TĨNH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "选择",
+   "p": "xuǎnzé",
+   "v": "chọn, lựa chọn",
+   "hv": "TUYỂN TRẠCH",
+   "loai": "động từ"
+  },
+  {
+   "h": "必须",
+   "p": "bìxū",
+   "v": "phải, bắt buộc",
+   "hv": "TẤT TU",
+   "loai": "phó từ"
+  },
+  {
+   "h": "北京南站",
+   "p": "Běijīng Nán Zhàn",
+   "v": "ga Nam Bắc Kinh",
+   "hv": "BẮC KINH NAM TRẠM",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "家月，咱们＿＿买去上海的票了。",
+   "a": "该",
+   "o": [
+    "北京南站",
+    "放假",
+    "选择"
+   ],
+   "p": "Jiāyuè, zánmen gāi mǎi qù Shànghǎi de piào le.",
+   "v": "Gia Nguyệt, tới lúc mình mua vé đi Thượng Hải rồi đấy."
+  },
+  {
+   "q": "你＿＿怎么去上海？",
+   "a": "打算",
+   "o": [
+    "该",
+    "越",
+    "沙发"
+   ],
+   "p": "Nǐ dǎsuàn zěnme qù Shànghǎi?",
+   "v": "Cậu định đi Thượng Hải bằng gì?"
+  },
+  {
+   "q": "过了前面的路口就到＿＿站了。",
+   "a": "高铁",
+   "o": [
+    "迟到",
+    "小心",
+    "打算"
+   ],
+   "p": "Guò le qiánmiàn de lùkǒu jiù dào gāotiězhàn le.",
+   "v": "Qua ngã tư phía trước là tới ga tàu cao tốc rồi."
+  },
+  {
+   "q": "＿＿！怎么买高铁票？",
+   "a": "行",
+   "o": [
+    "北京南站",
+    "路口",
+    "该"
+   ],
+   "p": "Xíng! Zěnme mǎi gāotiě piào?",
+   "v": "Ok! Mua vé tàu cao tốc thế nào?"
+  },
+  {
+   "q": "过了前面的＿＿就到高铁站了。",
+   "a": "路口",
+   "o": [
+    "迟到",
+    "小心",
+    "打算"
+   ],
+   "p": "Guò le qiánmiàn de lùkǒu jiù dào gāotiězhàn le.",
+   "v": "Qua ngã tư phía trước là tới ga tàu cao tốc rồi."
+  },
+  {
+   "q": "我发现这条路车多，＿＿也多。",
+   "a": "红绿灯",
+   "o": [
+    "越",
+    "该",
+    "急"
+   ],
+   "p": "Wǒ fāxiàn zhè tiáo lù chē duō, hóng-lǜdēng yě duō.",
+   "v": "Em thấy đường này vừa đông xe, đèn đỏ cũng nhiều."
+  },
+  {
+   "q": "这条路车很多，您＿＿点儿。",
+   "a": "小心",
+   "o": [
+    "后来",
+    "越",
+    "高铁"
+   ],
+   "p": "Zhè tiáo lù chē hěn duō, nín xiǎoxīn diǎnr.",
+   "v": "Đường này đông xe, anh cẩn thận nhé."
+  },
+  {
+   "q": "好，你们还有一个小时，应该不会＿＿的。",
+   "a": "迟到",
+   "o": [
+    "常用",
+    "北京南站",
+    "电梯"
+   ],
+   "p": "Hǎo, nǐmen hái yǒu yí ge xiǎoshí, yīnggāi bú huì chídào de.",
+   "v": "Ừ, hai đứa còn một tiếng nữa, chắc không trễ đâu."
+  },
+  {
+   "q": "别＿＿，现在八点半，还早呢。",
+   "a": "急",
+   "o": [
+    "检票",
+    "放假",
+    "如果"
+   ],
+   "p": "Bié jí, xiànzài bā diǎn bàn, hái zǎo ne.",
+   "v": "Đừng vội, giờ mới tám rưỡi, còn sớm mà."
+  },
+  {
+   "q": "这条路我走过一次，＿＿再也不走了。",
+   "a": "后来",
+   "o": [
+    "该",
+    "急",
+    "必须"
+   ],
+   "p": "Zhè tiáo lù wǒ zǒu guo yí cì, hòulái zài yě bù zǒu le.",
+   "v": "Đường này anh đi một lần rồi, sau đó không bao giờ đi nữa."
+  },
+  {
+   "q": "如果没走错，二十分钟＿＿就到了。",
+   "a": "以前",
+   "o": [
+    "急",
+    "分开",
+    "必须"
+   ],
+   "p": "Rúguǒ méi zǒu cuò, èrshí fēnzhōng yǐqián jiù dào le.",
+   "v": "Nếu không đi nhầm thì hai mươi phút trước đã tới rồi."
+  },
+  {
+   "q": "＿＿有时间，我就去上海玩几天。",
+   "a": "如果",
+   "o": [
+    "分开",
+    "越",
+    "急"
+   ],
+   "p": "Rúguǒ yǒu shíjiān, wǒ jiù qù Shànghǎi wán jǐ tiān.",
+   "v": "Nếu có thời gian, tôi sẽ đi Thượng Hải chơi mấy ngày."
+  },
+  {
+   "q": "李文，我的＿＿没电了，你有充电宝吗？",
+   "a": "耳机",
+   "o": [
+    "越",
+    "打算",
+    "检票"
+   ],
+   "p": "Lǐ Wén, wǒ de ěrjī méi diàn le, nǐ yǒu chōngdiànbǎo ma?",
+   "v": "Lý Văn, tai nghe tớ hết pin rồi, cậu có sạc dự phòng không?"
+  },
+  {
+   "q": "李文，我的耳机没电了，你有＿＿吗？",
+   "a": "充电宝",
+   "o": [
+    "越",
+    "打算",
+    "检票"
+   ],
+   "p": "Lǐ Wén, wǒ de ěrjī méi diàn le, nǐ yǒu chōngdiànbǎo ma?",
+   "v": "Lý Văn, tai nghe tớ hết pin rồi, cậu có sạc dự phòng không?"
+  },
+  {
+   "q": "这些＿＿的东西我都放在包里了。",
+   "a": "常用",
+   "o": [
+    "该",
+    "电梯",
+    "如果"
+   ],
+   "p": "Zhèxiē cháng yòng de dōngxi wǒ dōu fàng zài bāo lǐ le.",
+   "v": "Mấy đồ hay dùng tớ để hết trong túi."
+  },
+  {
+   "q": "咱们一起走，别＿＿。",
+   "a": "分开",
+   "o": [
+    "电梯",
+    "路口",
+    "耳机"
+   ],
+   "p": "Zánmen yìqǐ zǒu, bié fēnkāi.",
+   "v": "Mình đi cùng nhau, đừng tách ra."
+  },
+  {
+   "q": "好，你＿＿一下，高铁票都拿好了吗？",
+   "a": "检查",
+   "o": [
+    "必须",
+    "电梯",
+    "越"
+   ],
+   "p": "Hǎo, nǐ jiǎnchá yíxià, gāotiě piào dōu ná hǎo le ma?",
+   "v": "Ừ, cậu kiểm tra xem, vé tàu cầm đủ chưa?"
+  },
+  {
+   "q": "不用拿票，＿＿护照就能检票进站。",
+   "a": "刷",
+   "o": [
+    "后来",
+    "越",
+    "充电宝"
+   ],
+   "p": "Búyòng ná piào, shuā hùzhào jiù néng jiǎnpiào jìn zhàn.",
+   "v": "Không cần vé đâu, quét hộ chiếu là soát vé vào ga được."
+  },
+  {
+   "q": "不用拿票，刷护照就能＿＿进站。",
+   "a": "检票",
+   "o": [
+    "后来",
+    "越",
+    "充电宝"
+   ],
+   "p": "Búyòng ná piào, shuā hùzhào jiù néng jiǎnpiào jìn zhàn.",
+   "v": "Không cần vé đâu, quét hộ chiếu là soát vé vào ga được."
+  },
+  {
+   "q": "检票口在二层，我们一会儿坐＿＿上去。",
+   "a": "电梯",
+   "o": [
+    "小心",
+    "分开",
+    "放假"
+   ],
+   "p": "Jiǎnpiàokǒu zài èr céng, wǒmen yíhuìr zuò diàntī shàngqu.",
+   "v": "Cổng soát vé ở tầng hai, lát mình đi thang cuốn lên."
+  },
+  {
+   "q": "这次＿＿，我去了北京，还去了上海。",
+   "a": "放假",
+   "o": [
+    "充电宝",
+    "越",
+    "路口"
+   ],
+   "p": "Zhè cì fàngjià, wǒ qù le Běijīng, hái qù le Shànghǎi.",
+   "v": "Kỳ nghỉ này mình đi Bắc Kinh, còn đi cả Thượng Hải."
+  },
+  {
+   "q": "周末我喜欢坐在＿＿上看电视。",
+   "a": "沙发",
+   "o": [
+    "急",
+    "检查",
+    "刷"
+   ],
+   "p": "Zhōumò wǒ xǐhuan zuò zài shāfā shang kàn diànshì.",
+   "v": "Cuối tuần tôi thích ngồi trên sofa xem tivi."
+  },
+  {
+   "q": "这里很＿＿，我喜欢在这里看书。",
+   "a": "安静",
+   "o": [
+    "选择",
+    "电梯",
+    "红绿灯"
+   ],
+   "p": "Zhèlǐ hěn ānjìng, wǒ xǐhuan zài zhèlǐ kàn shū.",
+   "v": "Ở đây rất yên tĩnh, tôi thích đọc sách ở đây."
+  },
+  {
+   "q": "只需要＿＿好车站和想吃的东西，服务员就会给你拿过来。",
+   "a": "选择",
+   "o": [
+    "如果",
+    "电梯",
+    "以前"
+   ],
+   "p": "Zhǐ xūyào xuǎnzé hǎo chēzhàn hé xiǎng chī de dōngxi, fúwùyuán jiù huì gěi nǐ ná guòlai.",
+   "v": "Chỉ cần chọn ga và món muốn ăn, nhân viên sẽ mang tới tận chỗ."
+  },
+  {
+   "q": "你再检查一下，＿＿带在身上的是护照和手机。",
+   "a": "必须",
+   "o": [
+    "电梯",
+    "高铁",
+    "小心"
+   ],
+   "p": "Nǐ zài jiǎnchá yíxià, bìxū dài zài shēnshang de shì hùzhào hé shǒujī.",
+   "v": "Cậu kiểm tra lại đi, thứ bắt buộc mang theo người là hộ chiếu và điện thoại."
+  },
+  {
+   "q": "我是从＿＿坐高铁去的上海。",
+   "a": "北京南站",
+   "o": [
+    "安静",
+    "放假",
+    "小心"
+   ],
+   "p": "Wǒ shì cóng Běijīng Nán Zhàn zuò gāotiě qù de Shànghǎi.",
+   "v": "Mình đi tàu cao tốc từ ga Nam Bắc Kinh tới Thượng Hải."
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "so": 15,
+ "han": "我是半个南京人",
+ "sub": "24 từ mới + 2 danh từ riêng",
+ "pool": [
+  {
+   "h": "蓝",
+   "p": "lán",
+   "v": "xanh lam, xanh da trời",
+   "hv": "LAM",
+   "loai": "tính từ"
+  },
+  {
+   "h": "段",
+   "p": "duàn",
+   "v": "đoạn, khoảng",
+   "hv": "ĐOẠN",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "附近",
+   "p": "fùjìn",
+   "v": "gần đây, khu xung quanh",
+   "hv": "PHỤ CẬN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "马路",
+   "p": "mǎlù",
+   "v": "đường cái",
+   "hv": "MÃ LỘ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "平时",
+   "p": "píngshí",
+   "v": "ngày thường, bình thường",
+   "hv": "BÌNH THỜI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "放学",
+   "p": "fàngxué",
+   "v": "tan học",
+   "hv": "PHÓNG HỌC",
+   "loai": "động từ"
+  },
+  {
+   "h": "游戏",
+   "p": "yóuxì",
+   "v": "trò chơi",
+   "hv": "DU HÍ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "老人",
+   "p": "lǎorén",
+   "v": "người già",
+   "hv": "LÃO NHÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "根据",
+   "p": "gēnjù",
+   "v": "căn cứ vào, dựa theo",
+   "hv": "CĂN CỨ",
+   "loai": "động từ"
+  },
+  {
+   "h": "了解",
+   "p": "liǎojiě",
+   "v": "hiểu, hiểu rõ",
+   "hv": "LIỄU GIẢI",
+   "loai": "động từ"
+  },
+  {
+   "h": "可是",
+   "p": "kěshì",
+   "v": "nhưng",
+   "hv": "KHẢ THỊ",
+   "loai": "liên từ"
+  },
+  {
+   "h": "以上",
+   "p": "yǐshàng",
+   "v": "trở lên",
+   "hv": "DĨ THƯỢNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "有名",
+   "p": "yǒumíng",
+   "v": "nổi tiếng",
+   "hv": "HỮU DANH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "景点",
+   "p": "jǐngdiǎn",
+   "v": "điểm tham quan",
+   "hv": "CẢNH ĐIỂM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "游客",
+   "p": "yóukè",
+   "v": "du khách",
+   "hv": "DU KHÁCH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "外地",
+   "p": "wàidì",
+   "v": "nơi khác (trong nước)",
+   "hv": "NGOẠI ĐỊA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "聊",
+   "p": "liáo",
+   "v": "nói chuyện, tán gẫu",
+   "hv": "LIÊU",
+   "loai": "động từ"
+  },
+  {
+   "h": "河",
+   "p": "hé",
+   "v": "sông",
+   "hv": "HÀ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "关系",
+   "p": "guānxì",
+   "v": "quan hệ, liên quan",
+   "hv": "QUAN HỆ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "养",
+   "p": "yǎng",
+   "v": "nuôi",
+   "hv": "DƯỠNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "西北",
+   "p": "xīběi",
+   "v": "tây bắc",
+   "hv": "TÂY BẮC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "经过",
+   "p": "jīngguò",
+   "v": "đi qua, chảy qua",
+   "hv": "KINH QUÁ",
+   "loai": "động từ"
+  },
+  {
+   "h": "草地",
+   "p": "cǎodì",
+   "v": "bãi cỏ",
+   "hv": "THẢO ĐỊA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "遇见",
+   "p": "yùjiàn",
+   "v": "tình cờ gặp",
+   "hv": "NGỘ KIẾN",
+   "loai": "động từ"
+  },
+  {
+   "h": "南京",
+   "p": "Nánjīng",
+   "v": "Nam Kinh",
+   "hv": "NAM KINH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "黄河",
+   "p": "Huáng Hé",
+   "v": "Hoàng Hà",
+   "hv": "HOÀNG HÀ",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "您搬到＿＿天小区一段时间了，觉得怎么样？",
+   "a": "蓝",
+   "o": [
+    "景点",
+    "老人",
+    "南京"
+   ],
+   "p": "Nín bān dào Lántiān Xiǎoqū yí duàn shíjiān le, juéde zěnmeyàng?",
+   "v": "Chị chuyển đến khu Lam Thiên được một thời gian rồi, thấy thế nào ạ?"
+  },
+  {
+   "q": "您搬到蓝天小区一＿＿时间了，觉得怎么样？",
+   "a": "段",
+   "o": [
+    "景点",
+    "老人",
+    "南京"
+   ],
+   "p": "Nín bān dào Lántiān Xiǎoqū yí duàn shíjiān le, juéde zěnmeyàng?",
+   "v": "Chị chuyển đến khu Lam Thiên được một thời gian rồi, thấy thế nào ạ?"
+  },
+  {
+   "q": "我家＿＿有一个公园。",
+   "a": "附近",
+   "o": [
+    "蓝",
+    "段",
+    "有名"
+   ],
+   "p": "Wǒ jiā fùjìn yǒu yí ge gōngyuán.",
+   "v": "Gần nhà tôi có một công viên."
+  },
+  {
+   "q": "附近买东西也很方便，过＿＿就是超市。",
+   "a": "马路",
+   "o": [
+    "根据",
+    "蓝",
+    "放学"
+   ],
+   "p": "Fùjìn mǎi dōngxi yě hěn fāngbiàn, guò mǎlù jiù shì chāoshì.",
+   "v": "Mua đồ quanh đó cũng tiện, qua đường là siêu thị."
+  },
+  {
+   "q": "我＿＿六点下班。",
+   "a": "平时",
+   "o": [
+    "放学",
+    "经过",
+    "有名"
+   ],
+   "p": "Wǒ píngshí liù diǎn xiàbān.",
+   "v": "Ngày thường tôi sáu giờ tan làm."
+  },
+  {
+   "q": "小区里有很多树，孩子们＿＿后就在树下做游戏。",
+   "a": "放学",
+   "o": [
+    "马路",
+    "外地",
+    "西北"
+   ],
+   "p": "Xiǎoqū li yǒu hěn duō shù, háizimen fàngxué hòu jiù zài shù xià zuò yóuxì.",
+   "v": "Trong khu có nhiều cây, bọn trẻ tan học là ra gốc cây chơi trò chơi."
+  },
+  {
+   "q": "孩子们放学后就在树下做＿＿。",
+   "a": "游戏",
+   "o": [
+    "养",
+    "根据",
+    "经过"
+   ],
+   "p": "Háizimen fàngxué hòu jiù zài shù xià zuò yóuxì.",
+   "v": "Bọn trẻ tan học là ra gốc cây chơi trò chơi."
+  },
+  {
+   "q": "蓝天小区的＿＿挺多的。",
+   "a": "老人",
+   "o": [
+    "遇见",
+    "根据",
+    "可是"
+   ],
+   "p": "Lántiān Xiǎoqū de lǎorén tǐng duō de.",
+   "v": "Khu Lam Thiên người già khá đông."
+  },
+  {
+   "q": "这几年小区＿＿他们的需要，有了很多变化。",
+   "a": "根据",
+   "o": [
+    "西北",
+    "外地",
+    "河"
+   ],
+   "p": "Zhè jǐ nián xiǎoqū gēnjù tāmen de xūyào, yǒu le hěn duō biànhuà.",
+   "v": "Mấy năm nay khu nhà thay đổi nhiều theo nhu cầu của các cụ."
+  },
+  {
+   "q": "假期我想去南京旅游，但是我不太＿＿那里。",
+   "a": "了解",
+   "o": [
+    "平时",
+    "景点",
+    "马路"
+   ],
+   "p": "Jiàqī wǒ xiǎng qù Nánjīng lǚyóu, dànshì wǒ bú tài liǎojiě nàli.",
+   "v": "Kỳ nghỉ chị muốn đi Nam Kinh chơi, mà chị không rành chỗ đó lắm."
+  },
+  {
+   "q": "我虽然不是南京人，＿＿我是在南京上的大学。",
+   "a": "可是",
+   "o": [
+    "了解",
+    "段",
+    "草地"
+   ],
+   "p": "Wǒ suīrán bú shì Nánjīng rén, kěshì wǒ shì zài Nánjīng shàng de dàxué.",
+   "v": "Em tuy không phải người Nam Kinh, nhưng em học đại học ở Nam Kinh."
+  },
+  {
+   "q": "南京有两千年＿＿的历史。",
+   "a": "以上",
+   "o": [
+    "根据",
+    "放学",
+    "蓝"
+   ],
+   "p": "Nánjīng yǒu liǎng qiān nián yǐshàng de lìshǐ.",
+   "v": "Nam Kinh có hơn hai nghìn năm lịch sử."
+  },
+  {
+   "q": "南京有老城、老街，还有很多＿＿的景点。",
+   "a": "有名",
+   "o": [
+    "关系",
+    "黄河",
+    "聊"
+   ],
+   "p": "Nánjīng yǒu lǎo chéng, lǎo jiē, hái yǒu hěn duō yǒumíng de jǐngdiǎn.",
+   "v": "Nam Kinh có thành cổ, phố cổ, còn nhiều điểm tham quan nổi tiếng."
+  },
+  {
+   "q": "还有很多有名的＿＿，每年去旅游的游客特别多。",
+   "a": "景点",
+   "o": [
+    "根据",
+    "可是",
+    "了解"
+   ],
+   "p": "Hái yǒu hěn duō yǒumíng de jǐngdiǎn, měi nián qù lǚyóu de yóukè tèbié duō.",
+   "v": "Còn nhiều điểm tham quan nổi tiếng, năm nào khách du lịch cũng đông lắm."
+  },
+  {
+   "q": "每年去旅游的＿＿特别多。",
+   "a": "游客",
+   "o": [
+    "根据",
+    "聊",
+    "了解"
+   ],
+   "p": "Měi nián qù lǚyóu de yóukè tèbié duō.",
+   "v": "Năm nào khách du lịch cũng đông lắm."
+  },
+  {
+   "q": "你再告诉我一些＿＿人不知道的地方。",
+   "a": "外地",
+   "o": [
+    "养",
+    "有名",
+    "放学"
+   ],
+   "p": "Nǐ zài gàosu wǒ yìxiē wàidì rén bù zhīdào de dìfang.",
+   "v": "Em kể chị thêm vài chỗ người nơi khác không biết nhé."
+  },
+  {
+   "q": "下班后我请你吃晚饭，咱们边吃边＿＿。",
+   "a": "聊",
+   "o": [
+    "以上",
+    "老人",
+    "平时"
+   ],
+   "p": "Xiàbān hòu wǒ qǐng nǐ chī wǎnfàn, zánmen biān chī biān liáo.",
+   "v": "Tan làm chị mời em ăn tối, mình vừa ăn vừa nói."
+  },
+  {
+   "q": "小明，中国有一条大＿＿，它的名字跟颜色有关系。",
+   "a": "河",
+   "o": [
+    "养",
+    "经过",
+    "有名"
+   ],
+   "p": "Xiǎomíng, Zhōngguó yǒu yì tiáo dà hé, tā de míngzi gēn yánsè yǒu guānxì.",
+   "v": "Tiểu Minh, Trung Quốc có một con sông lớn, tên của nó liên quan đến màu sắc."
+  },
+  {
+   "q": "它的名字跟颜色有＿＿。",
+   "a": "关系",
+   "o": [
+    "段",
+    "有名",
+    "可是"
+   ],
+   "p": "Tā de míngzi gēn yánsè yǒu guānxì.",
+   "v": "Tên của nó liên quan đến màu sắc."
+  },
+  {
+   "q": "我爷爷喜欢＿＿花，他家有很多漂亮的花。",
+   "a": "养",
+   "o": [
+    "老人",
+    "游戏",
+    "段"
+   ],
+   "p": "Wǒ yéye xǐhuan yǎng huā, tā jiā yǒu hěn duō piàoliang de huā.",
+   "v": "Ông tôi thích trồng hoa, nhà ông có rất nhiều hoa đẹp."
+  },
+  {
+   "q": "我小时候住在北京的＿＿边。",
+   "a": "西北",
+   "o": [
+    "了解",
+    "段",
+    "有名"
+   ],
+   "p": "Wǒ xiǎo shíhou zhù zài Běijīng de xīběi biān.",
+   "v": "Hồi nhỏ tôi sống ở phía tây bắc Bắc Kinh."
+  },
+  {
+   "q": "有一条非常有名的河＿＿那里。",
+   "a": "经过",
+   "o": [
+    "可是",
+    "蓝",
+    "黄河"
+   ],
+   "p": "Yǒu yì tiáo fēicháng yǒumíng de hé jīngguò nàli.",
+   "v": "Có một con sông rất nổi tiếng chảy qua đó."
+  },
+  {
+   "q": "那里有高高的大树和绿绿的＿＿。",
+   "a": "草地",
+   "o": [
+    "有名",
+    "放学",
+    "了解"
+   ],
+   "p": "Nàli yǒu gāogāo de dà shù hé lǜlǜ de cǎodì.",
+   "v": "Ở đó có những hàng cây cao và bãi cỏ xanh mướt."
+  },
+  {
+   "q": "昨天我在公园＿＿了一位老朋友，聊了很久。",
+   "a": "遇见",
+   "o": [
+    "关系",
+    "可是",
+    "平时"
+   ],
+   "p": "Zuótiān wǒ zài gōngyuán yùjiàn le yí wèi lǎo péngyou, liáo le hěn jiǔ.",
+   "v": "Hôm qua tôi tình cờ gặp một người bạn cũ ở công viên, nói chuyện rất lâu."
+  },
+  {
+   "q": "假期我想去＿＿旅游，但是我不太了解那里。",
+   "a": "南京",
+   "o": [
+    "放学",
+    "经过",
+    "遇见"
+   ],
+   "p": "Jiàqī wǒ xiǎng qù Nánjīng lǚyóu, dànshì wǒ bú tài liǎojiě nàli.",
+   "v": "Kỳ nghỉ chị muốn đi Nam Kinh chơi, mà chị không rành chỗ đó lắm."
+  },
+  {
+   "q": "你知道它为什么叫＿＿吗？",
+   "a": "黄河",
+   "o": [
+    "养",
+    "可是",
+    "段"
+   ],
+   "p": "Nǐ zhīdào tā wèi shénme jiào Huáng Hé ma?",
+   "v": "Con biết vì sao nó tên là Hoàng Hà không?"
+  }
+ ]
+}

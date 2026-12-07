@@ -1,0 +1,513 @@
+{
+ "so": 8,
+ "han": "今天我出院了",
+ "sub": "28 từ mới",
+ "pool": [
+  {
+   "h": "最近",
+   "p": "zuìjìn",
+   "v": "gần đây, dạo này",
+   "hv": "TỐI CẬN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "常",
+   "p": "cháng",
+   "v": "thường, hay",
+   "hv": "THƯỜNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "体育馆",
+   "p": "tǐyùguǎn",
+   "v": "nhà thi đấu, nhà thể thao",
+   "hv": "THỂ DỤC QUÁN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "胖",
+   "p": "pàng",
+   "v": "béo, mập",
+   "hv": "BÀNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "健康",
+   "p": "jiànkāng",
+   "v": "khoẻ mạnh; sức khoẻ",
+   "hv": "KIỆN KHANG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "习惯",
+   "p": "xíguàn",
+   "v": "thói quen; quen với",
+   "hv": "TẬP QUÁN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "以后",
+   "p": "yǐhòu",
+   "v": "sau khi; sau này",
+   "hv": "DĨ HẬU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "羽毛球",
+   "p": "yǔmáoqiú",
+   "v": "cầu lông",
+   "hv": "VŨ MAO CẦU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "耳朵",
+   "p": "ěrduo",
+   "v": "tai",
+   "hv": "NHĨ ĐOÁ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "感冒",
+   "p": "gǎnmào",
+   "v": "bị cảm",
+   "hv": "CẢM MẠO",
+   "loai": "động từ"
+  },
+  {
+   "h": "发烧",
+   "p": "fāshāo",
+   "v": "sốt",
+   "hv": "PHÁT THIÊU",
+   "loai": "động từ"
+  },
+  {
+   "h": "低",
+   "p": "dī",
+   "v": "thấp",
+   "hv": "ĐÊ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "关心",
+   "p": "guānxīn",
+   "v": "quan tâm",
+   "hv": "QUAN TÂM",
+   "loai": "động từ"
+  },
+  {
+   "h": "注意",
+   "p": "zhùyì",
+   "v": "chú ý, để ý giữ gìn",
+   "hv": "CHÚ Ý",
+   "loai": "động từ"
+  },
+  {
+   "h": "突然",
+   "p": "tūrán",
+   "v": "đột nhiên, bất ngờ",
+   "hv": "ĐỘT NHIÊN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "担心",
+   "p": "dānxīn",
+   "v": "lo lắng",
+   "hv": "ĐẢM TÂM",
+   "loai": "động từ"
+  },
+  {
+   "h": "腿",
+   "p": "tuǐ",
+   "v": "chân (đùi, cẳng)",
+   "hv": "THOÁI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "病人",
+   "p": "bìngrén",
+   "v": "người bệnh, bệnh nhân",
+   "hv": "BỆNH NHÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "住院",
+   "p": "zhùyuàn",
+   "v": "nằm viện",
+   "hv": "TRÚ VIỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "差不多",
+   "p": "chàbuduō",
+   "v": "khoảng, gần như; xấp xỉ",
+   "hv": "SAI BẤT ĐA",
+   "loai": "phó từ"
+  },
+  {
+   "h": "得",
+   "p": "děi",
+   "v": "phải, cần phải",
+   "hv": "ĐẮC",
+   "loai": "trợ động từ"
+  },
+  {
+   "h": "开心",
+   "p": "kāixīn",
+   "v": "vui",
+   "hv": "KHAI TÂM",
+   "loai": "tính từ"
+  },
+  {
+   "h": "出院",
+   "p": "chūyuàn",
+   "v": "ra viện",
+   "hv": "XUẤT VIỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "开",
+   "p": "kāi",
+   "v": "kê (thuốc)",
+   "hv": "KHAI",
+   "loai": "động từ"
+  },
+  {
+   "h": "种",
+   "p": "zhǒng",
+   "v": "loại, kiểu",
+   "hv": "CHỦNG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "方法",
+   "p": "fāngfǎ",
+   "v": "cách, phương pháp",
+   "hv": "PHƯƠNG PHÁP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "其他",
+   "p": "qítā",
+   "v": "khác, còn lại",
+   "hv": "KỲ THA",
+   "loai": "đại từ"
+  },
+  {
+   "h": "心里",
+   "p": "xīnlǐ",
+   "v": "trong lòng",
+   "hv": "TÂM LÝ",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "好久不见！你＿＿怎么样？",
+   "a": "最近",
+   "o": [
+    "种",
+    "感冒",
+    "出院"
+   ],
+   "p": "Hǎojiǔ bú jiàn! Nǐ zuìjìn zěnmeyàng?",
+   "v": "Lâu quá không gặp! Dạo này bạn thế nào?"
+  },
+  {
+   "q": "我下课以后＿＿去打羽毛球，你也来玩吧。",
+   "a": "常",
+   "o": [
+    "最近",
+    "关心",
+    "其他"
+   ],
+   "p": "Wǒ xiàkè yǐhòu cháng qù dǎ yǔmáoqiú, nǐ yě lái wán ba.",
+   "v": "Tan học tớ hay đi đánh cầu lông, cậu cũng tới chơi đi."
+  },
+  {
+   "q": "天中，最近常看见你来＿＿。",
+   "a": "体育馆",
+   "o": [
+    "住院",
+    "感冒",
+    "关心"
+   ],
+   "p": "Tiānzhōng, zuìjìn cháng kànjiàn nǐ lái tǐyùguǎn.",
+   "v": "Thiên Trung, dạo này hay thấy cậu tới nhà thể thao."
+  },
+  {
+   "q": "过完年，我＿＿了三公斤。",
+   "a": "胖",
+   "o": [
+    "腿",
+    "常",
+    "发烧"
+   ],
+   "p": "Guò wán nián, wǒ pàng le sān gōngjīn.",
+   "v": "Ăn Tết xong, tôi tăng ba ký."
+  },
+  {
+   "q": "祝你们身体＿＿！",
+   "a": "健康",
+   "o": [
+    "发烧",
+    "病人",
+    "开"
+   ],
+   "p": "Zhù nǐmen shēntǐ jiànkāng!",
+   "v": "Chúc ông bà sức khoẻ dồi dào!"
+  },
+  {
+   "q": "你的运动＿＿真不错。",
+   "a": "习惯",
+   "o": [
+    "开",
+    "健康",
+    "注意"
+   ],
+   "p": "Nǐ de yùndòng xíguàn zhēn búcuò.",
+   "v": "Thói quen vận động của cậu tốt thật."
+  },
+  {
+   "q": "我下课＿＿常去打羽毛球。",
+   "a": "以后",
+   "o": [
+    "差不多",
+    "低",
+    "担心"
+   ],
+   "p": "Wǒ xiàkè yǐhòu cháng qù dǎ yǔmáoqiú.",
+   "v": "Tan học tớ hay đi đánh cầu lông."
+  },
+  {
+   "q": "我下课以后常去打＿＿，你也来玩吧。",
+   "a": "羽毛球",
+   "o": [
+    "关心",
+    "其他",
+    "注意"
+   ],
+   "p": "Wǒ xiàkè yǐhòu cháng qù dǎ yǔmáoqiú, nǐ yě lái wán ba.",
+   "v": "Tan học tớ hay đi đánh cầu lông, cậu cũng tới chơi đi."
+  },
+  {
+   "q": "昨天游完泳以后，＿＿一直有点儿疼。",
+   "a": "耳朵",
+   "o": [
+    "低",
+    "常",
+    "感冒"
+   ],
+   "p": "Zuótiān yóu wán yǒng yǐhòu, ěrduo yìzhí yǒudiǎnr téng.",
+   "v": "Hôm qua bơi xong, tai cứ hơi đau suốt."
+  },
+  {
+   "q": "是不是＿＿了？发烧吗？",
+   "a": "感冒",
+   "o": [
+    "种",
+    "最近",
+    "羽毛球"
+   ],
+   "p": "Shì bu shì gǎnmào le? Fāshāo ma?",
+   "v": "Có phải bị cảm không? Có sốt không?"
+  },
+  {
+   "q": "上次＿＿是什么时候？",
+   "a": "发烧",
+   "o": [
+    "羽毛球",
+    "差不多",
+    "常"
+   ],
+   "p": "Shàng cì fāshāo shì shénme shíhou?",
+   "v": "Lần trước bị sốt là khi nào?"
+  },
+  {
+   "q": "好像发＿＿烧了。",
+   "a": "低",
+   "o": [
+    "病人",
+    "方法",
+    "腿"
+   ],
+   "p": "Hǎoxiàng fā dīshāo le.",
+   "v": "Hình như sốt nhẹ rồi."
+  },
+  {
+   "q": "谢谢＿＿，我会注意的。",
+   "a": "关心",
+   "o": [
+    "以后",
+    "种",
+    "低"
+   ],
+   "p": "Xièxie guānxīn, wǒ huì zhùyì de.",
+   "v": "Cảm ơn đã quan tâm, tớ sẽ chú ý."
+  },
+  {
+   "q": "天气冷了，你要＿＿身体。",
+   "a": "注意",
+   "o": [
+    "差不多",
+    "健康",
+    "常"
+   ],
+   "p": "Tiānqì lěng le, nǐ yào zhùyì shēntǐ.",
+   "v": "Trời lạnh rồi, bạn phải giữ gìn sức khoẻ nhé."
+  },
+  {
+   "q": "你怎么＿＿住院了？大家都很担心你。",
+   "a": "突然",
+   "o": [
+    "常",
+    "感冒",
+    "方法"
+   ],
+   "p": "Nǐ zěnme tūrán zhùyuàn le? Dàjiā dōu hěn dānxīn nǐ.",
+   "v": "Sao cậu đột nhiên nằm viện vậy? Mọi người lo cho cậu lắm."
+  },
+  {
+   "q": "别＿＿，你一定没问题。",
+   "a": "担心",
+   "o": [
+    "以后",
+    "得",
+    "心里"
+   ],
+   "p": "Bié dānxīn, nǐ yídìng méi wèntí.",
+   "v": "Đừng lo, bạn nhất định không sao đâu."
+  },
+  {
+   "q": "我的＿＿疼了几个星期了，医生说需要住院做检查。",
+   "a": "腿",
+   "o": [
+    "关心",
+    "开心",
+    "突然"
+   ],
+   "p": "Wǒ de tuǐ téng le jǐ ge xīngqī le, yīshēng shuō xūyào zhùyuàn zuò jiǎnchá.",
+   "v": "Chân tớ đau mấy tuần rồi, bác sĩ bảo phải nằm viện làm xét nghiệm."
+  },
+  {
+   "q": "李医生特别关心＿＿。",
+   "a": "病人",
+   "o": [
+    "注意",
+    "出院",
+    "担心"
+   ],
+   "p": "Lǐ yīshēng tèbié guānxīn bìngrén.",
+   "v": "Bác sĩ Lý đặc biệt quan tâm bệnh nhân."
+  },
+  {
+   "q": "医生说需要＿＿做检查。",
+   "a": "住院",
+   "o": [
+    "差不多",
+    "健康",
+    "突然"
+   ],
+   "p": "Yīshēng shuō xūyào zhùyuàn zuò jiǎnchá.",
+   "v": "Bác sĩ bảo cần nằm viện làm xét nghiệm."
+  },
+  {
+   "q": "我上次来医院已经过去＿＿两年了。",
+   "a": "差不多",
+   "o": [
+    "体育馆",
+    "关心",
+    "得"
+   ],
+   "p": "Wǒ shàng cì lái yīyuàn yǐjīng guòqù chàbuduō liǎng nián le.",
+   "v": "Lần trước tớ đến viện là cách đây gần hai năm rồi."
+  },
+  {
+   "q": "医生也这么说，但是还＿＿做完检查才能知道。",
+   "a": "得",
+   "o": [
+    "感冒",
+    "开",
+    "羽毛球"
+   ],
+   "p": "Yīshēng yě zhème shuō, dànshì hái děi zuò wán jiǎnchá cái néng zhīdào.",
+   "v": "Bác sĩ cũng bảo vậy, nhưng còn phải làm xong xét nghiệm mới biết được."
+  },
+  {
+   "q": "有人来看我，我就＿＿多了。",
+   "a": "开心",
+   "o": [
+    "得",
+    "常",
+    "方法"
+   ],
+   "p": "Yǒu rén lái kàn wǒ, wǒ jiù kāixīn duō le.",
+   "v": "Có người đến thăm là tớ vui hơn nhiều rồi."
+  },
+  {
+   "q": "＿＿前，医生给我开了几种药。",
+   "a": "出院",
+   "o": [
+    "低",
+    "体育馆",
+    "常"
+   ],
+   "p": "Chūyuàn qián, yīshēng gěi wǒ kāi le jǐ zhǒng yào.",
+   "v": "Trước khi ra viện, bác sĩ kê cho tôi mấy loại thuốc."
+  },
+  {
+   "q": "医生给我＿＿了几种药。",
+   "a": "开",
+   "o": [
+    "耳朵",
+    "方法",
+    "低"
+   ],
+   "p": "Yīshēng gěi wǒ kāi le jǐ zhǒng yào.",
+   "v": "Bác sĩ kê cho tôi mấy loại thuốc."
+  },
+  {
+   "q": "医生给我开了几＿＿药。",
+   "a": "种",
+   "o": [
+    "耳朵",
+    "方法",
+    "感冒"
+   ],
+   "p": "Yīshēng gěi wǒ kāi le jǐ zhǒng yào.",
+   "v": "Bác sĩ kê cho tôi mấy loại thuốc."
+  },
+  {
+   "q": "医生给我开了几种药，而且告诉了我吃药的＿＿。",
+   "a": "方法",
+   "o": [
+    "突然",
+    "常",
+    "开心"
+   ],
+   "p": "Yīshēng gěi wǒ kāi le jǐ zhǒng yào, érqiě gàosu le wǒ chī yào de fāngfǎ.",
+   "v": "Bác sĩ kê cho tôi mấy loại thuốc, còn dặn tôi cách uống."
+  },
+  {
+   "q": "＿＿几种每天吃三次，饭后吃。",
+   "a": "其他",
+   "o": [
+    "低",
+    "耳朵",
+    "住院"
+   ],
+   "p": "Qítā jǐ zhǒng měi tiān chī sān cì, fàn hòu chī.",
+   "v": "Mấy loại còn lại ngày uống ba lần, sau bữa ăn."
+  },
+  {
+   "q": "我都记在＿＿了，回家以后一定会多注意。",
+   "a": "心里",
+   "o": [
+    "发烧",
+    "差不多",
+    "关心"
+   ],
+   "p": "Wǒ dōu jì zài xīnlǐ le, huí jiā yǐhòu yídìng huì duō zhùyì.",
+   "v": "Tôi ghi nhớ hết trong lòng rồi, về nhà nhất định sẽ chú ý hơn."
+  }
+ ]
+}

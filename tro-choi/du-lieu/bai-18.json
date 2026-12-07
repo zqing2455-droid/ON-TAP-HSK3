@@ -1,0 +1,531 @@
+{
+ "so": 18,
+ "han": "我学会了包饺子",
+ "sub": "28 từ mới + 1 danh từ riêng",
+ "pool": [
+  {
+   "h": "节",
+   "p": "jié",
+   "v": "ngày lễ, Tết",
+   "hv": "TIẾT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "节日",
+   "p": "jiérì",
+   "v": "ngày lễ, ngày hội",
+   "hv": "TIẾT NHẬT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "过节",
+   "p": "guòjié",
+   "v": "ăn Tết, đón lễ",
+   "hv": "QUÁ TIẾT",
+   "loai": "động từ"
+  },
+  {
+   "h": "怎样",
+   "p": "zěnyàng",
+   "v": "như thế nào",
+   "hv": "CHẨM DẠNG",
+   "loai": "đại từ"
+  },
+  {
+   "h": "联欢",
+   "p": "liánhuān",
+   "v": "liên hoan",
+   "hv": "LIÊN HOAN",
+   "loai": "động từ"
+  },
+  {
+   "h": "大概",
+   "p": "dàgài",
+   "v": "khoảng, chắc là",
+   "hv": "ĐẠI KHÁI",
+   "loai": "phó từ"
+  },
+  {
+   "h": "阿姨",
+   "p": "āyí",
+   "v": "cô, dì",
+   "hv": "A DI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "叔叔",
+   "p": "shūshu",
+   "v": "chú",
+   "hv": "THÚC THÚC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "收",
+   "p": "shōu",
+   "v": "nhận",
+   "hv": "THU",
+   "loai": "động từ"
+  },
+  {
+   "h": "总",
+   "p": "zǒng",
+   "v": "luôn, hay",
+   "hv": "TỔNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "起",
+   "p": "qǐ",
+   "v": "(sau động từ) đến, về (ai / việc gì)",
+   "hv": "KHỞI",
+   "loai": "động từ"
+  },
+  {
+   "h": "见面",
+   "p": "jiànmiàn",
+   "v": "gặp mặt",
+   "hv": "KIẾN DIỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "矿泉水",
+   "p": "kuàngquánshuǐ",
+   "v": "nước suối, nước khoáng",
+   "hv": "KHOÁNG TUYỀN THUỶ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "刚刚",
+   "p": "gānggāng",
+   "v": "vừa mới",
+   "hv": "CƯƠNG CƯƠNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "学期",
+   "p": "xuéqī",
+   "v": "học kỳ",
+   "hv": "HỌC KỲ",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "毕业",
+   "p": "bìyè",
+   "v": "tốt nghiệp",
+   "hv": "TẤT NGHIỆP",
+   "loai": "động từ"
+  },
+  {
+   "h": "出发",
+   "p": "chūfā",
+   "v": "xuất phát, khởi hành",
+   "hv": "XUẤT PHÁT",
+   "loai": "động từ"
+  },
+  {
+   "h": "不久",
+   "p": "bùjiǔ",
+   "v": "không lâu",
+   "hv": "BẤT CỬU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "发生",
+   "p": "fāshēng",
+   "v": "xảy ra",
+   "hv": "PHÁT SINH",
+   "loai": "động từ"
+  },
+  {
+   "h": "刚",
+   "p": "gāng",
+   "v": "vừa mới",
+   "hv": "CƯƠNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "只要",
+   "p": "zhǐyào",
+   "v": "chỉ cần (… là …)",
+   "hv": "CHỈ YẾU",
+   "loai": "liên từ"
+  },
+  {
+   "h": "出生",
+   "p": "chūshēng",
+   "v": "sinh ra, ra đời",
+   "hv": "XUẤT SINH",
+   "loai": "động từ"
+  },
+  {
+   "h": "过去",
+   "p": "guòqù",
+   "v": "quá khứ, trước đây",
+   "hv": "QUÁ KHỨ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "懂得",
+   "p": "dǒngde",
+   "v": "hiểu ra, hiểu được",
+   "hv": "ĐỔNG ĐẮC",
+   "loai": "động từ"
+  },
+  {
+   "h": "目标",
+   "p": "mùbiāo",
+   "v": "mục tiêu",
+   "hv": "MỤC TIÊU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "发展",
+   "p": "fāzhǎn",
+   "v": "phát triển",
+   "hv": "PHÁT TRIỂN",
+   "loai": "động từ"
+  },
+  {
+   "h": "坚持",
+   "p": "jiānchí",
+   "v": "kiên trì, giữ vững",
+   "hv": "KIÊN TRÌ",
+   "loai": "động từ"
+  },
+  {
+   "h": "完成",
+   "p": "wánchéng",
+   "v": "hoàn thành",
+   "hv": "HOÀN THÀNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "春节",
+   "p": "Chūnjié",
+   "v": "Tết Nguyên đán",
+   "hv": "XUÂN TIẾT",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "你们怎样过＿＿？",
+   "a": "节",
+   "o": [
+    "懂得",
+    "坚持",
+    "只要"
+   ],
+   "p": "Nǐmen zěnyàng guòjié?",
+   "v": "Nhà cậu đón Tết thế nào?"
+  },
+  {
+   "q": "春节是中国最重要的＿＿。",
+   "a": "节日",
+   "o": [
+    "起",
+    "完成",
+    "见面"
+   ],
+   "p": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì.",
+   "v": "Tết là ngày lễ quan trọng nhất của Trung Quốc."
+  },
+  {
+   "q": "我好几年没回爸爸妈妈家了，今年打算回去＿＿。",
+   "a": "过节",
+   "o": [
+    "目标",
+    "总",
+    "叔叔"
+   ],
+   "p": "Wǒ hǎo jǐ nián méi huí bàba māma jiā le, jīnnián dǎsuàn huíqu guòjié.",
+   "v": "Tôi mấy năm rồi chưa về nhà bố mẹ, năm nay định về ăn Tết."
+  },
+  {
+   "q": "你们＿＿过节？",
+   "a": "怎样",
+   "o": [
+    "春节",
+    "懂得",
+    "节日"
+   ],
+   "p": "Nǐmen zěnyàng guòjié?",
+   "v": "Nhà cậu đón Tết thế nào?"
+  },
+  {
+   "q": "我们家会一边包饺子，一边看春节＿＿晚会。",
+   "a": "联欢",
+   "o": [
+    "目标",
+    "大概",
+    "只要"
+   ],
+   "p": "Wǒmen jiā huì yìbiān bāo jiǎozi, yìbiān kàn Chūnjié Liánhuān Wǎnhuì.",
+   "v": "Nhà tớ vừa gói sủi cảo vừa xem Gala mừng xuân."
+  },
+  {
+   "q": "春节＿＿放七八天假。",
+   "a": "大概",
+   "o": [
+    "毕业",
+    "叔叔",
+    "联欢"
+   ],
+   "p": "Chūnjié dàgài fàng qī-bā tiān jià.",
+   "v": "Tết được nghỉ khoảng bảy tám ngày."
+  },
+  {
+   "q": "张＿＿，李叔叔。过年好！",
+   "a": "阿姨",
+   "o": [
+    "只要",
+    "懂得",
+    "出发"
+   ],
+   "p": "Zhāng āyí, Lǐ shūshu. Guònián hǎo!",
+   "v": "Cô Trương, chú Lý, chúc mừng năm mới ạ!"
+  },
+  {
+   "q": "张阿姨，李＿＿。过年好！",
+   "a": "叔叔",
+   "o": [
+    "只要",
+    "懂得",
+    "出发"
+   ],
+   "p": "Zhāng āyí, Lǐ shūshu. Guònián hǎo!",
+   "v": "Cô Trương, chú Lý, chúc mừng năm mới ạ!"
+  },
+  {
+   "q": "这是我准备的礼物，请＿＿下。",
+   "a": "收",
+   "o": [
+    "叔叔",
+    "刚刚",
+    "过去"
+   ],
+   "p": "Zhè shì wǒ zhǔnbèi de lǐwù, qǐng shōuxià.",
+   "v": "Đây là chút quà cháu chuẩn bị, cô chú nhận cho cháu ạ."
+  },
+  {
+   "q": "＿＿听小文说起你，今天终于有机会见面了。",
+   "a": "总",
+   "o": [
+    "节日",
+    "阿姨",
+    "收"
+   ],
+   "p": "Zǒng tīng Xiǎowén shuōqǐ nǐ, jīntiān zhōngyú yǒu jīhuì jiànmiàn le.",
+   "v": "Cô nghe Tiểu Văn nhắc về cháu suốt, hôm nay mới có dịp gặp mặt."
+  },
+  {
+   "q": "总听小文说＿＿你，今天终于有机会见面了。",
+   "a": "起",
+   "o": [
+    "节日",
+    "阿姨",
+    "刚刚"
+   ],
+   "p": "Zǒng tīng Xiǎowén shuōqǐ nǐ, jīntiān zhōngyú yǒu jīhuì jiànmiàn le.",
+   "v": "Cô nghe Tiểu Văn nhắc về cháu suốt, hôm nay mới có dịp gặp mặt."
+  },
+  {
+   "q": "总听小文说起你，今天终于有机会＿＿了。",
+   "a": "见面",
+   "o": [
+    "节日",
+    "阿姨",
+    "刚刚"
+   ],
+   "p": "Zǒng tīng Xiǎowén shuōqǐ nǐ, jīntiān zhōngyú yǒu jīhuì jiànmiàn le.",
+   "v": "Cô nghe Tiểu Văn nhắc về cháu suốt, hôm nay mới có dịp gặp mặt."
+  },
+  {
+   "q": "桌子上有饮料，还有＿＿，你想喝什么就自己拿。",
+   "a": "矿泉水",
+   "o": [
+    "收",
+    "起",
+    "过节"
+   ],
+   "p": "Zhuōzi shang yǒu yǐnliào, hái yǒu kuàngquánshuǐ, nǐ xiǎng hē shénme jiù zìjǐ ná.",
+   "v": "Trên bàn có nước ngọt, còn có nước suối, cháu muốn uống gì cứ tự lấy nhé."
+  },
+  {
+   "q": "我＿＿看视频学会了包饺子。",
+   "a": "刚刚",
+   "o": [
+    "只要",
+    "见面",
+    "目标"
+   ],
+   "p": "Wǒ gānggāng kàn shìpín xuéhuì le bāo jiǎozi.",
+   "v": "Cháu vừa xem video học được cách gói sủi cảo."
+  },
+  {
+   "q": "还有最后一个＿＿就要毕业了。",
+   "a": "学期",
+   "o": [
+    "出生",
+    "起",
+    "见面"
+   ],
+   "p": "Hái yǒu zuìhòu yí ge xuéqī jiù yào bìyè le.",
+   "v": "Còn học kỳ cuối nữa là tốt nghiệp rồi."
+  },
+  {
+   "q": "还有最后一个学期就要＿＿了。",
+   "a": "毕业",
+   "o": [
+    "节",
+    "过去",
+    "阿姨"
+   ],
+   "p": "Hái yǒu zuìhòu yí ge xuéqī jiù yào bìyè le.",
+   "v": "Còn học kỳ cuối nữa là tốt nghiệp rồi."
+  },
+  {
+   "q": "这是他从北京＿＿时，我们全家在机场照的。",
+   "a": "出发",
+   "o": [
+    "节日",
+    "大概",
+    "刚刚"
+   ],
+   "p": "Zhè shì tā cóng Běijīng chūfā shí, wǒmen quánjiā zài jīchǎng zhào de.",
+   "v": "Đây là lúc nó lên đường từ Bắc Kinh, cả nhà cô chụp ở sân bay."
+  },
+  {
+   "q": "时间过得真快，好像是＿＿前发生的一样。",
+   "a": "不久",
+   "o": [
+    "叔叔",
+    "毕业",
+    "节"
+   ],
+   "p": "Shíjiān guò de zhēn kuài, hǎoxiàng shì bùjiǔ qián fāshēng de yíyàng.",
+   "v": "Thời gian trôi nhanh thật, cứ như mới xảy ra cách đây không lâu."
+  },
+  {
+   "q": "那儿＿＿了什么事？",
+   "a": "发生",
+   "o": [
+    "春节",
+    "阿姨",
+    "过去"
+   ],
+   "p": "Nàr fāshēng le shénme shì?",
+   "v": "Đằng kia xảy ra chuyện gì thế?"
+  },
+  {
+   "q": "他＿＿离开家时，我很不习惯。",
+   "a": "刚",
+   "o": [
+    "节",
+    "叔叔",
+    "毕业"
+   ],
+   "p": "Tā gāng líkāi jiā shí, wǒ hěn bù xíguàn.",
+   "v": "Hồi nó mới đi, cô không quen chút nào."
+  },
+  {
+   "q": "我＿＿几天不跟他视频，就很想他。",
+   "a": "只要",
+   "o": [
+    "出生",
+    "不久",
+    "矿泉水"
+   ],
+   "p": "Wǒ zhǐyào jǐ tiān bù gēn tā shìpín, jiù hěn xiǎng tā.",
+   "v": "Chỉ cần mấy hôm không gọi video với nó là cô nhớ lắm."
+  },
+  {
+   "q": "他们给我看了李文＿＿时的照片。",
+   "a": "出生",
+   "o": [
+    "节日",
+    "刚刚",
+    "节"
+   ],
+   "p": "Tāmen gěi wǒ kàn le Lǐ Wén chūshēng shí de zhàopiàn.",
+   "v": "Cô chú cho tôi xem ảnh lúc Lý Văn mới chào đời."
+  },
+  {
+   "q": "他们还给我讲了很多他＿＿的故事。",
+   "a": "过去",
+   "o": [
+    "大概",
+    "不久",
+    "总"
+   ],
+   "p": "Tāmen hái gěi wǒ jiǎng le hěn duō tā guòqù de gùshi.",
+   "v": "Cô chú còn kể cho tôi nghe rất nhiều chuyện ngày trước của anh ấy."
+  },
+  {
+   "q": "在他身上，我＿＿了，只要一直坚持，就能完成自己的目标。",
+   "a": "懂得",
+   "o": [
+    "叔叔",
+    "春节",
+    "过去"
+   ],
+   "p": "Zài tā shēnshang, wǒ dǒngde le, zhǐyào yìzhí jiānchí, jiù néng wánchéng zìjǐ de mùbiāo.",
+   "v": "Từ anh ấy, tôi hiểu ra rằng chỉ cần luôn kiên trì là sẽ hoàn thành được mục tiêu của mình."
+  },
+  {
+   "q": "只要一直坚持，就能完成自己的＿＿。",
+   "a": "目标",
+   "o": [
+    "见面",
+    "学期",
+    "不久"
+   ],
+   "p": "Zhǐyào yìzhí jiānchí, jiù néng wánchéng zìjǐ de mùbiāo.",
+   "v": "Chỉ cần luôn kiên trì là sẽ hoàn thành được mục tiêu của mình."
+  },
+  {
+   "q": "我相信，他以后一定会＿＿得更好。",
+   "a": "发展",
+   "o": [
+    "阿姨",
+    "矿泉水",
+    "过去"
+   ],
+   "p": "Wǒ xiāngxìn, tā yǐhòu yídìng huì fāzhǎn de gèng hǎo.",
+   "v": "Tôi tin sau này anh ấy nhất định sẽ còn tiến xa hơn nữa."
+  },
+  {
+   "q": "只要一直＿＿，就能完成自己的目标。",
+   "a": "坚持",
+   "o": [
+    "学期",
+    "不久",
+    "春节"
+   ],
+   "p": "Zhǐyào yìzhí jiānchí, jiù néng wánchéng zìjǐ de mùbiāo.",
+   "v": "Chỉ cần luôn kiên trì là sẽ hoàn thành được mục tiêu của mình."
+  },
+  {
+   "q": "只要一直坚持，就能＿＿自己的目标。",
+   "a": "完成",
+   "o": [
+    "学期",
+    "不久",
+    "春节"
+   ],
+   "p": "Zhǐyào yìzhí jiānchí, jiù néng wánchéng zìjǐ de mùbiāo.",
+   "v": "Chỉ cần luôn kiên trì là sẽ hoàn thành được mục tiêu của mình."
+  },
+  {
+   "q": "第一次请外国朋友来家里过＿＿，我也很高兴。",
+   "a": "春节",
+   "o": [
+    "刚刚",
+    "刚",
+    "大概"
+   ],
+   "p": "Dì-yī cì qǐng wàiguó péngyou lái jiā li guò Chūnjié, wǒ yě hěn gāoxìng.",
+   "v": "Lần đầu mời bạn nước ngoài về nhà ăn Tết, tớ cũng vui lắm."
+  }
+ ]
+}

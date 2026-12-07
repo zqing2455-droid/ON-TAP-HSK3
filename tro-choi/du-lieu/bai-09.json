@@ -1,0 +1,513 @@
+{
+ "so": 9,
+ "han": "打不好没关系",
+ "sub": "26 từ mới + 2 danh từ riêng",
+ "pool": [
+  {
+   "h": "校园",
+   "p": "xiàoyuán",
+   "v": "khuôn viên trường",
+   "hv": "HIỆU VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "卡",
+   "p": "kǎ",
+   "v": "thẻ",
+   "hv": "CA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "球场",
+   "p": "qiúchǎng",
+   "v": "sân bóng",
+   "hv": "CẦU TRƯỜNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "练",
+   "p": "liàn",
+   "v": "luyện, tập",
+   "hv": "LUYỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "练习",
+   "p": "liànxí",
+   "v": "luyện tập; bài tập",
+   "hv": "LUYỆN TẬP",
+   "loai": "động từ"
+  },
+  {
+   "h": "网球",
+   "p": "wǎngqiú",
+   "v": "quần vợt, tennis",
+   "hv": "VÕNG CẦU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "比赛",
+   "p": "bǐsài",
+   "v": "trận đấu, cuộc thi; thi đấu",
+   "hv": "TỶ TÁI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "参加",
+   "p": "cānjiā",
+   "v": "tham gia, tham dự",
+   "hv": "THAM GIA",
+   "loai": "động từ"
+  },
+  {
+   "h": "运动会",
+   "p": "yùndònghuì",
+   "v": "đại hội thể thao, hội thao",
+   "hv": "VẬN ĐỘNG HỘI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "男生",
+   "p": "nánshēng",
+   "v": "nam sinh, con trai (trong lớp)",
+   "hv": "NAM SINH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "为了",
+   "p": "wèile",
+   "v": "để, vì (mục đích)",
+   "hv": "VỊ LIỄU",
+   "loai": "giới từ"
+  },
+  {
+   "h": "好多",
+   "p": "hǎoduō",
+   "v": "rất nhiều, bao nhiêu là",
+   "hv": "HẢO ĐA",
+   "loai": "số từ"
+  },
+  {
+   "h": "几乎",
+   "p": "jīhū",
+   "v": "gần như, hầu như",
+   "hv": "KỶ HỒ",
+   "loai": "phó từ"
+  },
+  {
+   "h": "只是",
+   "p": "zhǐshì",
+   "v": "chỉ là; có điều",
+   "hv": "CHỈ THỊ",
+   "loai": "phó từ"
+  },
+  {
+   "h": "啤酒",
+   "p": "píjiǔ",
+   "v": "bia",
+   "hv": "TỲ TỬU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "回",
+   "p": "huí",
+   "v": "lần, chuyện (lượng từ)",
+   "hv": "HỒI",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "紧张",
+   "p": "jǐnzhāng",
+   "v": "căng thẳng, hồi hộp",
+   "hv": "KHẨN TRƯƠNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "主要",
+   "p": "zhǔyào",
+   "v": "chính, chủ yếu",
+   "hv": "CHỦ YẾU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "影响",
+   "p": "yǐngxiǎng",
+   "v": "ảnh hưởng",
+   "hv": "ẢNH HƯỞNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "受到",
+   "p": "shòudào",
+   "v": "chịu, bị, nhận được",
+   "hv": "THỤ ĐÁO",
+   "loai": "động từ"
+  },
+  {
+   "h": "得分",
+   "p": "défēn",
+   "v": "ghi điểm; điểm số",
+   "hv": "ĐẮC PHÂN",
+   "loai": "động từ"
+  },
+  {
+   "h": "体育",
+   "p": "tǐyù",
+   "v": "thể thao",
+   "hv": "THỂ DỤC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "世界",
+   "p": "shìjiè",
+   "v": "thế giới",
+   "hv": "THẾ GIỚI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "运动员",
+   "p": "yùndòngyuán",
+   "v": "vận động viên",
+   "hv": "VẬN ĐỘNG VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "成绩",
+   "p": "chéngjì",
+   "v": "thành tích, điểm số",
+   "hv": "THÀNH TÍCH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "得到",
+   "p": "dédào",
+   "v": "được, đạt được",
+   "hv": "ĐẮC ĐÁO",
+   "loai": "động từ"
+  },
+  {
+   "h": "奥运会",
+   "p": "Àoyùnhuì",
+   "v": "Thế vận hội Olympic",
+   "hv": "ÁO VẬN HỘI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "刘长春",
+   "p": "Liú Chángchūn",
+   "v": "Lưu Trường Xuân (vận động viên)",
+   "hv": "LƯU TRƯỜNG XUÂN",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "＿＿很大，我带你走走吧。",
+   "a": "校园",
+   "o": [
+    "紧张",
+    "好多",
+    "为了"
+   ],
+   "p": "Xiàoyuán hěn dà, wǒ dài nǐ zǒuzou ba.",
+   "v": "Khuôn viên trường rộng lắm, để tớ dẫn cậu đi một vòng."
+  },
+  {
+   "q": "我昨天忘了还你校园＿＿了。",
+   "a": "卡",
+   "o": [
+    "参加",
+    "主要",
+    "好多"
+   ],
+   "p": "Wǒ zuótiān wàng le huán nǐ xiàoyuán kǎ le.",
+   "v": "Hôm qua tớ quên trả cậu thẻ sinh viên."
+  },
+  {
+   "q": "我正在＿＿打球呢，接了你的电话就跑过来了。",
+   "a": "球场",
+   "o": [
+    "紧张",
+    "回",
+    "几乎"
+   ],
+   "p": "Wǒ zhèngzài qiúchǎng dǎ qiú ne, jiē le nǐ de diànhuà jiù pǎo guòlái le.",
+   "v": "Tớ đang chơi bóng ở sân, nghe điện thoại cậu xong là chạy sang luôn."
+  },
+  {
+   "q": "听说为了准备运动会，你们几个男生每天都＿＿球。",
+   "a": "练",
+   "o": [
+    "影响",
+    "体育",
+    "奥运会"
+   ],
+   "p": "Tīngshuō wèile zhǔnbèi yùndònghuì, nǐmen jǐ ge nánshēng měi tiān dōu liàn qiú.",
+   "v": "Nghe nói để chuẩn bị hội thao, mấy bạn nam các cậu ngày nào cũng tập bóng."
+  },
+  {
+   "q": "我想参加网球比赛，最近一直在＿＿。",
+   "a": "练习",
+   "o": [
+    "回",
+    "紧张",
+    "校园"
+   ],
+   "p": "Wǒ xiǎng cānjiā wǎngqiú bǐsài, zuìjìn yìzhí zài liànxí.",
+   "v": "Tớ muốn thi tennis, dạo này cứ luyện suốt."
+  },
+  {
+   "q": "受到我爸爸的影响，我十几岁就开始打＿＿了。",
+   "a": "网球",
+   "o": [
+    "好多",
+    "得分",
+    "得到"
+   ],
+   "p": "Shòudào wǒ bàba de yǐngxiǎng, wǒ shí jǐ suì jiù kāishǐ dǎ wǎngqiú le.",
+   "v": "Chịu ảnh hưởng của bố, tôi mười mấy tuổi đã bắt đầu chơi tennis."
+  },
+  {
+   "q": "我想参加网球＿＿，最近一直在练习。",
+   "a": "比赛",
+   "o": [
+    "回",
+    "紧张",
+    "受到"
+   ],
+   "p": "Wǒ xiǎng cānjiā wǎngqiú bǐsài, zuìjìn yìzhí zài liànxí.",
+   "v": "Tớ muốn thi tennis, dạo này cứ luyện suốt."
+  },
+  {
+   "q": "你打算＿＿运动会吗？",
+   "a": "参加",
+   "o": [
+    "好多",
+    "为了",
+    "体育"
+   ],
+   "p": "Nǐ dǎsuàn cānjiā yùndònghuì ma?",
+   "v": "Cậu có định tham gia hội thao không?"
+  },
+  {
+   "q": "听说为了准备＿＿，你们几个男生每天都练球。",
+   "a": "运动会",
+   "o": [
+    "得分",
+    "只是",
+    "得到"
+   ],
+   "p": "Tīngshuō wèile zhǔnbèi yùndònghuì, nǐmen jǐ ge nánshēng měi tiān dōu liàn qiú.",
+   "v": "Nghe nói để chuẩn bị hội thao, mấy bạn nam các cậu ngày nào cũng tập bóng."
+  },
+  {
+   "q": "你们几个＿＿每天都练球。",
+   "a": "男生",
+   "o": [
+    "紧张",
+    "回",
+    "主要"
+   ],
+   "p": "Nǐmen jǐ ge nánshēng měi tiān dōu liàn qiú.",
+   "v": "Mấy bạn nam các cậu ngày nào cũng tập bóng."
+  },
+  {
+   "q": "听说＿＿准备运动会，你们几个男生每天都练球。",
+   "a": "为了",
+   "o": [
+    "影响",
+    "体育",
+    "奥运会"
+   ],
+   "p": "Tīngshuō wèile zhǔnbèi yùndònghuì, nǐmen jǐ ge nánshēng měi tiān dōu liàn qiú.",
+   "v": "Nghe nói để chuẩn bị hội thao, mấy bạn nam các cậu ngày nào cũng tập bóng."
+  },
+  {
+   "q": "我＿＿年没打羽毛球了，几乎忘了怎么打了。",
+   "a": "好多",
+   "o": [
+    "刘长春",
+    "啤酒",
+    "紧张"
+   ],
+   "p": "Wǒ hǎoduō nián méi dǎ yǔmáoqiú le, jīhū wàng le zěnme dǎ le.",
+   "v": "Bao nhiêu năm rồi tớ không đánh cầu lông, gần như quên cách đánh rồi."
+  },
+  {
+   "q": "我好多年没打羽毛球了，＿＿忘了怎么打了。",
+   "a": "几乎",
+   "o": [
+    "刘长春",
+    "啤酒",
+    "紧张"
+   ],
+   "p": "Wǒ hǎoduō nián méi dǎ yǔmáoqiú le, jīhū wàng le zěnme dǎ le.",
+   "v": "Bao nhiêu năm rồi tớ không đánh cầu lông, gần như quên cách đánh rồi."
+  },
+  {
+   "q": "你想得太多了！大家打球＿＿为了锻炼身体。",
+   "a": "只是",
+   "o": [
+    "得分",
+    "体育",
+    "练"
+   ],
+   "p": "Nǐ xiǎng de tài duō le! Dàjiā dǎ qiú zhǐshì wèile duànliàn shēntǐ.",
+   "v": "Cậu nghĩ nhiều quá! Mọi người chơi bóng chỉ là để rèn luyện sức khoẻ thôi."
+  },
+  {
+   "q": "你们先看，冰箱里有＿＿和饮料，我去拿一下。",
+   "a": "啤酒",
+   "o": [
+    "好多",
+    "主要",
+    "几乎"
+   ],
+   "p": "Nǐmen xiān kàn, bīngxiāng lǐ yǒu píjiǔ hé yǐnliào, wǒ qù ná yíxià.",
+   "v": "Các cậu xem trước đi, trong tủ lạnh có bia với nước ngọt, tớ đi lấy."
+  },
+  {
+   "q": "今天怎么＿＿事？总是踢不进去！",
+   "a": "回",
+   "o": [
+    "球场",
+    "只是",
+    "影响"
+   ],
+   "p": "Jīntiān zěnme huí shì? Zǒngshì tī bu jìnqù!",
+   "v": "Hôm nay làm sao thế không biết? Sút mãi không vào!"
+  },
+  {
+   "q": "别＿＿，你一定唱得很好！",
+   "a": "紧张",
+   "o": [
+    "为了",
+    "只是",
+    "几乎"
+   ],
+   "p": "Bié jǐnzhāng, nǐ yídìng chàng de hěn hǎo!",
+   "v": "Đừng hồi hộp, cậu nhất định hát hay!"
+  },
+  {
+   "q": "＿＿的球员没参加比赛，所以大家也都受到影响了。",
+   "a": "主要",
+   "o": [
+    "啤酒",
+    "卡",
+    "刘长春"
+   ],
+   "p": "Zhǔyào de qiúyuán méi cānjiā bǐsài, suǒyǐ dàjiā yě dōu shòudào yǐngxiǎng le.",
+   "v": "Cầu thủ chủ lực không đá, nên cả đội cũng bị ảnh hưởng."
+  },
+  {
+   "q": "主要的球员没参加比赛，所以大家也都受到＿＿了。",
+   "a": "影响",
+   "o": [
+    "回",
+    "为了",
+    "练"
+   ],
+   "p": "Zhǔyào de qiúyuán méi cānjiā bǐsài, suǒyǐ dàjiā yě dōu shòudào yǐngxiǎng le.",
+   "v": "Cầu thủ chủ lực không đá, nên cả đội cũng bị ảnh hưởng."
+  },
+  {
+   "q": "主要的球员没参加比赛，所以大家也都＿＿影响了。",
+   "a": "受到",
+   "o": [
+    "啤酒",
+    "卡",
+    "刘长春"
+   ],
+   "p": "Zhǔyào de qiúyuán méi cānjiā bǐsài, suǒyǐ dàjiā yě dōu shòudào yǐngxiǎng le.",
+   "v": "Cầu thủ chủ lực không đá, nên cả đội cũng bị ảnh hưởng."
+  },
+  {
+   "q": "现在几比几？谁＿＿了？",
+   "a": "得分",
+   "o": [
+    "紧张",
+    "男生",
+    "为了"
+   ],
+   "p": "Xiànzài jǐ bǐ jǐ? Shéi défēn le?",
+   "v": "Giờ tỉ số mấy – mấy? Ai ghi điểm rồi?"
+  },
+  {
+   "q": "我喜欢看＿＿比赛，最爱看的就是奥运会。",
+   "a": "体育",
+   "o": [
+    "练习",
+    "回",
+    "几乎"
+   ],
+   "p": "Wǒ xǐhuan kàn tǐyù bǐsài, zuì ài kàn de jiù shì Àoyùnhuì.",
+   "v": "Tôi thích xem thi đấu thể thao, thích nhất là Thế vận hội."
+  },
+  {
+   "q": "奥运会是＿＿上影响最大的体育比赛。",
+   "a": "世界",
+   "o": [
+    "受到",
+    "参加",
+    "只是"
+   ],
+   "p": "Àoyùnhuì shì shìjiè shang yǐngxiǎng zuì dà de tǐyù bǐsài.",
+   "v": "Thế vận hội là cuộc thi thể thao có ảnh hưởng lớn nhất thế giới."
+  },
+  {
+   "q": "第一位参加奥运会的中国＿＿是刘长春。",
+   "a": "运动员",
+   "o": [
+    "只是",
+    "得到",
+    "紧张"
+   ],
+   "p": "Dì yī wèi cānjiā Àoyùnhuì de Zhōngguó yùndòngyuán shì Liú Chángchūn.",
+   "v": "Vận động viên Trung Quốc đầu tiên dự Thế vận hội là Lưu Trường Xuân."
+  },
+  {
+   "q": "虽然他没有得到好＿＿，但是他让世界认识了中国。",
+   "a": "成绩",
+   "o": [
+    "练",
+    "几乎",
+    "主要"
+   ],
+   "p": "Suīrán tā méiyǒu dédào hǎo chéngjì, dànshì tā ràng shìjiè rènshi le Zhōngguó.",
+   "v": "Tuy không đạt thành tích tốt, nhưng anh ấy đã giúp thế giới biết đến Trung Quốc."
+  },
+  {
+   "q": "虽然他没有＿＿好成绩，但是他让世界认识了中国。",
+   "a": "得到",
+   "o": [
+    "比赛",
+    "网球",
+    "刘长春"
+   ],
+   "p": "Suīrán tā méiyǒu dédào hǎo chéngjì, dànshì tā ràng shìjiè rènshi le Zhōngguó.",
+   "v": "Tuy không đạt thành tích tốt, nhưng anh ấy đã giúp thế giới biết đến Trung Quốc."
+  },
+  {
+   "q": "第一位参加＿＿的中国运动员是刘长春。",
+   "a": "奥运会",
+   "o": [
+    "只是",
+    "得到",
+    "紧张"
+   ],
+   "p": "Dì yī wèi cānjiā Àoyùnhuì de Zhōngguó yùndòngyuán shì Liú Chángchūn.",
+   "v": "Vận động viên Trung Quốc đầu tiên dự Thế vận hội là Lưu Trường Xuân."
+  },
+  {
+   "q": "第一位参加奥运会的中国运动员是＿＿。",
+   "a": "刘长春",
+   "o": [
+    "只是",
+    "得到",
+    "紧张"
+   ],
+   "p": "Dì yī wèi cānjiā Àoyùnhuì de Zhōngguó yùndòngyuán shì Liú Chángchūn.",
+   "v": "Vận động viên Trung Quốc đầu tiên dự Thế vận hội là Lưu Trường Xuân."
+  }
+ ]
+}

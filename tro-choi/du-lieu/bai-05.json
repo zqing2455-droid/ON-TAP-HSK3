@@ -1,0 +1,484 @@
+{
+ "so": 5,
+ "han": "这样的照片才好看",
+ "sub": "27 từ mới",
+ "pool": [
+  {
+   "h": "总是",
+   "p": "zǒngshì",
+   "v": "luôn luôn, lúc nào cũng",
+   "hv": "TỔNG THỊ",
+   "loai": "phó từ"
+  },
+  {
+   "h": "终于",
+   "p": "zhōngyú",
+   "v": "cuối cùng (cũng)",
+   "hv": "CHUNG VU",
+   "loai": "phó từ"
+  },
+  {
+   "h": "山",
+   "p": "shān",
+   "v": "núi",
+   "hv": "SƠN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "爬",
+   "p": "pá",
+   "v": "leo, bò",
+   "hv": "BA",
+   "loai": "động từ"
+  },
+  {
+   "h": "锻炼",
+   "p": "duànliàn",
+   "v": "rèn luyện (thân thể)",
+   "hv": "ĐOÀN LUYỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "照",
+   "p": "zhào",
+   "v": "chụp (ảnh)",
+   "hv": "CHIẾU",
+   "loai": "động từ"
+  },
+  {
+   "h": "鞋",
+   "p": "xié",
+   "v": "giày",
+   "hv": "HÀI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "大衣",
+   "p": "dàyī",
+   "v": "áo khoác dày",
+   "hv": "ĐẠI Y",
+   "loai": "danh từ"
+  },
+  {
+   "h": "拍照",
+   "p": "pāizhào",
+   "v": "chụp ảnh",
+   "hv": "PHÁCH CHIẾU",
+   "loai": "động từ"
+  },
+  {
+   "h": "照相",
+   "p": "zhàoxiàng",
+   "v": "chụp ảnh",
+   "hv": "CHIẾU TƯỚNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "感兴趣",
+   "p": "gǎn xìngqù",
+   "v": "hứng thú, quan tâm",
+   "hv": "CẢM HỨNG THÚ",
+   "loai": "cụm cố định"
+  },
+  {
+   "h": "难看",
+   "p": "nánkàn",
+   "v": "xấu, khó coi",
+   "hv": "NAN KHÁN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "比较",
+   "p": "bǐjiào",
+   "v": "so sánh; tương đối, khá",
+   "hv": "TỶ GIẢO",
+   "loai": "động từ"
+  },
+  {
+   "h": "水平",
+   "p": "shuǐpíng",
+   "v": "trình độ",
+   "hv": "THUỶ BÌNH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "太阳",
+   "p": "tàiyáng",
+   "v": "mặt trời, nắng",
+   "hv": "THÁI DƯƠNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "树",
+   "p": "shù",
+   "v": "cây",
+   "hv": "THỤ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "干",
+   "p": "gàn",
+   "v": "làm",
+   "hv": "CÁN",
+   "loai": "động từ"
+  },
+  {
+   "h": "电",
+   "p": "diàn",
+   "v": "điện, pin",
+   "hv": "ĐIỆN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "收到",
+   "p": "shōudào",
+   "v": "nhận được",
+   "hv": "THU ĐÁO",
+   "loai": "động từ"
+  },
+  {
+   "h": "封",
+   "p": "fēng",
+   "v": "bức, lá (thư)",
+   "hv": "PHONG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "邮件",
+   "p": "yóujiàn",
+   "v": "thư, email",
+   "hv": "BƯU KIỆN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "难过",
+   "p": "nánguò",
+   "v": "buồn",
+   "hv": "NAN QUÁ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "哈哈",
+   "p": "hāhā",
+   "v": "ha ha",
+   "hv": "HA HA",
+   "loai": "thán từ"
+  },
+  {
+   "h": "音乐",
+   "p": "yīnyuè",
+   "v": "âm nhạc",
+   "hv": "ÂM NHẠC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "会",
+   "p": "huì",
+   "v": "buổi (họp, hoà nhạc…)",
+   "hv": "HỘI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "兴趣",
+   "p": "xìngqù",
+   "v": "hứng thú, sở thích",
+   "hv": "HỨNG THÚ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "结束",
+   "p": "jiéshù",
+   "v": "kết thúc",
+   "hv": "KẾT THÚC",
+   "loai": "động từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "这个星期＿＿阴天，今天终于晴了。",
+   "a": "总是",
+   "o": [
+    "锻炼",
+    "音乐",
+    "难过"
+   ],
+   "p": "Zhège xīngqī zǒngshì yīntiān, jīntiān zhōngyú qíng le.",
+   "v": "Cả tuần nay toàn âm u, hôm nay cuối cùng cũng nắng."
+  },
+  {
+   "q": "这个星期总是阴天，今天＿＿晴了。",
+   "a": "终于",
+   "o": [
+    "锻炼",
+    "音乐",
+    "难过"
+   ],
+   "p": "Zhège xīngqī zǒngshì yīntiān, jīntiān zhōngyú qíng le.",
+   "v": "Cả tuần nay toàn âm u, hôm nay cuối cùng cũng nắng."
+  },
+  {
+   "q": "现在天气好得很！我们去爬＿＿怎么样？",
+   "a": "山",
+   "o": [
+    "难看",
+    "拍照",
+    "难过"
+   ],
+   "p": "Xiànzài tiānqì hǎo de hěn! Wǒmen qù pá shān zěnmeyàng?",
+   "v": "Giờ trời đẹp cực! Mình đi leo núi nhé?"
+  },
+  {
+   "q": "我们去＿＿山怎么样？",
+   "a": "爬",
+   "o": [
+    "会",
+    "大衣",
+    "难过"
+   ],
+   "p": "Wǒmen qù pá shān zěnmeyàng?",
+   "v": "Mình đi leo núi nhé?"
+  },
+  {
+   "q": "好啊！又能＿＿身体，又能照好看的照片。",
+   "a": "锻炼",
+   "o": [
+    "树",
+    "太阳",
+    "封"
+   ],
+   "p": "Hǎo a! Yòu néng duànliàn shēntǐ, yòu néng zhào hǎokàn de zhàopiàn.",
+   "v": "Hay đấy! Vừa rèn luyện sức khoẻ, vừa chụp được ảnh đẹp."
+  },
+  {
+   "q": "我回去穿上运动＿＿，拿上大衣。",
+   "a": "鞋",
+   "o": [
+    "难看",
+    "收到",
+    "终于"
+   ],
+   "p": "Wǒ huíqu chuān shàng yùndòngxié, ná shàng dàyī.",
+   "v": "Tớ về đi giày thể thao, lấy áo khoác."
+  },
+  {
+   "q": "我回去穿上运动鞋，拿上＿＿。",
+   "a": "大衣",
+   "o": [
+    "难看",
+    "收到",
+    "终于"
+   ],
+   "p": "Wǒ huíqu chuān shàng yùndòngxié, ná shàng dàyī.",
+   "v": "Tớ về đi giày thể thao, lấy áo khoác."
+  },
+  {
+   "q": "我也喜欢＿＿，爬山的时候我给您照几张照片吧。",
+   "a": "拍照",
+   "o": [
+    "邮件",
+    "难看",
+    "兴趣"
+   ],
+   "p": "Wǒ yě xǐhuan pāizhào, pá shān de shíhou wǒ gěi nín zhào jǐ zhāng zhàopiàn ba.",
+   "v": "Em cũng thích chụp ảnh, lúc leo núi để em chụp cho chị mấy tấm nhé."
+  },
+  {
+   "q": "她对拍照一直很感兴趣，经常给我＿＿。",
+   "a": "照相",
+   "o": [
+    "封",
+    "难看",
+    "音乐"
+   ],
+   "p": "Tā duì pāizhào yìzhí hěn gǎn xìngqù, jīngcháng gěi wǒ zhàoxiàng.",
+   "v": "Con bé xưa nay rất mê chụp ảnh, hay chụp cho chị lắm."
+  },
+  {
+   "q": "她对拍照一直很＿＿，经常给我照相。",
+   "a": "感兴趣",
+   "o": [
+    "封",
+    "干",
+    "难看"
+   ],
+   "p": "Tā duì pāizhào yìzhí hěn gǎn xìngqù, jīngcháng gěi wǒ zhàoxiàng.",
+   "v": "Con bé xưa nay rất mê chụp ảnh, hay chụp cho chị lắm."
+  },
+  {
+   "q": "我觉得这张有点儿＿＿，那时候我不知道她在给我照相。",
+   "a": "难看",
+   "o": [
+    "终于",
+    "哈哈",
+    "树"
+   ],
+   "p": "Wǒ juéde zhè zhāng yǒudiǎnr nánkàn, nà shíhou wǒ bù zhīdào tā zài gěi wǒ zhàoxiàng.",
+   "v": "Chị thấy tấm này hơi xấu, lúc đó chị không biết nó đang chụp mình."
+  },
+  {
+   "q": "好，我可以＿＿一下你们两个谁的水平高。",
+   "a": "比较",
+   "o": [
+    "音乐",
+    "兴趣",
+    "会"
+   ],
+   "p": "Hǎo, wǒ kěyǐ bǐjiào yíxià nǐmen liǎng ge shéi de shuǐpíng gāo.",
+   "v": "Được, để chị so xem hai đứa ai chụp giỏi hơn."
+  },
+  {
+   "q": "我已经告诉了一飞，你的拍照＿＿比她高。",
+   "a": "水平",
+   "o": [
+    "照相",
+    "终于",
+    "比较"
+   ],
+   "p": "Wǒ yǐjīng gàosu le Yīfēi, nǐ de pāizhào shuǐpíng bǐ tā gāo.",
+   "v": "Chị đã bảo Nhất Phi là em chụp ảnh giỏi hơn nó."
+  },
+  {
+   "q": "这边没有＿＿，咱们去那边吧。",
+   "a": "太阳",
+   "o": [
+    "感兴趣",
+    "比较",
+    "难看"
+   ],
+   "p": "Zhèbiān méiyǒu tàiyáng, zánmen qù nàbiān ba.",
+   "v": "Bên này không có nắng, mình qua bên kia đi."
+  },
+  {
+   "q": "＿＿上飞来了几只鸟，我就看它们吧。",
+   "a": "树",
+   "o": [
+    "比较",
+    "锻炼",
+    "封"
+   ],
+   "p": "Shù shang fēi lái le jǐ zhī niǎo, wǒ jiù kàn tāmen ba.",
+   "v": "Trên cây có mấy con chim bay tới, chị nhìn chúng vậy."
+  },
+  {
+   "q": "明天又是星期天，我不知道应该＿＿什么。",
+   "a": "干",
+   "o": [
+    "总是",
+    "感兴趣",
+    "电"
+   ],
+   "p": "Míngtiān yòu shì xīngqītiān, wǒ bù zhīdào yīnggāi gàn shénme.",
+   "v": "Mai lại là chủ nhật, tớ không biết nên làm gì."
+  },
+  {
+   "q": "啊，手机没＿＿了。",
+   "a": "电",
+   "o": [
+    "难看",
+    "拍照",
+    "哈哈"
+   ],
+   "p": "Ā, shǒujī méi diàn le.",
+   "v": "Ối, điện thoại hết pin rồi."
+  },
+  {
+   "q": "家月，我＿＿了你的那封邮件。",
+   "a": "收到",
+   "o": [
+    "感兴趣",
+    "难看",
+    "哈哈"
+   ],
+   "p": "Jiāyuè, wǒ shōudào le nǐ de nà fēng yóujiàn.",
+   "v": "Gia Nguyệt ơi, chị nhận được email của em rồi."
+  },
+  {
+   "q": "我收到了一＿＿学校的邮件。",
+   "a": "封",
+   "o": [
+    "感兴趣",
+    "照相",
+    "终于"
+   ],
+   "p": "Wǒ shōudào le yì fēng xuéxiào de yóujiàn.",
+   "v": "Tôi nhận được một email của trường."
+  },
+  {
+   "q": "我马上给您发＿＿。",
+   "a": "邮件",
+   "o": [
+    "照",
+    "拍照",
+    "比较"
+   ],
+   "p": "Wǒ mǎshàng gěi nín fā yóujiàn.",
+   "v": "Tôi gửi email cho anh ngay."
+  },
+  {
+   "q": "你的拍照水平比她高，她＿＿得很，哈哈。",
+   "a": "难过",
+   "o": [
+    "邮件",
+    "音乐",
+    "鞋"
+   ],
+   "p": "Nǐ de pāizhào shuǐpíng bǐ tā gāo, tā nánguò de hěn, hāhā.",
+   "v": "Em chụp ảnh giỏi hơn nó, nó buồn thiu luôn, haha."
+  },
+  {
+   "q": "她难过得很，＿＿。",
+   "a": "哈哈",
+   "o": [
+    "大衣",
+    "音乐",
+    "山"
+   ],
+   "p": "Tā nánguò de hěn, hāhā.",
+   "v": "Nó buồn thiu luôn, haha."
+  },
+  {
+   "q": "你喜欢听什么样的＿＿？",
+   "a": "音乐",
+   "o": [
+    "难看",
+    "比较",
+    "锻炼"
+   ],
+   "p": "Nǐ xǐhuan tīng shénme yàng de yīnyuè?",
+   "v": "Cậu thích nghe loại nhạc nào?"
+  },
+  {
+   "q": "我送你一张明天下午音乐＿＿的门票。",
+   "a": "会",
+   "o": [
+    "照",
+    "锻炼",
+    "总是"
+   ],
+   "p": "Wǒ sòng nǐ yì zhāng míngtiān xiàwǔ yīnyuèhuì de ménpiào.",
+   "v": "Chị tặng em một vé buổi hoà nhạc chiều mai."
+  },
+  {
+   "q": "不知道你对中国的音乐有没有＿＿？",
+   "a": "兴趣",
+   "o": [
+    "照",
+    "难过",
+    "结束"
+   ],
+   "p": "Bù zhīdào nǐ duì Zhōngguó de yīnyuè yǒu méiyǒu xìngqù?",
+   "v": "Không biết em có thích nhạc Trung Quốc không?"
+  },
+  {
+   "q": "音乐会七点多＿＿。",
+   "a": "结束",
+   "o": [
+    "太阳",
+    "鞋",
+    "感兴趣"
+   ],
+   "p": "Yīnyuèhuì qī diǎn duō jiéshù.",
+   "v": "Buổi hoà nhạc hơn 7 giờ kết thúc."
+  }
+ ]
+}

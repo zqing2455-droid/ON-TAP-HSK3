@@ -1,0 +1,495 @@
+{
+ "so": 12,
+ "han": "这个季节天气变化很快",
+ "sub": "27 từ mới",
+ "pool": [
+  {
+   "h": "街",
+   "p": "jiē",
+   "v": "phố, đường phố",
+   "hv": "NHAI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "开花",
+   "p": "kāihuā",
+   "v": "nở hoa",
+   "hv": "KHAI HOA",
+   "loai": "động từ"
+  },
+  {
+   "h": "公园",
+   "p": "gōngyuán",
+   "v": "công viên",
+   "hv": "CÔNG VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "船",
+   "p": "chuán",
+   "v": "thuyền, tàu thuỷ",
+   "hv": "THUYỀN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "地方",
+   "p": "dìfang",
+   "v": "nơi, chỗ",
+   "hv": "ĐỊA PHƯƠNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "工作日",
+   "p": "gōngzuòrì",
+   "v": "ngày làm việc (thứ 2 – thứ 6)",
+   "hv": "CÔNG TÁC NHẬT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "刚才",
+   "p": "gāngcái",
+   "v": "vừa nãy, lúc nãy",
+   "hv": "CƯƠNG TÀI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "风",
+   "p": "fēng",
+   "v": "gió",
+   "hv": "PHONG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "刮",
+   "p": "guā",
+   "v": "(gió) thổi",
+   "hv": "QUÁT",
+   "loai": "động từ"
+  },
+  {
+   "h": "新闻",
+   "p": "xīnwén",
+   "v": "tin tức",
+   "hv": "TÂN VĂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "伞",
+   "p": "sǎn",
+   "v": "cái ô, dù",
+   "hv": "TÁN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "把",
+   "p": "bǎ",
+   "v": "cái, chiếc (vật có tay cầm)",
+   "hv": "BẢ",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "雨衣",
+   "p": "yǔyī",
+   "v": "áo mưa",
+   "hv": "VŨ Y",
+   "loai": "danh từ"
+  },
+  {
+   "h": "借",
+   "p": "jiè",
+   "v": "mượn; cho mượn",
+   "hv": "TÁ",
+   "loai": "động từ"
+  },
+  {
+   "h": "季节",
+   "p": "jìjié",
+   "v": "mùa",
+   "hv": "QUÝ TIẾT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "变",
+   "p": "biàn",
+   "v": "thay đổi, trở nên",
+   "hv": "BIẾN",
+   "loai": "động từ"
+  },
+  {
+   "h": "变化",
+   "p": "biànhuà",
+   "v": "sự thay đổi; thay đổi",
+   "hv": "BIẾN HOÁ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "冬天",
+   "p": "dōngtiān",
+   "v": "mùa đông",
+   "hv": "ĐÔNG THIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "常常",
+   "p": "chángcháng",
+   "v": "thường, hay",
+   "hv": "THƯỜNG THƯỜNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "关注",
+   "p": "guānzhù",
+   "v": "theo dõi, quan tâm (sát sao)",
+   "hv": "QUAN CHÚ",
+   "loai": "động từ"
+  },
+  {
+   "h": "四季",
+   "p": "sìjì",
+   "v": "bốn mùa",
+   "hv": "TỨ QUÝ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "春天",
+   "p": "chūntiān",
+   "v": "mùa xuân",
+   "hv": "XUÂN THIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "夏天",
+   "p": "xiàtiān",
+   "v": "mùa hè",
+   "hv": "HẠ THIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "秋天",
+   "p": "qiūtiān",
+   "v": "mùa thu",
+   "hv": "THU THIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "叶子",
+   "p": "yèzi",
+   "v": "lá cây",
+   "hv": "DIỆP TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "凉快",
+   "p": "liángkuai",
+   "v": "mát mẻ",
+   "hv": "LƯƠNG KHOÁI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "变成",
+   "p": "biànchéng",
+   "v": "biến thành, trở thành",
+   "hv": "BIẾN THÀNH",
+   "loai": "động từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "王老师，您看，这条＿＿上的树都开花了。",
+   "a": "街",
+   "o": [
+    "变",
+    "常常",
+    "借"
+   ],
+   "p": "Wáng lǎoshī, nín kàn, zhè tiáo jiē shang de shù dōu kāihuā le.",
+   "v": "Cô Vương, cô xem, cây trên phố này nở hoa hết rồi."
+  },
+  {
+   "q": "王老师，您看，这条街上的树都＿＿了。",
+   "a": "开花",
+   "o": [
+    "冬天",
+    "四季",
+    "雨衣"
+   ],
+   "p": "Wáng lǎoshī, nín kàn, zhè tiáo jiē shang de shù dōu kāihuā le.",
+   "v": "Cô Vương, cô xem, cây trên phố này nở hoa hết rồi."
+  },
+  {
+   "q": "星期天我常带孩子去＿＿。",
+   "a": "公园",
+   "o": [
+    "借",
+    "变",
+    "刮"
+   ],
+   "p": "Xīngqītiān wǒ cháng dài háizi qù gōngyuán.",
+   "v": "Chủ nhật tôi hay đưa con đi công viên."
+  },
+  {
+   "q": "你坐过＿＿吗？在下龙湾坐过。",
+   "a": "船",
+   "o": [
+    "刮",
+    "变",
+    "凉快"
+   ],
+   "p": "Nǐ zuòguo chuán ma? Zài Xiàlóngwān zuòguo.",
+   "v": "Bạn đi thuyền bao giờ chưa? Đi ở vịnh Hạ Long rồi."
+  },
+  {
+   "q": "我今天下午有课，不能去太远的＿＿。",
+   "a": "地方",
+   "o": [
+    "变成",
+    "刮",
+    "变"
+   ],
+   "p": "Wǒ jīntiān xiàwǔ yǒu kè, bù néng qù tài yuǎn de dìfang.",
+   "v": "Chiều nay cô có tiết dạy, không đi xa được."
+  },
+  {
+   "q": "去吧！今天是＿＿，人应该不多。",
+   "a": "工作日",
+   "o": [
+    "变",
+    "凉快",
+    "关注"
+   ],
+   "p": "Qù ba! Jīntiān shì gōngzuòrì, rén yīnggāi bù duō.",
+   "v": "Đi đi! Hôm nay ngày thường, chắc không đông người đâu."
+  },
+  {
+   "q": "＿＿还是大晴天呢，怎么突然就刮起风来了？",
+   "a": "刚才",
+   "o": [
+    "把",
+    "变",
+    "借"
+   ],
+   "p": "Gāngcái hái shì dà qíngtiān ne, zěnme tūrán jiù guā qǐ fēng lái le?",
+   "v": "Vừa nãy còn nắng chang chang, sao tự dưng nổi gió thế này?"
+  },
+  {
+   "q": "冬天不但冷，而且＿＿很大，我最不喜欢冬天。",
+   "a": "风",
+   "o": [
+    "刮",
+    "借",
+    "常常"
+   ],
+   "p": "Dōngtiān búdàn lěng, érqiě fēng hěn dà, wǒ zuì bù xǐhuan dōngtiān.",
+   "v": "Mùa đông không những lạnh mà gió còn to, tôi ghét mùa đông nhất."
+  },
+  {
+   "q": "外面＿＿大风了，别晒衣服了。",
+   "a": "刮",
+   "o": [
+    "船",
+    "街",
+    "把"
+   ],
+   "p": "Wàimiàn guā dàfēng le, bié shài yīfu le.",
+   "v": "Bên ngoài gió to rồi, đừng phơi quần áo nữa."
+  },
+  {
+   "q": "好像＿＿里说今天有雨。",
+   "a": "新闻",
+   "o": [
+    "常常",
+    "刮",
+    "变"
+   ],
+   "p": "Hǎoxiàng xīnwén li shuō jīntiān yǒu yǔ.",
+   "v": "Hình như tin tức bảo hôm nay có mưa."
+  },
+  {
+   "q": "我可以借给你，我车里有一把＿＿和一件雨衣。",
+   "a": "伞",
+   "o": [
+    "开花",
+    "凉快",
+    "关注"
+   ],
+   "p": "Wǒ kěyǐ jiègěi nǐ, wǒ chē li yǒu yì bǎ sǎn hé yí jiàn yǔyī.",
+   "v": "Cô cho em mượn, trong xe cô có một cái ô và một áo mưa."
+  },
+  {
+   "q": "我可以借给你，我车里有一＿＿伞和一件雨衣。",
+   "a": "把",
+   "o": [
+    "四季",
+    "变化",
+    "冬天"
+   ],
+   "p": "Wǒ kěyǐ jiègěi nǐ, wǒ chē li yǒu yì bǎ sǎn hé yí jiàn yǔyī.",
+   "v": "Cô cho em mượn, trong xe cô có một cái ô và một áo mưa."
+  },
+  {
+   "q": "我可以借给你，我车里有一把伞和一件＿＿。",
+   "a": "雨衣",
+   "o": [
+    "开花",
+    "凉快",
+    "关注"
+   ],
+   "p": "Wǒ kěyǐ jiègěi nǐ, wǒ chē li yǒu yì bǎ sǎn hé yí jiàn yǔyī.",
+   "v": "Cô cho em mượn, trong xe cô có một cái ô và một áo mưa."
+  },
+  {
+   "q": "我可以＿＿给你，我车里有一把伞和一件雨衣。",
+   "a": "借",
+   "o": [
+    "四季",
+    "变化",
+    "冬天"
+   ],
+   "p": "Wǒ kěyǐ jiègěi nǐ, wǒ chē li yǒu yì bǎ sǎn hé yí jiàn yǔyī.",
+   "v": "Cô cho em mượn, trong xe cô có một cái ô và một áo mưa."
+  },
+  {
+   "q": "这个＿＿天气变化很快。",
+   "a": "季节",
+   "o": [
+    "借",
+    "开花",
+    "凉快"
+   ],
+   "p": "Zhège jìjié tiānqì biànhuà hěn kuài.",
+   "v": "Mùa này thời tiết thay đổi nhanh lắm."
+  },
+  {
+   "q": "谢谢，希望下午天气能＿＿好。",
+   "a": "变",
+   "o": [
+    "凉快",
+    "叶子",
+    "风"
+   ],
+   "p": "Xièxie, xīwàng xiàwǔ tiānqì néng biàn hǎo.",
+   "v": "Cảm ơn cô, mong chiều trời đẹp lên."
+  },
+  {
+   "q": "这个季节天气＿＿很快。",
+   "a": "变化",
+   "o": [
+    "借",
+    "开花",
+    "凉快"
+   ],
+   "p": "Zhège jìjié tiānqì biànhuà hěn kuài.",
+   "v": "Mùa này thời tiết thay đổi nhanh lắm."
+  },
+  {
+   "q": "我觉得＿＿太冷了。",
+   "a": "冬天",
+   "o": [
+    "开花",
+    "刮",
+    "变"
+   ],
+   "p": "Wǒ juéde dōngtiān tài lěng le.",
+   "v": "Cô thấy mùa đông lạnh quá."
+  },
+  {
+   "q": "北京＿＿下雪，但听说今年就下了一次。",
+   "a": "常常",
+   "o": [
+    "凉快",
+    "变",
+    "关注"
+   ],
+   "p": "Běijīng chángcháng xià xuě, dàn tīngshuō jīnnián jiù xià le yí cì.",
+   "v": "Bắc Kinh hay có tuyết, nhưng nghe nói năm nay chỉ rơi có một lần."
+  },
+  {
+   "q": "我一直很＿＿越南队的比赛。",
+   "a": "关注",
+   "o": [
+    "刚才",
+    "新闻",
+    "把"
+   ],
+   "p": "Wǒ yìzhí hěn guānzhù Yuènán duì de bǐsài.",
+   "v": "Tôi vẫn luôn theo dõi các trận đấu của đội Việt Nam."
+  },
+  {
+   "q": "这一年多住下来，我还是更喜欢北京的＿＿。",
+   "a": "四季",
+   "o": [
+    "变成",
+    "刮",
+    "常常"
+   ],
+   "p": "Zhè yì nián duō zhù xiàlái, wǒ háishi gèng xǐhuan Běijīng de sìjì.",
+   "v": "Ở suốt hơn một năm, tôi vẫn thích bốn mùa của Bắc Kinh hơn."
+  },
+  {
+   "q": "＿＿来了，街上的树都开花了。",
+   "a": "春天",
+   "o": [
+    "变",
+    "凉快",
+    "刮"
+   ],
+   "p": "Chūntiān lái le, jiē shang de shù dōu kāihuā le.",
+   "v": "Mùa xuân đến rồi, cây trên phố nở hoa hết."
+  },
+  {
+   "q": "河内的＿＿很热。",
+   "a": "夏天",
+   "o": [
+    "凉快",
+    "借",
+    "常常"
+   ],
+   "p": "Hénèi de xiàtiān hěn rè.",
+   "v": "Mùa hè Hà Nội rất nóng."
+  },
+  {
+   "q": "＿＿是河内最好的季节。",
+   "a": "秋天",
+   "o": [
+    "关注",
+    "凉快",
+    "变成"
+   ],
+   "p": "Qiūtiān shì Hénèi zuì hǎo de jìjié.",
+   "v": "Mùa thu là mùa đẹp nhất của Hà Nội."
+  },
+  {
+   "q": "秋天树上的＿＿都变成了红色、黄色，非常漂亮。",
+   "a": "叶子",
+   "o": [
+    "关注",
+    "常常",
+    "把"
+   ],
+   "p": "Qiūtiān shù shang de yèzi dōu biànchéng le hóngsè, huángsè, fēicháng piàoliang.",
+   "v": "Mùa thu lá cây chuyển hết sang đỏ, vàng, đẹp vô cùng."
+  },
+  {
+   "q": "夏天白天很热，但是晚上比较＿＿。",
+   "a": "凉快",
+   "o": [
+    "关注",
+    "借",
+    "变"
+   ],
+   "p": "Xiàtiān báitiān hěn rè, dànshì wǎnshang bǐjiào liángkuai.",
+   "v": "Mùa hè ban ngày rất nóng, nhưng buổi tối khá mát."
+  },
+  {
+   "q": "秋天树上的叶子都＿＿了红色、黄色，非常漂亮。",
+   "a": "变成",
+   "o": [
+    "常常",
+    "伞",
+    "把"
+   ],
+   "p": "Qiūtiān shù shang de yèzi dōu biànchéng le hóngsè, huángsè, fēicháng piàoliang.",
+   "v": "Mùa thu lá cây chuyển hết sang đỏ, vàng, đẹp vô cùng."
+  }
+ ]
+}

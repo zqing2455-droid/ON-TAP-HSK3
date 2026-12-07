@@ -1,0 +1,495 @@
+{
+ "so": 17,
+ "han": "我要多向认真的人学习",
+ "sub": "27 từ mới",
+ "pool": [
+  {
+   "h": "楼梯",
+   "p": "lóutī",
+   "v": "cầu thang",
+   "hv": "LÂU THÊ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "害怕",
+   "p": "hàipà",
+   "v": "sợ",
+   "hv": "HẠI PHẠ",
+   "loai": "động từ"
+  },
+  {
+   "h": "错",
+   "p": "cuò",
+   "v": "lỗi, cái sai",
+   "hv": "THÁC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "生气",
+   "p": "shēngqì",
+   "v": "tức giận, giận",
+   "hv": "SINH KHÍ",
+   "loai": "động từ"
+  },
+  {
+   "h": "常见",
+   "p": "cháng jiàn",
+   "v": "thường gặp, phổ biến",
+   "hv": "THƯỜNG KIẾN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "聪明",
+   "p": "cōngmíng",
+   "v": "thông minh",
+   "hv": "THÔNG MINH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "认为",
+   "p": "rènwéi",
+   "v": "cho rằng, nhận định",
+   "hv": "NHẬN VI",
+   "loai": "động từ"
+  },
+  {
+   "h": "向",
+   "p": "xiàng",
+   "v": "về phía; với, từ (ai)",
+   "hv": "HƯỚNG",
+   "loai": "giới từ"
+  },
+  {
+   "h": "屋子",
+   "p": "wūzi",
+   "v": "căn phòng",
+   "hv": "ỐC TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "到处",
+   "p": "dàochù",
+   "v": "khắp nơi",
+   "hv": "ĐÁO XỨ",
+   "loai": "phó từ"
+  },
+  {
+   "h": "继续",
+   "p": "jìxù",
+   "v": "tiếp tục",
+   "hv": "KẾ TỤC",
+   "loai": "động từ"
+  },
+  {
+   "h": "同意",
+   "p": "tóngyì",
+   "v": "đồng ý",
+   "hv": "ĐỒNG Ý",
+   "loai": "động từ"
+  },
+  {
+   "h": "可",
+   "p": "kě",
+   "v": "nhưng",
+   "hv": "KHẢ",
+   "loai": "liên từ"
+  },
+  {
+   "h": "有关",
+   "p": "yǒuguān",
+   "v": "có liên quan, về",
+   "hv": "HỮU QUAN",
+   "loai": "động từ"
+  },
+  {
+   "h": "前天",
+   "p": "qiántiān",
+   "v": "hôm kia",
+   "hv": "TIỀN THIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "关机",
+   "p": "guānjī",
+   "v": "tắt máy",
+   "hv": "QUAN CƠ",
+   "loai": "động từ"
+  },
+  {
+   "h": "留学",
+   "p": "liúxué",
+   "v": "du học",
+   "hv": "LƯU HỌC",
+   "loai": "động từ"
+  },
+  {
+   "h": "国家",
+   "p": "guójiā",
+   "v": "đất nước",
+   "hv": "QUỐC GIA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "查",
+   "p": "chá",
+   "v": "tra, tìm hiểu",
+   "hv": "TRA",
+   "loai": "động từ"
+  },
+  {
+   "h": "有用",
+   "p": "yǒuyòng",
+   "v": "có ích",
+   "hv": "HỮU DỤNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "比如",
+   "p": "bǐrú",
+   "v": "ví dụ, chẳng hạn",
+   "hv": "TỶ NHƯ",
+   "loai": "động từ"
+  },
+  {
+   "h": "方向",
+   "p": "fāngxiàng",
+   "v": "phương hướng, hướng đi",
+   "hv": "PHƯƠNG HƯỚNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "回答",
+   "p": "huídá",
+   "v": "trả lời",
+   "hv": "HỒI ĐÁP",
+   "loai": "động từ"
+  },
+  {
+   "h": "容易",
+   "p": "róngyì",
+   "v": "dễ",
+   "hv": "DUNG DỊ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "难题",
+   "p": "nántí",
+   "v": "vấn đề khó",
+   "hv": "NAN ĐỀ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "真正",
+   "p": "zhēnzhèng",
+   "v": "thật sự",
+   "hv": "CHÂN CHÍNH",
+   "loai": "phó từ"
+  },
+  {
+   "h": "只有",
+   "p": "zhǐyǒu",
+   "v": "chỉ có (… mới …)",
+   "hv": "CHỈ HỮU",
+   "loai": "liên từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "你进去吧，我在＿＿那儿等你。",
+   "a": "楼梯",
+   "o": [
+    "同意",
+    "比如",
+    "关机"
+   ],
+   "p": "Nǐ jìnqu ba, wǒ zài lóutī nàr děng nǐ.",
+   "v": "Cậu vào đi, tớ đợi ở chỗ cầu thang."
+  },
+  {
+   "q": "我＿＿见李老师。",
+   "a": "害怕",
+   "o": [
+    "只有",
+    "楼梯",
+    "真正"
+   ],
+   "p": "Wǒ hàipà jiàn Lǐ lǎoshī.",
+   "v": "Tớ sợ gặp thầy Lý."
+  },
+  {
+   "q": "最近我做＿＿了好几件事，我怕李老师生气。",
+   "a": "错",
+   "o": [
+    "关机",
+    "回答",
+    "有用"
+   ],
+   "p": "Zuìjìn wǒ zuòcuò le hǎo jǐ jiàn shì, wǒ pà Lǐ lǎoshī shēngqì.",
+   "v": "Dạo này tớ làm sai mấy việc liền, tớ sợ thầy Lý giận."
+  },
+  {
+   "q": "最近我做错了好几件事，我怕李老师＿＿。",
+   "a": "生气",
+   "o": [
+    "有用",
+    "真正",
+    "楼梯"
+   ],
+   "p": "Zuìjìn wǒ zuòcuò le hǎo jǐ jiàn shì, wǒ pà Lǐ lǎoshī shēngqì.",
+   "v": "Dạo này tớ làm sai mấy việc liền, tớ sợ thầy Lý giận."
+  },
+  {
+   "q": "你想多了，做错事情是很＿＿的。",
+   "a": "常见",
+   "o": [
+    "屋子",
+    "害怕",
+    "回答"
+   ],
+   "p": "Nǐ xiǎng duō le, zuòcuò shìqing shì hěn chángjiàn de.",
+   "v": "Cậu nghĩ nhiều quá rồi, làm sai là chuyện rất bình thường mà."
+  },
+  {
+   "q": "你的孩子真＿＿！",
+   "a": "聪明",
+   "o": [
+    "真正",
+    "认为",
+    "向"
+   ],
+   "p": "Nǐ de háizi zhēn cōngmíng!",
+   "v": "Con bạn thông minh thật!"
+  },
+  {
+   "q": "因为他们＿＿事情简单，就不会认真去做了。",
+   "a": "认为",
+   "o": [
+    "方向",
+    "国家",
+    "难题"
+   ],
+   "p": "Yīnwèi tāmen rènwéi shìqing jiǎndān, jiù bú huì rènzhēn qù zuò le.",
+   "v": "Vì họ cho là việc dễ nên không làm cẩn thận."
+  },
+  {
+   "q": "别再＿＿前走了，李老师的办公室已经到了。",
+   "a": "向",
+   "o": [
+    "继续",
+    "错",
+    "只有"
+   ],
+   "p": "Bié zài xiàng qián zǒu le, Lǐ lǎoshī de bàngōngshì yǐjīng dào le.",
+   "v": "Đừng đi tiếp nữa, tới văn phòng thầy Lý rồi."
+  },
+  {
+   "q": "我记得那个＿＿里有些跟电脑有关的书，我去找找。",
+   "a": "屋子",
+   "o": [
+    "可",
+    "认为",
+    "向"
+   ],
+   "p": "Wǒ jìde nàge wūzi li yǒuxiē gēn diànnǎo yǒuguān de shū, wǒ qù zhǎozhao.",
+   "v": "Tớ nhớ phòng kia có mấy cuốn về máy tính, để tớ đi tìm."
+  },
+  {
+   "q": "同学们都在＿＿找工作呢。",
+   "a": "到处",
+   "o": [
+    "有用",
+    "错",
+    "查"
+   ],
+   "p": "Tóngxuémen dōu zài dàochù zhǎo gōngzuò ne.",
+   "v": "Các bạn đang đi tìm việc khắp nơi kìa."
+  },
+  {
+   "q": "我不想现在就工作，还想＿＿学习。",
+   "a": "继续",
+   "o": [
+    "有用",
+    "方向",
+    "国家"
+   ],
+   "p": "Wǒ bù xiǎng xiànzài jiù gōngzuò, hái xiǎng jìxù xuéxí.",
+   "v": "Tớ chưa muốn đi làm ngay, còn muốn học tiếp."
+  },
+  {
+   "q": "我不想现在就工作，还想继续学习，我爸妈也＿＿。",
+   "a": "同意",
+   "o": [
+    "楼梯",
+    "错",
+    "国家"
+   ],
+   "p": "Wǒ bù xiǎng xiànzài jiù gōngzuò, hái xiǎng jìxù xuéxí, wǒ bàmā yě tóngyì.",
+   "v": "Tớ chưa muốn đi làm ngay, còn muốn học tiếp, bố mẹ tớ cũng đồng ý rồi."
+  },
+  {
+   "q": "＿＿我还没想好学什么，所以来图书馆看看。",
+   "a": "可",
+   "o": [
+    "比如",
+    "错",
+    "留学"
+   ],
+   "p": "Kě wǒ hái méi xiǎnghǎo xué shénme, suǒyǐ lái túshūguǎn kànkan.",
+   "v": "Nhưng tớ chưa nghĩ ra học gì, nên lên thư viện xem thử."
+  },
+  {
+   "q": "你可以去看看跟电脑＿＿系的书。",
+   "a": "有关",
+   "o": [
+    "楼梯",
+    "常见",
+    "国家"
+   ],
+   "p": "Nǐ kěyǐ qù kànkan gēn diànnǎo yǒu guānxi de shū.",
+   "v": "Cậu thử xem sách liên quan đến máy tính đi."
+  },
+  {
+   "q": "＿＿我看见家月了，她告诉我你打算继续留学？",
+   "a": "前天",
+   "o": [
+    "聪明",
+    "关机",
+    "比如"
+   ],
+   "p": "Qiántiān wǒ kànjiàn Jiāyuè le, tā gàosu wǒ nǐ dǎsuàn jìxù liúxué?",
+   "v": "Hôm kia tớ gặp Gia Nguyệt, cậu ấy bảo cậu định đi du học tiếp à?"
+  },
+  {
+   "q": "天中，你的手机怎么＿＿了？",
+   "a": "关机",
+   "o": [
+    "只有",
+    "难题",
+    "常见"
+   ],
+   "p": "Tiānzhōng, nǐ de shǒujī zěnme guānjī le?",
+   "v": "Thiên Trung, sao điện thoại cậu tắt máy thế?"
+  },
+  {
+   "q": "有的打算出国＿＿，还有的决定先找工作。",
+   "a": "留学",
+   "o": [
+    "难题",
+    "前天",
+    "可"
+   ],
+   "p": "Yǒude dǎsuàn chūguó liúxué, hái yǒude juédìng xiān zhǎo gōngzuò.",
+   "v": "Có người định ra nước ngoài du học, cũng có người quyết định đi làm trước."
+  },
+  {
+   "q": "我还没想好学什么，更没想好去哪个＿＿。",
+   "a": "国家",
+   "o": [
+    "生气",
+    "容易",
+    "查"
+   ],
+   "p": "Wǒ hái méi xiǎnghǎo xué shénme, gèng méi xiǎnghǎo qù nǎge guójiā.",
+   "v": "Tớ chưa nghĩ ra học gì, càng chưa nghĩ ra đi nước nào."
+  },
+  {
+   "q": "这个字我不认得，我＿＿一下词典。",
+   "a": "查",
+   "o": [
+    "前天",
+    "容易",
+    "有用"
+   ],
+   "p": "Zhège zì wǒ bú rènde, wǒ chá yíxià cídiǎn.",
+   "v": "Chữ này tôi không biết, tôi tra từ điển một chút."
+  },
+  {
+   "q": "我给你介绍几个＿＿的网站。",
+   "a": "有用",
+   "o": [
+    "方向",
+    "关机",
+    "只有"
+   ],
+   "p": "Wǒ gěi nǐ jièshào jǐ ge yǒuyòng de wǎngzhàn.",
+   "v": "Tớ giới thiệu cho cậu mấy trang web hữu ích."
+  },
+  {
+   "q": "＿＿可以去北京、上海这样的大城市。",
+   "a": "比如",
+   "o": [
+    "国家",
+    "到处",
+    "方向"
+   ],
+   "p": "Bǐrú kěyǐ qù Běijīng, Shànghǎi zhèyàng de dà chéngshì.",
+   "v": "Ví dụ có thể đến những thành phố lớn như Bắc Kinh, Thượng Hải."
+  },
+  {
+   "q": "我也问了几个同学，大家选择的＿＿都不同。",
+   "a": "方向",
+   "o": [
+    "容易",
+    "回答",
+    "常见"
+   ],
+   "p": "Wǒ yě wèn le jǐ ge tóngxué, dàjiā xuǎnzé de fāngxiàng dōu bù tóng.",
+   "v": "Tôi cũng hỏi vài bạn, mỗi người chọn một hướng khác nhau."
+  },
+  {
+   "q": "这个问题我还没想清楚怎么＿＿他。",
+   "a": "回答",
+   "o": [
+    "聪明",
+    "常见",
+    "可"
+   ],
+   "p": "Zhège wèntí wǒ hái méi xiǎng qīngchu zěnme huídá tā.",
+   "v": "Câu hỏi này tôi vẫn chưa nghĩ ra trả lời anh ấy thế nào."
+  },
+  {
+   "q": "这个问题真不＿＿回答。",
+   "a": "容易",
+   "o": [
+    "屋子",
+    "难题",
+    "认为"
+   ],
+   "p": "Zhège wèntí zhēn bù róngyì huídá.",
+   "v": "Câu hỏi này thật không dễ trả lời."
+  },
+  {
+   "q": "对我来说，想清楚“真正喜欢什么”是个＿＿。",
+   "a": "难题",
+   "o": [
+    "聪明",
+    "容易",
+    "只有"
+   ],
+   "p": "Duì wǒ lái shuō, xiǎng qīngchu “zhēnzhèng xǐhuan shénme” shì ge nántí.",
+   "v": "Với tôi, nghĩ cho rõ “mình thật sự thích gì” là một bài toán khó."
+  },
+  {
+   "q": "只有想清楚自己＿＿喜欢什么，才能做出最合适的选择。",
+   "a": "真正",
+   "o": [
+    "难题",
+    "有用",
+    "错"
+   ],
+   "p": "Zhǐyǒu xiǎng qīngchu zìjǐ zhēnzhèng xǐhuan shénme, cái néng zuòchū zuì héshì de xuǎnzé.",
+   "v": "Chỉ khi nghĩ rõ bản thân thật sự thích gì mới đưa ra được lựa chọn phù hợp nhất."
+  },
+  {
+   "q": "＿＿想清楚自己真正喜欢什么，才能做出最合适的选择。",
+   "a": "只有",
+   "o": [
+    "难题",
+    "有用",
+    "错"
+   ],
+   "p": "Zhǐyǒu xiǎng qīngchu zìjǐ zhēnzhèng xǐhuan shénme, cái néng zuòchū zuì héshì de xuǎnzé.",
+   "v": "Chỉ khi nghĩ rõ bản thân thật sự thích gì mới đưa ra được lựa chọn phù hợp nhất."
+  }
+ ]
+}

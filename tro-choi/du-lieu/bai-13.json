@@ -1,0 +1,502 @@
+{
+ "so": 13,
+ "han": "我的新邻居来自英国",
+ "sub": "27 từ mới + 1 danh từ riêng",
+ "pool": [
+  {
+   "h": "请客",
+   "p": "qǐngkè",
+   "v": "mời (ăn), đãi",
+   "hv": "THỈNH KHÁCH",
+   "loai": "động từ"
+  },
+  {
+   "h": "加",
+   "p": "jiā",
+   "v": "thêm",
+   "hv": "GIA",
+   "loai": "động từ"
+  },
+  {
+   "h": "南方",
+   "p": "nánfāng",
+   "v": "miền Nam, phương Nam",
+   "hv": "NAM PHƯƠNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "北方",
+   "p": "běifāng",
+   "v": "miền Bắc, phương Bắc",
+   "hv": "BẮC PHƯƠNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "做法",
+   "p": "zuòfǎ",
+   "v": "cách làm",
+   "hv": "TỐ PHÁP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "不同",
+   "p": "bù tóng",
+   "v": "khác, không giống",
+   "hv": "BẤT ĐỒNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "做客",
+   "p": "zuòkè",
+   "v": "làm khách, đến chơi nhà",
+   "hv": "TỐ KHÁCH",
+   "loai": "động từ"
+  },
+  {
+   "h": "的话",
+   "p": "dehuà",
+   "v": "nếu (thì)",
+   "hv": "ĐÍCH THOẠI",
+   "loai": "trợ từ"
+  },
+  {
+   "h": "邻居",
+   "p": "línjū",
+   "v": "hàng xóm",
+   "hv": "LÂN CƯ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "客人",
+   "p": "kèrén",
+   "v": "khách",
+   "hv": "KHÁCH NHÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "放心",
+   "p": "fàngxīn",
+   "v": "yên tâm",
+   "hv": "PHÓNG TÂM",
+   "loai": "động từ"
+  },
+  {
+   "h": "酒",
+   "p": "jiǔ",
+   "v": "rượu",
+   "hv": "TỬU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "放",
+   "p": "fàng",
+   "v": "đặt, để, cất",
+   "hv": "PHÓNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "晚会",
+   "p": "wǎnhuì",
+   "v": "buổi tiệc tối, dạ hội",
+   "hv": "VÃN HỘI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "礼物",
+   "p": "lǐwù",
+   "v": "quà",
+   "hv": "LỄ VẬT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "画家",
+   "p": "huàjiā",
+   "v": "hoạ sĩ",
+   "hv": "HỌA GIA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "盘子",
+   "p": "pánzi",
+   "v": "cái đĩa",
+   "hv": "BÀN TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "聊天儿",
+   "p": "liáotiānr",
+   "v": "nói chuyện, tán gẫu",
+   "hv": "LIÊU THIÊN NHI",
+   "loai": "động từ"
+  },
+  {
+   "h": "一边",
+   "p": "yìbiān",
+   "v": "vừa … (vừa …)",
+   "hv": "NHẤT BIÊN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "来自",
+   "p": "láizì",
+   "v": "đến từ",
+   "hv": "LAI TỰ",
+   "loai": "động từ"
+  },
+  {
+   "h": "夫妻",
+   "p": "fūqī",
+   "v": "vợ chồng",
+   "hv": "PHU THÊ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "地图",
+   "p": "dìtú",
+   "v": "bản đồ",
+   "hv": "ĐỊA ĐỒ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "点",
+   "p": "diǎn",
+   "v": "chấm, điểm",
+   "hv": "ĐIỂM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "东方",
+   "p": "dōngfāng",
+   "v": "phương Đông",
+   "hv": "ĐÔNG PHƯƠNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "文化",
+   "p": "wénhuà",
+   "v": "văn hoá",
+   "hv": "VĂN HOÁ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "感到",
+   "p": "gǎndào",
+   "v": "cảm thấy",
+   "hv": "CẢM ĐÁO",
+   "loai": "động từ"
+  },
+  {
+   "h": "直到",
+   "p": "zhídào",
+   "v": "mãi cho đến, tận",
+   "hv": "TRỰC ĐÁO",
+   "loai": "động từ"
+  },
+  {
+   "h": "英国",
+   "p": "Yīngguó",
+   "v": "nước Anh",
+   "hv": "ANH QUỐC",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "今天我＿＿，你们想吃什么就点什么！",
+   "a": "请客",
+   "o": [
+    "地图",
+    "文化",
+    "礼物"
+   ],
+   "p": "Jīntiān wǒ qǐngkè, nǐmen xiǎng chī shénme jiù diǎn shénme!",
+   "v": "Hôm nay em mời, mọi người muốn ăn gì cứ gọi!"
+  },
+  {
+   "q": "咱们只点了一个鸡肉，再＿＿几个肉菜吧。",
+   "a": "加",
+   "o": [
+    "晚会",
+    "邻居",
+    "地图"
+   ],
+   "p": "Zánmen zhǐ diǎn le yí ge jīròu, zài jiā jǐ ge ròucài ba.",
+   "v": "Mình mới gọi có một món gà, thêm vài món thịt nữa đi."
+  },
+  {
+   "q": "＿＿菜跟你们北方菜的做法不同。",
+   "a": "南方",
+   "o": [
+    "一边",
+    "加",
+    "做客"
+   ],
+   "p": "Nánfāng cài gēn nǐmen běifāng cài de zuòfǎ bù tóng.",
+   "v": "Món miền Nam nấu khác với món miền Bắc của mọi người."
+  },
+  {
+   "q": "南方菜跟你们＿＿菜的做法不同。",
+   "a": "北方",
+   "o": [
+    "一边",
+    "加",
+    "做客"
+   ],
+   "p": "Nánfāng cài gēn nǐmen běifāng cài de zuòfǎ bù tóng.",
+   "v": "Món miền Nam nấu khác với món miền Bắc của mọi người."
+  },
+  {
+   "q": "南方菜跟你们北方菜的＿＿不同。",
+   "a": "做法",
+   "o": [
+    "一边",
+    "加",
+    "做客"
+   ],
+   "p": "Nánfāng cài gēn nǐmen běifāng cài de zuòfǎ bù tóng.",
+   "v": "Món miền Nam nấu khác với món miền Bắc của mọi người."
+  },
+  {
+   "q": "南方菜跟你们北方菜的做法＿＿。",
+   "a": "不同",
+   "o": [
+    "晚会",
+    "一边",
+    "点"
+   ],
+   "p": "Nánfāng cài gēn nǐmen běifāng cài de zuòfǎ bù tóng.",
+   "v": "Món miền Nam nấu khác với món miền Bắc của mọi người."
+  },
+  {
+   "q": "你们有时间的话，就来我家＿＿。",
+   "a": "做客",
+   "o": [
+    "礼物",
+    "夫妻",
+    "东方"
+   ],
+   "p": "Nǐmen yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè.",
+   "v": "Mọi người rảnh thì đến nhà tôi chơi."
+  },
+  {
+   "q": "你们有时间＿＿，就来我家做客。",
+   "a": "的话",
+   "o": [
+    "请客",
+    "礼物",
+    "夫妻"
+   ],
+   "p": "Nǐmen yǒu shíjiān dehuà, jiù lái wǒ jiā zuòkè.",
+   "v": "Mọi người rảnh thì đến nhà tôi chơi."
+  },
+  {
+   "q": "第一次请新＿＿来做客，总是担心有什么没准备好。",
+   "a": "邻居",
+   "o": [
+    "直到",
+    "加",
+    "感到"
+   ],
+   "p": "Dì-yī cì qǐng xīn línjū lái zuòkè, zǒngshì dānxīn yǒu shénme méi zhǔnbèi hǎo.",
+   "v": "Lần đầu mời hàng xóm mới đến chơi, cứ lo còn gì chưa chuẩn bị xong."
+  },
+  {
+   "q": "我把饮料和酒都放进冰箱里了，＿＿来了再拿出来。",
+   "a": "客人",
+   "o": [
+    "一边",
+    "请客",
+    "不同"
+   ],
+   "p": "Wǒ bǎ yǐnliào hé jiǔ dōu fàng jìn bīngxiāng li le, kèrén lái le zài ná chūlai.",
+   "v": "Anh cất nước ngọt với rượu vào tủ lạnh hết rồi, khách đến lấy ra sau."
+  },
+  {
+   "q": "＿＿吧，我帮你看了，都已经准备好了。",
+   "a": "放心",
+   "o": [
+    "不同",
+    "英国",
+    "一边"
+   ],
+   "p": "Fàngxīn ba, wǒ bāng nǐ kàn le, dōu yǐjīng zhǔnbèi hǎo le.",
+   "v": "Yên tâm đi, anh xem giúp em rồi, chuẩn bị xong hết rồi."
+  },
+  {
+   "q": "对不起，我开车，不能喝＿＿。",
+   "a": "酒",
+   "o": [
+    "聊天儿",
+    "加",
+    "感到"
+   ],
+   "p": "Duìbuqǐ, wǒ kāichē, bù néng hē jiǔ.",
+   "v": "Xin lỗi, tôi lái xe, không uống rượu được."
+  },
+  {
+   "q": "我把饮料和酒都＿＿进冰箱里了。",
+   "a": "放",
+   "o": [
+    "一边",
+    "盘子",
+    "晚会"
+   ],
+   "p": "Wǒ bǎ yǐnliào hé jiǔ dōu fàng jìn bīngxiāng li le.",
+   "v": "Anh cất nước ngọt với rượu vào tủ lạnh hết rồi."
+  },
+  {
+   "q": "谢谢你们来参加我儿子的生日＿＿。",
+   "a": "晚会",
+   "o": [
+    "做客",
+    "不同",
+    "放"
+   ],
+   "p": "Xièxie nǐmen lái cānjiā wǒ érzi de shēngrì wǎnhuì.",
+   "v": "Cảm ơn mọi người đến dự tiệc sinh nhật con trai tôi."
+  },
+  {
+   "q": "我准备了一个小＿＿，希望你喜欢！",
+   "a": "礼物",
+   "o": [
+    "来自",
+    "请客",
+    "做客"
+   ],
+   "p": "Wǒ zhǔnbèi le yí ge xiǎo lǐwù, xīwàng nǐ xǐhuan!",
+   "v": "Chú có chuẩn bị một món quà nhỏ, mong cháu thích!"
+  },
+  {
+   "q": "对，我想做一名＿＿。",
+   "a": "画家",
+   "o": [
+    "的话",
+    "不同",
+    "请客"
+   ],
+   "p": "Duì, wǒ xiǎng zuò yì míng huàjiā.",
+   "v": "Vâng, cháu muốn làm hoạ sĩ."
+  },
+  {
+   "q": "我去把＿＿拿过来，咱们一边吃蛋糕，一边聊天儿吧。",
+   "a": "盘子",
+   "o": [
+    "放",
+    "不同",
+    "请客"
+   ],
+   "p": "Wǒ qù bǎ pánzi ná guòlai, zánmen yìbiān chī dàngāo, yìbiān liáotiānr ba.",
+   "v": "Để tôi đi lấy đĩa, mình vừa ăn bánh vừa nói chuyện nhé."
+  },
+  {
+   "q": "今天我看见你和新同学＿＿了。",
+   "a": "聊天儿",
+   "o": [
+    "英国",
+    "邻居",
+    "地图"
+   ],
+   "p": "Jīntiān wǒ kànjiàn nǐ hé xīn tóngxué liáotiānr le.",
+   "v": "Hôm nay mình thấy cậu nói chuyện với bạn mới đấy."
+  },
+  {
+   "q": "我的新邻居是＿＿英国的夫妻。",
+   "a": "来自",
+   "o": [
+    "地图",
+    "东方",
+    "一边"
+   ],
+   "p": "Wǒ de xīn línjū shì láizì Yīngguó de fūqī.",
+   "v": "Hàng xóm mới của tôi là một cặp vợ chồng đến từ Anh."
+  },
+  {
+   "q": "我家旁边住着一对＿＿。",
+   "a": "夫妻",
+   "o": [
+    "放",
+    "请客",
+    "一边"
+   ],
+   "p": "Wǒ jiā pángbiān zhùzhe yí duì fūqī.",
+   "v": "Cạnh nhà tôi có một cặp vợ chồng ở."
+  },
+  {
+   "q": "他家有一张世界＿＿，上面每一个红点都是他们去过的地方。",
+   "a": "地图",
+   "o": [
+    "的话",
+    "加",
+    "来自"
+   ],
+   "p": "Tā jiā yǒu yì zhāng shìjiè dìtú, shàngmiàn měi yí ge hóng diǎn dōu shì tāmen qù guo de dìfang.",
+   "v": "Nhà họ có một tấm bản đồ thế giới, mỗi chấm đỏ trên đó là một nơi họ từng đến."
+  },
+  {
+   "q": "上面每一个红＿＿都是他们去过的地方。",
+   "a": "点",
+   "o": [
+    "直到",
+    "请客",
+    "不同"
+   ],
+   "p": "Shàngmiàn měi yí ge hóng diǎn dōu shì tāmen qù guo de dìfang.",
+   "v": "Mỗi chấm đỏ trên đó là một nơi họ từng đến."
+  },
+  {
+   "q": "他们感到＿＿的文化很特别，就开始学习中文。",
+   "a": "东方",
+   "o": [
+    "不同",
+    "做客",
+    "来自"
+   ],
+   "p": "Tāmen gǎndào dōngfāng de wénhuà hěn tèbié, jiù kāishǐ xuéxí Zhōngwén.",
+   "v": "Họ thấy văn hoá phương Đông rất đặc biệt nên bắt đầu học tiếng Trung."
+  },
+  {
+   "q": "他们感到东方的＿＿很特别。",
+   "a": "文化",
+   "o": [
+    "放心",
+    "做客",
+    "不同"
+   ],
+   "p": "Tāmen gǎndào dōngfāng de wénhuà hěn tèbié.",
+   "v": "Họ thấy văn hoá phương Đông rất đặc biệt."
+  },
+  {
+   "q": "他们＿＿东方的文化很特别。",
+   "a": "感到",
+   "o": [
+    "客人",
+    "南方",
+    "做法"
+   ],
+   "p": "Tāmen gǎndào dōngfāng de wénhuà hěn tèbié.",
+   "v": "Họ thấy văn hoá phương Đông rất đặc biệt."
+  },
+  {
+   "q": "那天我跟他们一边喝红茶，一边聊天儿，＿＿十二点多才回家。",
+   "a": "直到",
+   "o": [
+    "酒",
+    "客人",
+    "地图"
+   ],
+   "p": "Nà tiān wǒ gēn tāmen yìbiān hē hóngchá, yìbiān liáotiānr, zhídào shí'èr diǎn duō cái huí jiā.",
+   "v": "Hôm đó tôi vừa uống trà vừa trò chuyện với họ, mãi hơn mười hai giờ mới về."
+  },
+  {
+   "q": "我的新邻居是来自＿＿的夫妻。",
+   "a": "英国",
+   "o": [
+    "放",
+    "一边",
+    "的话"
+   ],
+   "p": "Wǒ de xīn línjū shì láizì Yīngguó de fūqī.",
+   "v": "Hàng xóm mới của tôi là một cặp vợ chồng đến từ Anh."
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "so": 7,
+ "han": "那条裙子比短裤更好看",
+ "sub": "27 từ mới",
+ "pool": [
+  {
+   "h": "自行车",
+   "p": "zìxíngchē",
+   "v": "xe đạp",
+   "hv": "TỰ HÀNH XA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "辆",
+   "p": "liàng",
+   "v": "chiếc (xe)",
+   "hv": "LƯỢNG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "旧",
+   "p": "jiù",
+   "v": "cũ",
+   "hv": "CỰU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "矮",
+   "p": "ǎi",
+   "v": "thấp, lùn",
+   "hv": "ẢI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "试",
+   "p": "shì",
+   "v": "thử",
+   "hv": "THÍ",
+   "loai": "động từ"
+  },
+  {
+   "h": "黄色",
+   "p": "huángsè",
+   "v": "màu vàng",
+   "hv": "HOÀNG SẮC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "短裤",
+   "p": "duǎnkù",
+   "v": "quần short, quần đùi",
+   "hv": "ĐOẢN KHỐ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "裙子",
+   "p": "qúnzi",
+   "v": "váy",
+   "hv": "QUẦN TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "大小",
+   "p": "dàxiǎo",
+   "v": "kích cỡ, size",
+   "hv": "ĐẠI TIỂU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "合适",
+   "p": "héshì",
+   "v": "vừa, phù hợp",
+   "hv": "HỢP THÍCH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "更",
+   "p": "gèng",
+   "v": "hơn, càng",
+   "hv": "CÁNH",
+   "loai": "phó từ"
+  },
+  {
+   "h": "决定",
+   "p": "juédìng",
+   "v": "quyết định",
+   "hv": "QUYẾT ĐỊNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "西瓜",
+   "p": "xīguā",
+   "v": "dưa hấu",
+   "hv": "TÂY QUA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "新鲜",
+   "p": "xīnxiān",
+   "v": "tươi",
+   "hv": "TÂN TIÊN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "甜",
+   "p": "tián",
+   "v": "ngọt",
+   "hv": "ĐIỀM",
+   "loai": "tính từ"
+  },
+  {
+   "h": "冰",
+   "p": "bīng",
+   "v": "ướp lạnh; đá, băng",
+   "hv": "BĂNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "极",
+   "p": "jí",
+   "v": "cực kỳ",
+   "hv": "CỰC",
+   "loai": "phó từ"
+  },
+  {
+   "h": "斤",
+   "p": "jīn",
+   "v": "cân (= 0,5 kg)",
+   "hv": "CÂN",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "公斤",
+   "p": "gōngjīn",
+   "v": "ki-lô-gam",
+   "hv": "CÔNG CÂN",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "香蕉",
+   "p": "xiāngjiāo",
+   "v": "chuối",
+   "hv": "HƯƠNG TIÊU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "一共",
+   "p": "yígòng",
+   "v": "tổng cộng, tất cả",
+   "hv": "NHẤT CỘNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "毛",
+   "p": "máo",
+   "v": "hào (1/10 đồng 块)",
+   "hv": "MAO",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "结婚",
+   "p": "jiéhūn",
+   "v": "cưới, kết hôn",
+   "hv": "KẾT HÔN",
+   "loai": "động từ"
+  },
+  {
+   "h": "声",
+   "p": "shēng",
+   "v": "tiếng; (lượng từ cho tiếng gọi)",
+   "hv": "THANH",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "开机",
+   "p": "kāijī",
+   "v": "mở máy, bật máy",
+   "hv": "KHAI CƠ",
+   "loai": "động từ"
+  },
+  {
+   "h": "不但",
+   "p": "búdàn",
+   "v": "không những",
+   "hv": "BẤT ĐÃN",
+   "loai": "liên từ"
+  },
+  {
+   "h": "而且",
+   "p": "érqiě",
+   "v": "mà còn, hơn nữa",
+   "hv": "NHI THẢ",
+   "loai": "liên từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "这辆＿＿是小雪八岁的时候买的。",
+   "a": "自行车",
+   "o": [
+    "声",
+    "试",
+    "甜"
+   ],
+   "p": "Zhè liàng zìxíngchē shì Xiǎoxuě bā suì de shíhou mǎi de.",
+   "v": "Chiếc xe đạp này mua hồi Tiểu Tuyết tám tuổi."
+  },
+  {
+   "q": "这＿＿自行车是小雪八岁的时候买的。",
+   "a": "辆",
+   "o": [
+    "试",
+    "甜",
+    "裙子"
+   ],
+   "p": "Zhè liàng zìxíngchē shì Xiǎoxuě bā suì de shíhou mǎi de.",
+   "v": "Chiếc xe đạp này mua hồi Tiểu Tuyết tám tuổi."
+  },
+  {
+   "q": "这辆自行车是小雪八岁的时候买的，看起来有点儿＿＿了。",
+   "a": "旧",
+   "o": [
+    "斤",
+    "声",
+    "极"
+   ],
+   "p": "Zhè liàng zìxíngchē shì Xiǎoxuě bā suì de shíhou mǎi de, kàn qǐlái yǒudiǎnr jiù le.",
+   "v": "Chiếc xe đạp này mua hồi Tiểu Tuyết tám tuổi, trông hơi cũ rồi."
+  },
+  {
+   "q": "她现在长高了，这辆车已经太＿＿了。",
+   "a": "矮",
+   "o": [
+    "公斤",
+    "斤",
+    "西瓜"
+   ],
+   "p": "Tā xiànzài zhǎnggāo le, zhè liàng chē yǐjīng tài ǎi le.",
+   "v": "Giờ con cao lên rồi, xe này thấp quá rồi."
+  },
+  {
+   "q": "咱们带小雪一起去，让她＿＿一下。",
+   "a": "试",
+   "o": [
+    "短裤",
+    "香蕉",
+    "声"
+   ],
+   "p": "Zánmen dài Xiǎoxuě yìqǐ qù, ràng tā shì yíxià.",
+   "v": "Mình dẫn Tiểu Tuyết đi cùng, cho con thử một chút."
+  },
+  {
+   "q": "你看我穿这条＿＿的短裤好看吗？",
+   "a": "黄色",
+   "o": [
+    "结婚",
+    "冰",
+    "一共"
+   ],
+   "p": "Nǐ kàn wǒ chuān zhè tiáo huángsè de duǎnkù hǎokàn ma?",
+   "v": "Anh xem em mặc cái quần short vàng này đẹp không?"
+  },
+  {
+   "q": "你看我穿这条黄色的＿＿好看吗？",
+   "a": "短裤",
+   "o": [
+    "结婚",
+    "冰",
+    "一共"
+   ],
+   "p": "Nǐ kàn wǒ chuān zhè tiáo huángsè de duǎnkù hǎokàn ma?",
+   "v": "Anh xem em mặc cái quần short vàng này đẹp không?"
+  },
+  {
+   "q": "我觉得那条＿＿比短裤更好看。",
+   "a": "裙子",
+   "o": [
+    "公斤",
+    "结婚",
+    "辆"
+   ],
+   "p": "Wǒ juéde nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn.",
+   "v": "Anh thấy cái váy kia đẹp hơn quần short."
+  },
+  {
+   "q": "＿＿合适，但我觉得那条裙子比短裤更好看。",
+   "a": "大小",
+   "o": [
+    "新鲜",
+    "斤",
+    "一共"
+   ],
+   "p": "Dàxiǎo héshì, dàn wǒ juéde nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn.",
+   "v": "Cỡ thì vừa, nhưng anh thấy cái váy kia đẹp hơn quần short."
+  },
+  {
+   "q": "大小＿＿，但我觉得那条裙子比短裤更好看。",
+   "a": "合适",
+   "o": [
+    "斤",
+    "自行车",
+    "香蕉"
+   ],
+   "p": "Dàxiǎo héshì, dàn wǒ juéde nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn.",
+   "v": "Cỡ thì vừa, nhưng anh thấy cái váy kia đẹp hơn quần short."
+  },
+  {
+   "q": "我觉得那条裙子比短裤＿＿好看。",
+   "a": "更",
+   "o": [
+    "香蕉",
+    "西瓜",
+    "大小"
+   ],
+   "p": "Wǒ juéde nà tiáo qúnzi bǐ duǎnkù gèng hǎokàn.",
+   "v": "Anh thấy cái váy kia đẹp hơn quần short."
+  },
+  {
+   "q": "我多看看再＿＿。",
+   "a": "决定",
+   "o": [
+    "黄色",
+    "短裤",
+    "矮"
+   ],
+   "p": "Wǒ duō kànkan zài juédìng.",
+   "v": "Em xem thêm rồi mới quyết định."
+  },
+  {
+   "q": "您先尝尝这块冰＿＿，甜极了！",
+   "a": "西瓜",
+   "o": [
+    "斤",
+    "辆",
+    "试"
+   ],
+   "p": "Nín xiān chángchang zhè kuài bīng xīguā, tián jí le!",
+   "v": "Chị nếm thử miếng dưa ướp lạnh này trước, ngọt lắm luôn!"
+  },
+  {
+   "q": "西瓜又大又＿＿，不甜不要钱！",
+   "a": "新鲜",
+   "o": [
+    "大小",
+    "裙子",
+    "黄色"
+   ],
+   "p": "Xīguā yòu dà yòu xīnxiān, bù tián bú yào qián!",
+   "v": "Dưa hấu vừa to vừa tươi, không ngọt không lấy tiền!"
+  },
+  {
+   "q": "您先尝尝这块冰西瓜，＿＿极了！",
+   "a": "甜",
+   "o": [
+    "短裤",
+    "斤",
+    "辆"
+   ],
+   "p": "Nín xiān chángchang zhè kuài bīng xīguā, tián jí le!",
+   "v": "Chị nếm thử miếng dưa ướp lạnh này trước, ngọt lắm luôn!"
+  },
+  {
+   "q": "您先尝尝这块＿＿西瓜，甜极了！",
+   "a": "冰",
+   "o": [
+    "短裤",
+    "斤",
+    "辆"
+   ],
+   "p": "Nín xiān chángchang zhè kuài bīng xīguā, tián jí le!",
+   "v": "Chị nếm thử miếng dưa ướp lạnh này trước, ngọt lắm luôn!"
+  },
+  {
+   "q": "这块冰西瓜甜＿＿了。",
+   "a": "极",
+   "o": [
+    "香蕉",
+    "短裤",
+    "而且"
+   ],
+   "p": "Zhè kuài bīng xīguā tián jí le.",
+   "v": "Miếng dưa ướp lạnh này ngọt cực kỳ."
+  },
+  {
+   "q": "帮我选个大点儿的，再来两＿＿香蕉。",
+   "a": "斤",
+   "o": [
+    "而且",
+    "新鲜",
+    "合适"
+   ],
+   "p": "Bāng wǒ xuǎn ge dà diǎnr de, zài lái liǎng jīn xiāngjiāo.",
+   "v": "Chọn giúp tôi quả to to, lấy thêm hai cân chuối nữa."
+  },
+  {
+   "q": "五块钱一＿＿。",
+   "a": "公斤",
+   "o": [
+    "试",
+    "而且",
+    "西瓜"
+   ],
+   "p": "Wǔ kuài qián yì gōngjīn.",
+   "v": "Năm tệ một ký."
+  },
+  {
+   "q": "帮我选个大点儿的，再来两斤＿＿。",
+   "a": "香蕉",
+   "o": [
+    "而且",
+    "新鲜",
+    "合适"
+   ],
+   "p": "Bāng wǒ xuǎn ge dà diǎnr de, zài lái liǎng jīn xiāngjiāo.",
+   "v": "Chọn giúp tôi quả to to, lấy thêm hai cân chuối nữa."
+  },
+  {
+   "q": "＿＿多少钱？",
+   "a": "一共",
+   "o": [
+    "自行车",
+    "甜",
+    "而且"
+   ],
+   "p": "Yígòng duōshao qián?",
+   "v": "Tổng cộng bao nhiêu tiền?"
+  },
+  {
+   "q": "十二块五＿＿？",
+   "a": "毛",
+   "o": [
+    "矮",
+    "试",
+    "更"
+   ],
+   "p": "Shí'èr kuài wǔ máo?",
+   "v": "Mười hai tệ năm hào à?"
+  },
+  {
+   "q": "这个电视是我们＿＿时买的。",
+   "a": "结婚",
+   "o": [
+    "而且",
+    "大小",
+    "旧"
+   ],
+   "p": "Zhège diànshì shì wǒmen jiéhūn shí mǎi de.",
+   "v": "Cái TV này mua hồi chúng tôi cưới."
+  },
+  {
+   "q": "有的电视叫它一＿＿就能开机。",
+   "a": "声",
+   "o": [
+    "裙子",
+    "短裤",
+    "新鲜"
+   ],
+   "p": "Yǒu de diànshì jiào tā yì shēng jiù néng kāijī.",
+   "v": "Có loại TV gọi nó một tiếng là bật máy được."
+  },
+  {
+   "q": "有的电视叫它一声就能＿＿。",
+   "a": "开机",
+   "o": [
+    "裙子",
+    "短裤",
+    "公斤"
+   ],
+   "p": "Yǒu de diànshì jiào tā yì shēng jiù néng kāijī.",
+   "v": "Có loại TV gọi nó một tiếng là bật máy được."
+  },
+  {
+   "q": "现在的电视＿＿便宜，而且用着非常方便。",
+   "a": "不但",
+   "o": [
+    "结婚",
+    "毛",
+    "极"
+   ],
+   "p": "Xiànzài de diànshì búdàn piányi, érqiě yòng zhe fēicháng fāngbiàn.",
+   "v": "TV bây giờ không những rẻ mà dùng còn rất tiện."
+  },
+  {
+   "q": "现在的电视不但便宜，＿＿用着非常方便。",
+   "a": "而且",
+   "o": [
+    "结婚",
+    "毛",
+    "极"
+   ],
+   "p": "Xiànzài de diànshì búdàn piányi, érqiě yòng zhe fēicháng fāngbiàn.",
+   "v": "TV bây giờ không những rẻ mà dùng còn rất tiện."
+  }
+ ]
+}

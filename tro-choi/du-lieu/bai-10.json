@@ -1,0 +1,513 @@
+{
+ "so": 10,
+ "han": "你明天再把书还给我",
+ "sub": "28 từ mới",
+ "pool": [
+  {
+   "h": "数学",
+   "p": "shùxué",
+   "v": "môn toán",
+   "hv": "SỐ HỌC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "认真",
+   "p": "rènzhēn",
+   "v": "chăm chú, nghiêm túc",
+   "hv": "NHẬN CHÂN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "笔记",
+   "p": "bǐjì",
+   "v": "bài ghi chép, vở ghi",
+   "hv": "BÚT KÝ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "清楚",
+   "p": "qīngchu",
+   "v": "rõ ràng; biết rõ",
+   "hv": "THANH SỞ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "黑板",
+   "p": "hēibǎn",
+   "v": "bảng đen",
+   "hv": "HẮC BẢN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "作业",
+   "p": "zuòyè",
+   "v": "bài tập về nhà",
+   "hv": "TÁC NGHIỆP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "遍",
+   "p": "biàn",
+   "v": "lượt, lần (từ đầu đến cuối)",
+   "hv": "BIẾN",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "提高",
+   "p": "tígāo",
+   "v": "nâng cao, cải thiện",
+   "hv": "ĐỀ CAO",
+   "loai": "động từ"
+  },
+  {
+   "h": "把",
+   "p": "bǎ",
+   "v": "(đưa tân ngữ lên trước động từ)",
+   "hv": "BẢ",
+   "loai": "giới từ"
+  },
+  {
+   "h": "历史",
+   "p": "lìshǐ",
+   "v": "lịch sử, môn sử",
+   "hv": "LỊCH SỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "难",
+   "p": "nán",
+   "v": "khó",
+   "hv": "NAN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "差",
+   "p": "chà",
+   "v": "kém, tệ",
+   "hv": "SAI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "要求",
+   "p": "yāoqiú",
+   "v": "yêu cầu",
+   "hv": "YÊU CẦU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "外语",
+   "p": "wàiyǔ",
+   "v": "ngoại ngữ",
+   "hv": "NGOẠI NGỮ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "复习",
+   "p": "fùxí",
+   "v": "ôn tập",
+   "hv": "PHỤC TẬP",
+   "loai": "động từ"
+  },
+  {
+   "h": "遇到",
+   "p": "yùdào",
+   "v": "gặp phải, gặp",
+   "hv": "NGỘ ĐÁO",
+   "loai": "động từ"
+  },
+  {
+   "h": "当然",
+   "p": "dāngrán",
+   "v": "đương nhiên, tất nhiên",
+   "hv": "ĐƯƠNG NHIÊN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "办公室",
+   "p": "bàngōngshì",
+   "v": "văn phòng, phòng làm việc",
+   "hv": "BIỆN CÔNG THẤT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "页",
+   "p": "yè",
+   "v": "trang",
+   "hv": "HIỆT",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "对话",
+   "p": "duìhuà",
+   "v": "đối thoại; đoạn hội thoại",
+   "hv": "ĐỐI THOẠI",
+   "loai": "động từ"
+  },
+  {
+   "h": "句",
+   "p": "jù",
+   "v": "câu (lượng từ)",
+   "hv": "CÚ",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "句子",
+   "p": "jùzi",
+   "v": "câu",
+   "hv": "CÚ TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "讲",
+   "p": "jiǎng",
+   "v": "giảng, giải thích; kể",
+   "hv": "GIẢNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "明白",
+   "p": "míngbai",
+   "v": "hiểu, hiểu ra; rõ ràng",
+   "hv": "MINH BẠCH",
+   "loai": "động từ"
+  },
+  {
+   "h": "年级",
+   "p": "niánjí",
+   "v": "lớp, khối (lớp mấy)",
+   "hv": "NIÊN CẤP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "后年",
+   "p": "hòunián",
+   "v": "năm sau nữa",
+   "hv": "HẬU NIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "一般",
+   "p": "yìbān",
+   "v": "thông thường; bình thường",
+   "hv": "NHẤT BAN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "努力",
+   "p": "nǔlì",
+   "v": "chăm chỉ, cố gắng",
+   "hv": "NỖ LỰC",
+   "loai": "tính từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "你的＿＿越来越好，能不能介绍一下学习方法？",
+   "a": "数学",
+   "o": [
+    "遇到",
+    "提高",
+    "句"
+   ],
+   "p": "Nǐ de shùxué yuè lái yuè hǎo, néng bu néng jièshào yíxià xuéxí fāngfǎ?",
+   "v": "Môn toán của cậu càng ngày càng giỏi, chia sẻ cách học được không?"
+  },
+  {
+   "q": "他工作非常＿＿。",
+   "a": "认真",
+   "o": [
+    "把",
+    "对话",
+    "黑板"
+   ],
+   "p": "Tā gōngzuò fēicháng rènzhēn.",
+   "v": "Anh ấy làm việc rất nghiêm túc."
+  },
+  {
+   "q": "你说得对。我没有记＿＿的习惯。",
+   "a": "笔记",
+   "o": [
+    "讲",
+    "清楚",
+    "明白"
+   ],
+   "p": "Nǐ shuō de duì. Wǒ méiyǒu jì bǐjì de xíguàn.",
+   "v": "Cậu nói đúng. Tớ không có thói quen ghi chép."
+  },
+  {
+   "q": "我看过你的笔记，记得非常＿＿。",
+   "a": "清楚",
+   "o": [
+    "把",
+    "要求",
+    "数学"
+   ],
+   "p": "Wǒ kànguo nǐ de bǐjì, jì de fēicháng qīngchu.",
+   "v": "Tớ xem vở ghi của cậu rồi, ghi rõ ràng lắm."
+  },
+  {
+   "q": "老师写在＿＿上的题都很重要，所以我会把这些题都记在本子上。",
+   "a": "黑板",
+   "o": [
+    "一般",
+    "当然",
+    "复习"
+   ],
+   "p": "Lǎoshī xiě zài hēibǎn shang de tí dōu hěn zhòngyào, suǒyǐ wǒ huì bǎ zhèxiē tí dōu jì zài běnzi shang.",
+   "v": "Bài thầy viết trên bảng đều quan trọng, nên tớ chép hết vào vở."
+  },
+  {
+   "q": "笔记挺重要的，我每天写＿＿以前，都要看一遍。",
+   "a": "作业",
+   "o": [
+    "明白",
+    "页",
+    "句"
+   ],
+   "p": "Bǐjì tǐng zhòngyào de, wǒ měi tiān xiě zuòyè yǐqián, dōu yào kàn yí biàn.",
+   "v": "Vở ghi quan trọng lắm, ngày nào trước khi làm bài tập tớ cũng xem lại một lượt."
+  },
+  {
+   "q": "我每天写作业以前，都要看一＿＿。",
+   "a": "遍",
+   "o": [
+    "遇到",
+    "笔记",
+    "外语"
+   ],
+   "p": "Wǒ měi tiān xiě zuòyè yǐqián, dōu yào kàn yí biàn.",
+   "v": "Ngày nào trước khi làm bài tập tớ cũng xem lại một lượt."
+  },
+  {
+   "q": "这个方法真好！我以后也试试，希望能＿＿成绩。",
+   "a": "提高",
+   "o": [
+    "黑板",
+    "认真",
+    "后年"
+   ],
+   "p": "Zhège fāngfǎ zhēn hǎo! Wǒ yǐhòu yě shìshi, xīwàng néng tígāo chéngjì.",
+   "v": "Cách này hay thật! Sau này tớ cũng thử, mong là nâng được điểm."
+  },
+  {
+   "q": "老师写在黑板上的题都很重要，所以我会＿＿这些题都记在本子上。",
+   "a": "把",
+   "o": [
+    "一般",
+    "笔记",
+    "数学"
+   ],
+   "p": "Lǎoshī xiě zài hēibǎn shang de tí dōu hěn zhòngyào, suǒyǐ wǒ huì bǎ zhèxiē tí dōu jì zài běnzi shang.",
+   "v": "Bài thầy viết trên bảng đều quan trọng, nên tớ chép hết vào vở."
+  },
+  {
+   "q": "我觉得＿＿有点儿难，你呢？",
+   "a": "历史",
+   "o": [
+    "复习",
+    "对话",
+    "认真"
+   ],
+   "p": "Wǒ juéde lìshǐ yǒudiǎnr nán, nǐ ne?",
+   "v": "Tớ thấy sử hơi khó, còn cậu?"
+  },
+  {
+   "q": "我觉得历史有点儿＿＿，你呢？",
+   "a": "难",
+   "o": [
+    "复习",
+    "句子",
+    "作业"
+   ],
+   "p": "Wǒ juéde lìshǐ yǒudiǎnr nán, nǐ ne?",
+   "v": "Tớ thấy sử hơi khó, còn cậu?"
+  },
+  {
+   "q": "数学考试我没看清楚要求，做错了好几个题，考得挺＿＿的。",
+   "a": "差",
+   "o": [
+    "办公室",
+    "明白",
+    "历史"
+   ],
+   "p": "Shùxué kǎoshì wǒ méi kàn qīngchu yāoqiú, zuòcuò le hǎo jǐ ge tí, kǎo de tǐng chà de.",
+   "v": "Thi toán tớ không đọc kỹ yêu cầu, làm sai mấy câu liền, thi tệ lắm."
+  },
+  {
+   "q": "数学考试我没看清楚＿＿，做错了好几个题。",
+   "a": "要求",
+   "o": [
+    "页",
+    "句",
+    "当然"
+   ],
+   "p": "Shùxué kǎoshì wǒ méi kàn qīngchu yāoqiú, zuòcuò le hǎo jǐ ge tí.",
+   "v": "Thi toán tớ không đọc kỹ yêu cầu, làm sai mấy câu liền."
+  },
+  {
+   "q": "学＿＿难吗？越学越容易。",
+   "a": "外语",
+   "o": [
+    "当然",
+    "遇到",
+    "明白"
+   ],
+   "p": "Xué wàiyǔ nán ma? Yuè xué yuè róngyì.",
+   "v": "Học ngoại ngữ khó không? Càng học càng dễ."
+  },
+  {
+   "q": "明天还有考试呢，别想那么多了，先＿＿外语吧。",
+   "a": "复习",
+   "o": [
+    "差",
+    "办公室",
+    "笔记"
+   ],
+   "p": "Míngtiān hái yǒu kǎoshì ne, bié xiǎng nàme duō le, xiān fùxí wàiyǔ ba.",
+   "v": "Mai còn thi nữa, đừng nghĩ nhiều, ôn ngoại ngữ trước đi."
+  },
+  {
+   "q": "在学习上，＿＿什么问题都可以问我。",
+   "a": "遇到",
+   "o": [
+    "数学",
+    "页",
+    "笔记"
+   ],
+   "p": "Zài xuéxí shang, yùdào shénme wèntí dōu kěyǐ wèn wǒ.",
+   "v": "Chuyện học hành, gặp vấn đề gì cứ hỏi tớ."
+  },
+  {
+   "q": "＿＿可以。在学习上，遇到什么问题都可以问我。",
+   "a": "当然",
+   "o": [
+    "把",
+    "年级",
+    "提高"
+   ],
+   "p": "Dāngrán kěyǐ. Zài xuéxí shang, yùdào shénme wèntí dōu kěyǐ wèn wǒ.",
+   "v": "Tất nhiên rồi. Chuyện học hành, gặp gì cứ hỏi tớ."
+  },
+  {
+   "q": "咱们还是一起去＿＿问问李老师吧。",
+   "a": "办公室",
+   "o": [
+    "认真",
+    "当然",
+    "遍"
+   ],
+   "p": "Zánmen háishi yìqǐ qù bàngōngshì wènwen Lǐ lǎoshī ba.",
+   "v": "Mình cùng lên văn phòng hỏi thầy Lý đi."
+  },
+  {
+   "q": "书上第五＿＿的这个对话我看不懂。",
+   "a": "页",
+   "o": [
+    "难",
+    "历史",
+    "明白"
+   ],
+   "p": "Shū shang dì-wǔ yè de zhège duìhuà wǒ kàn bu dǒng.",
+   "v": "Đoạn hội thoại trang năm trong sách em đọc không hiểu."
+  },
+  {
+   "q": "书上第五页的这个＿＿我看不懂，小雪也不明白。",
+   "a": "对话",
+   "o": [
+    "遍",
+    "黑板",
+    "认真"
+   ],
+   "p": "Shū shang dì-wǔ yè de zhège duìhuà wǒ kàn bu dǒng, Xiǎoxuě yě bù míngbai.",
+   "v": "Đoạn hội thoại trang năm em đọc không hiểu, Tiểu Tuyết cũng không hiểu."
+  },
+  {
+   "q": "我课上讲过这几＿＿话，再给你们讲一遍。",
+   "a": "句",
+   "o": [
+    "数学",
+    "对话",
+    "清楚"
+   ],
+   "p": "Wǒ kè shang jiǎngguo zhè jǐ jù huà, zài gěi nǐmen jiǎng yí biàn.",
+   "v": "Mấy câu này thầy giảng trên lớp rồi, thầy giảng lại cho các em một lượt."
+  },
+  {
+   "q": "我终于懂了。这些＿＿一点儿也不难。",
+   "a": "句子",
+   "o": [
+    "努力",
+    "遍",
+    "复习"
+   ],
+   "p": "Wǒ zhōngyú dǒng le. Zhèxiē jùzi yìdiǎnr yě bù nán.",
+   "v": "Cuối cùng em cũng hiểu rồi. Mấy câu này chẳng khó chút nào."
+  },
+  {
+   "q": "李老师给学生＿＿题。",
+   "a": "讲",
+   "o": [
+    "遍",
+    "把",
+    "句子"
+   ],
+   "p": "Lǐ lǎoshī gěi xuésheng jiǎng tí.",
+   "v": "Thầy Lý giảng bài cho học sinh."
+  },
+  {
+   "q": "哦，我＿＿了，谢谢你！",
+   "a": "明白",
+   "o": [
+    "后年",
+    "办公室",
+    "认真"
+   ],
+   "p": "Ò, wǒ míngbai le, xièxie nǐ!",
+   "v": "À, tôi hiểu rồi, cảm ơn bạn!"
+  },
+  {
+   "q": "弟弟上几＿＿了？",
+   "a": "年级",
+   "o": [
+    "当然",
+    "一般",
+    "页"
+   ],
+   "p": "Dìdi shàng jǐ niánjí le?",
+   "v": "Em trai học lớp mấy rồi?"
+  },
+  {
+   "q": "我现在上初中二年级，学习越来越忙，＿＿就要考高中了。",
+   "a": "后年",
+   "o": [
+    "清楚",
+    "遍",
+    "把"
+   ],
+   "p": "Wǒ xiànzài shàng chūzhōng èr niánjí, xuéxí yuè lái yuè máng, hòunián jiù yào kǎo gāozhōng le.",
+   "v": "Em đang học lớp 8, học hành càng lúc càng bận, năm sau nữa là thi lên cấp ba rồi."
+  },
+  {
+   "q": "中国的学校＿＿是小学六年，初中三年，高中三年。",
+   "a": "一般",
+   "o": [
+    "提高",
+    "遇到",
+    "讲"
+   ],
+   "p": "Zhōngguó de xuéxiào yìbān shì xiǎoxué liù nián, chūzhōng sān nián, gāozhōng sān nián.",
+   "v": "Trường học ở Trung Quốc thường là tiểu học sáu năm, THCS ba năm, THPT ba năm."
+  },
+  {
+   "q": "为了考上好高中，初中就得有一个不错的成绩，所以我现在非常＿＿。",
+   "a": "努力",
+   "o": [
+    "笔记",
+    "年级",
+    "后年"
+   ],
+   "p": "Wèile kǎoshàng hǎo gāozhōng, chūzhōng jiù děi yǒu yí ge búcuò de chéngjì, suǒyǐ wǒ xiànzài fēicháng nǔlì.",
+   "v": "Muốn đỗ cấp ba tốt thì THCS phải có thành tích khá, nên giờ em đang rất cố gắng."
+  }
+ ]
+}

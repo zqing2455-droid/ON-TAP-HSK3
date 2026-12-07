@@ -1,0 +1,477 @@
+{
+ "so": 3,
+ "han": "这个小区挺好的",
+ "sub": "26 từ mới",
+ "pool": [
+  {
+   "h": "咱们",
+   "p": "zánmen",
+   "v": "chúng ta (gồm cả người nghe)",
+   "hv": "CHÁ MÔN",
+   "loai": "đại từ"
+  },
+  {
+   "h": "房子",
+   "p": "fángzi",
+   "v": "nhà, căn nhà",
+   "hv": "PHÒNG TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "换",
+   "p": "huàn",
+   "v": "đổi, thay",
+   "hv": "HOÁN",
+   "loai": "động từ"
+  },
+  {
+   "h": "小区",
+   "p": "xiǎoqū",
+   "v": "khu dân cư, khu chung cư",
+   "hv": "TIỂU KHU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "环境",
+   "p": "huánjìng",
+   "v": "môi trường, khung cảnh xung quanh",
+   "hv": "HOÀN CẢNH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "挺",
+   "p": "tǐng",
+   "v": "khá, rất (khẩu ngữ)",
+   "hv": "ĐĨNH",
+   "loai": "phó từ"
+  },
+  {
+   "h": "初中",
+   "p": "chūzhōng",
+   "v": "trung học cơ sở, cấp 2",
+   "hv": "SƠ TRUNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "层",
+   "p": "céng",
+   "v": "tầng",
+   "hv": "TẦNG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "花园",
+   "p": "huāyuán",
+   "v": "vườn hoa",
+   "hv": "HOA VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "空调",
+   "p": "kōngtiáo",
+   "v": "máy lạnh, điều hoà",
+   "hv": "KHÔNG ĐIỀU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "洗衣机",
+   "p": "xǐyījī",
+   "v": "máy giặt",
+   "hv": "TẨY Y CƠ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "灯",
+   "p": "dēng",
+   "v": "đèn",
+   "hv": "ĐĂNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "关",
+   "p": "guān",
+   "v": "tắt; đóng",
+   "hv": "QUAN",
+   "loai": "động từ"
+  },
+  {
+   "h": "冰箱",
+   "p": "bīngxiāng",
+   "v": "tủ lạnh",
+   "hv": "BĂNG TƯƠNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "卫生间",
+   "p": "wèishēngjiān",
+   "v": "phòng tắm, nhà vệ sinh (trong nhà)",
+   "hv": "VỆ SINH GIAN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "打扫",
+   "p": "dǎsǎo",
+   "v": "quét dọn, dọn dẹp",
+   "hv": "ĐẢ TẢO",
+   "loai": "động từ"
+  },
+  {
+   "h": "搬家",
+   "p": "bānjiā",
+   "v": "chuyển nhà",
+   "hv": "BAN GIA",
+   "loai": "động từ"
+  },
+  {
+   "h": "银行",
+   "p": "yínháng",
+   "v": "ngân hàng",
+   "hv": "NGÂN HÀNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "信用卡",
+   "p": "xìnyòngkǎ",
+   "v": "thẻ tín dụng",
+   "hv": "TÍN DỤNG CA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "办",
+   "p": "bàn",
+   "v": "làm (thủ tục)",
+   "hv": "BIỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "还",
+   "p": "huán",
+   "v": "trả lại",
+   "hv": "HOÀN",
+   "loai": "động từ"
+  },
+  {
+   "h": "听说",
+   "p": "tīngshuō",
+   "v": "nghe nói",
+   "hv": "THÍNH THUYẾT",
+   "loai": "động từ"
+  },
+  {
+   "h": "才",
+   "p": "cái",
+   "v": "mới (muộn, chậm)",
+   "hv": "TÀI",
+   "loai": "phó từ"
+  },
+  {
+   "h": "纸",
+   "p": "zhǐ",
+   "v": "giấy",
+   "hv": "CHỈ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "搬",
+   "p": "bān",
+   "v": "khuân, chuyển (đồ)",
+   "hv": "BAN",
+   "loai": "động từ"
+  },
+  {
+   "h": "需要",
+   "p": "xūyào",
+   "v": "cần",
+   "hv": "NHU YẾU",
+   "loai": "động từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "＿＿去吃饭吧。",
+   "a": "咱们",
+   "o": [
+    "洗衣机",
+    "搬家",
+    "环境"
+   ],
+   "p": "Zánmen qù chī fàn ba.",
+   "v": "Mình đi ăn thôi."
+  },
+  {
+   "q": "你是怎么找到新＿＿的？",
+   "a": "房子",
+   "o": [
+    "才",
+    "听说",
+    "搬家"
+   ],
+   "p": "Nǐ shì zěnme zhǎodào xīn fángzi de?",
+   "v": "Bạn tìm được nhà mới bằng cách nào?"
+  },
+  {
+   "q": "咱们＿＿一个近点儿的房子吧。",
+   "a": "换",
+   "o": [
+    "层",
+    "花园",
+    "空调"
+   ],
+   "p": "Zánmen huàn yí ge jìn diǎnr de fángzi ba.",
+   "v": "Mình đổi sang nhà nào gần hơn đi."
+  },
+  {
+   "q": "你觉得这个＿＿怎么样？",
+   "a": "小区",
+   "o": [
+    "搬",
+    "打扫",
+    "搬家"
+   ],
+   "p": "Nǐ juéde zhège xiǎoqū zěnmeyàng?",
+   "v": "Em thấy khu này thế nào?"
+  },
+  {
+   "q": "这儿的＿＿很好。",
+   "a": "环境",
+   "o": [
+    "办",
+    "换",
+    "才"
+   ],
+   "p": "Zhèr de huánjìng hěn hǎo.",
+   "v": "Môi trường ở đây rất tốt."
+  },
+  {
+   "q": "这个小区环境＿＿好的。",
+   "a": "挺",
+   "o": [
+    "信用卡",
+    "打扫",
+    "纸"
+   ],
+   "p": "Zhège xiǎoqū huánjìng tǐng hǎo de.",
+   "v": "Môi trường khu này khá tốt."
+  },
+  {
+   "q": "我孩子上＿＿了。",
+   "a": "初中",
+   "o": [
+    "需要",
+    "才",
+    "换"
+   ],
+   "p": "Wǒ háizi shàng chūzhōng le.",
+   "v": "Con tôi lên cấp hai rồi."
+  },
+  {
+   "q": "是不错，但是我不喜欢住一＿＿。",
+   "a": "层",
+   "o": [
+    "信用卡",
+    "关",
+    "需要"
+   ],
+   "p": "Shì búcuò, dànshì wǒ bù xǐhuan zhù yī céng.",
+   "v": "Ổn thật, nhưng em không thích ở tầng trệt."
+  },
+  {
+   "q": "我想要一个带＿＿的房子。",
+   "a": "花园",
+   "o": [
+    "搬",
+    "层",
+    "还"
+   ],
+   "p": "Wǒ xiǎng yào yí ge dài huāyuán de fángzi.",
+   "v": "Tôi muốn một căn nhà có vườn."
+  },
+  {
+   "q": "太热了，开＿＿吧。",
+   "a": "空调",
+   "o": [
+    "还",
+    "需要",
+    "挺"
+   ],
+   "p": "Tài rè le, kāi kōngtiáo ba.",
+   "v": "Nóng quá, bật điều hoà đi."
+  },
+  {
+   "q": "空调和＿＿都是新的。",
+   "a": "洗衣机",
+   "o": [
+    "打扫",
+    "才",
+    "咱们"
+   ],
+   "p": "Kōngtiáo hé xǐyījī dōu shì xīn de.",
+   "v": "Máy lạnh với máy giặt đều mới."
+  },
+  {
+   "q": "太黑了，开＿＿吧。",
+   "a": "灯",
+   "o": [
+    "层",
+    "关",
+    "需要"
+   ],
+   "p": "Tài hēi le, kāi dēng ba.",
+   "v": "Tối quá, bật đèn lên đi."
+  },
+  {
+   "q": "我＿＿灯睡觉。",
+   "a": "关",
+   "o": [
+    "初中",
+    "挺",
+    "卫生间"
+   ],
+   "p": "Wǒ guān dēng shuìjiào.",
+   "v": "Tôi tắt đèn đi ngủ."
+  },
+  {
+   "q": "这些水果放在＿＿里吧。",
+   "a": "冰箱",
+   "o": [
+    "换",
+    "搬",
+    "听说"
+   ],
+   "p": "Zhèxiē shuǐguǒ fàng zài bīngxiāng lǐ ba.",
+   "v": "Mấy quả này để vào tủ lạnh đi."
+  },
+  {
+   "q": "＿＿没打扫好，还不能洗衣服。",
+   "a": "卫生间",
+   "o": [
+    "才",
+    "听说",
+    "搬家"
+   ],
+   "p": "Wèishēngjiān méi dǎsǎo hǎo, hái bù néng xǐ yīfu.",
+   "v": "Phòng tắm chưa dọn xong nên chưa giặt đồ được."
+  },
+  {
+   "q": "星期天我要＿＿房间。",
+   "a": "打扫",
+   "o": [
+    "小区",
+    "层",
+    "卫生间"
+   ],
+   "p": "Xīngqītiān wǒ yào dǎsǎo fángjiān.",
+   "v": "Chủ nhật tôi phải dọn phòng."
+  },
+  {
+   "q": "星期天我们真的能＿＿吗？",
+   "a": "搬家",
+   "o": [
+    "层",
+    "才",
+    "花园"
+   ],
+   "p": "Xīngqītiān wǒmen zhēn de néng bānjiā ma?",
+   "v": "Chủ nhật mình có chuyển nhà được thật không đây?"
+  },
+  {
+   "q": "我要去一下＿＿。",
+   "a": "银行",
+   "o": [
+    "咱们",
+    "换",
+    "搬"
+   ],
+   "p": "Wǒ yào qù yíxià yínháng.",
+   "v": "Tôi phải ghé ngân hàng một chút."
+  },
+  {
+   "q": "我要去银行办一张＿＿。",
+   "a": "信用卡",
+   "o": [
+    "咱们",
+    "层",
+    "听说"
+   ],
+   "p": "Wǒ yào qù yínháng bàn yì zhāng xìnyòngkǎ.",
+   "v": "Tôi phải đi ngân hàng làm một chiếc thẻ tín dụng."
+  },
+  {
+   "q": "＿＿了信用卡买东西还能便宜。",
+   "a": "办",
+   "o": [
+    "环境",
+    "咱们",
+    "初中"
+   ],
+   "p": "Bànle xìnyòngkǎ mǎi dōngxi hái néng piányi.",
+   "v": "Có thẻ tín dụng mua đồ còn được giảm giá nữa."
+  },
+  {
+   "q": "咱们办张信用卡吧，花的钱可以慢慢＿＿。",
+   "a": "还",
+   "o": [
+    "房子",
+    "银行",
+    "空调"
+   ],
+   "p": "Zánmen bàn zhāng xìnyòngkǎ ba, huā de qián kěyǐ mànmàn huán.",
+   "v": "Mình làm cái thẻ tín dụng đi, tiền tiêu rồi trả dần."
+  },
+  {
+   "q": "＿＿中国银行的服务不错。",
+   "a": "听说",
+   "o": [
+    "冰箱",
+    "初中",
+    "层"
+   ],
+   "p": "Tīngshuō Zhōngguó Yínháng de fúwù búcuò.",
+   "v": "Nghe nói Ngân hàng Trung Quốc phục vụ tốt."
+  },
+  {
+   "q": "我下午要去医院，很晚＿＿能回来。",
+   "a": "才",
+   "o": [
+    "听说",
+    "打扫",
+    "信用卡"
+   ],
+   "p": "Wǒ xiàwǔ yào qù yīyuàn, hěn wǎn cái néng huílai.",
+   "v": "Chiều anh phải đi bệnh viện, tối muộn mới về được."
+  },
+  {
+   "q": "我明天去买一些＿＿箱，很快就能准备好。",
+   "a": "纸",
+   "o": [
+    "换",
+    "关",
+    "咱们"
+   ],
+   "p": "Wǒ míngtiān qù mǎi yìxiē zhǐxiāng, hěn kuài jiù néng zhǔnbèi hǎo.",
+   "v": "Mai anh đi mua ít thùng giấy, chuẩn bị nhanh thôi."
+  },
+  {
+   "q": "你能帮我＿＿一下这个箱子吗？",
+   "a": "搬",
+   "o": [
+    "银行",
+    "咱们",
+    "花园"
+   ],
+   "p": "Nǐ néng bāng wǒ bān yíxià zhège xiāngzi ma?",
+   "v": "Bạn giúp tôi khuân cái thùng này một chút được không?"
+  },
+  {
+   "q": "这么多事情最少＿＿两个星期才能做完。",
+   "a": "需要",
+   "o": [
+    "小区",
+    "冰箱",
+    "咱们"
+   ],
+   "p": "Zhème duō shìqing zuì shǎo xūyào liǎng ge xīngqī cái néng zuòwán.",
+   "v": "Ngần ấy việc ít nhất cũng cần hai tuần mới xong."
+  }
+ ]
+}

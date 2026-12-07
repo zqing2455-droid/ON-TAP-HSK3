@@ -1,0 +1,491 @@
+{
+ "so": 2,
+ "han": "你们想吃什么就点什么",
+ "sub": "28 từ mới",
+ "pool": [
+  {
+   "h": "饿",
+   "p": "è",
+   "v": "đói",
+   "hv": "NGẠ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "渴",
+   "p": "kě",
+   "v": "khát",
+   "hv": "KHÁT",
+   "loai": "tính từ"
+  },
+  {
+   "h": "又",
+   "p": "yòu",
+   "v": "vừa…vừa; lại",
+   "hv": "HỰU",
+   "loai": "phó từ"
+  },
+  {
+   "h": "菜单",
+   "p": "càidān",
+   "v": "thực đơn, menu",
+   "hv": "THÁI ĐƠN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "饮料",
+   "p": "yǐnliào",
+   "v": "đồ uống",
+   "hv": "ẨM LIỆU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "好久",
+   "p": "hǎojiǔ",
+   "v": "lâu lắm",
+   "hv": "HẢO CỬU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "客气",
+   "p": "kèqi",
+   "v": "khách sáo, ngại",
+   "hv": "KHÁCH KHÍ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "服务",
+   "p": "fúwù",
+   "v": "phục vụ",
+   "hv": "PHỤC VỤ",
+   "loai": "động từ"
+  },
+  {
+   "h": "员",
+   "p": "yuán",
+   "v": "người (làm một việc)",
+   "hv": "VIÊN",
+   "loai": "hậu tố"
+  },
+  {
+   "h": "马上",
+   "p": "mǎshàng",
+   "v": "ngay, lập tức",
+   "hv": "MÃ THƯỢNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "双",
+   "p": "shuāng",
+   "v": "đôi",
+   "hv": "SONG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "筷子",
+   "p": "kuàizi",
+   "v": "đũa",
+   "hv": "KHOÁI TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "勺子",
+   "p": "sháozi",
+   "v": "thìa, muỗng",
+   "hv": "CHƯỚC TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "碗",
+   "p": "wǎn",
+   "v": "bát, chén",
+   "hv": "OẢN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "用",
+   "p": "yòng",
+   "v": "dùng; (lịch sự) ăn, uống",
+   "hv": "DỤNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "尝",
+   "p": "cháng",
+   "v": "nếm, ăn thử",
+   "hv": "THƯỜNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "热情",
+   "p": "rèqíng",
+   "v": "nhiệt tình",
+   "hv": "NHIỆT TÌNH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "记",
+   "p": "jì",
+   "v": "nhớ, ghi nhớ",
+   "hv": "KÝ",
+   "loai": "động từ"
+  },
+  {
+   "h": "鸡",
+   "p": "jī",
+   "v": "gà",
+   "hv": "KÊ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "张",
+   "p": "zhāng",
+   "v": "tờ, tấm",
+   "hv": "TRƯƠNG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "选",
+   "p": "xuǎn",
+   "v": "chọn",
+   "hv": "TUYỂN",
+   "loai": "động từ"
+  },
+  {
+   "h": "不用",
+   "p": "búyòng",
+   "v": "không cần",
+   "hv": "BẤT DỤNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "外卖",
+   "p": "wàimài",
+   "v": "đồ ăn mang đi, giao tận nơi",
+   "hv": "NGOẠI MẠI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "方便",
+   "p": "fāngbiàn",
+   "v": "tiện, thuận tiện",
+   "hv": "PHƯƠNG TIỆN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "只",
+   "p": "zhǐ",
+   "v": "chỉ",
+   "hv": "CHỈ",
+   "loai": "phó từ"
+  },
+  {
+   "h": "方便面",
+   "p": "fāngbiànmiàn",
+   "v": "mì ăn liền",
+   "hv": "PHƯƠNG TIỆN DIỆN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "简单",
+   "p": "jiǎndān",
+   "v": "đơn giản",
+   "hv": "GIẢN ĐƠN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "蛋糕",
+   "p": "dàngāo",
+   "v": "bánh ngọt, bánh kem",
+   "hv": "ĐẢN CAO",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "我＿＿了，我们去吃饭吧。",
+   "a": "饿",
+   "o": [
+    "不用",
+    "外卖",
+    "记"
+   ],
+   "p": "Wǒ è le, wǒmen qù chī fàn ba.",
+   "v": "Tôi đói rồi, mình đi ăn thôi."
+  },
+  {
+   "q": "我＿＿了，有水吗？",
+   "a": "渴",
+   "o": [
+    "碗",
+    "员",
+    "外卖"
+   ],
+   "p": "Wǒ kě le, yǒu shuǐ ma?",
+   "v": "Tôi khát rồi, có nước không?"
+  },
+  {
+   "q": "你们看看＿＿，想吃点儿什么？",
+   "a": "菜单",
+   "o": [
+    "热情",
+    "双",
+    "方便"
+   ],
+   "p": "Nǐmen kànkan càidān, xiǎng chī diǎnr shénme?",
+   "v": "Hai đứa xem menu đi, muốn ăn gì nào?"
+  },
+  {
+   "q": "你们喝什么＿＿？",
+   "a": "饮料",
+   "o": [
+    "服务",
+    "双",
+    "张"
+   ],
+   "p": "Nǐmen hē shénme yǐnliào?",
+   "v": "Hai đứa uống gì?"
+  },
+  {
+   "q": "＿＿不见！",
+   "a": "好久",
+   "o": [
+    "只",
+    "外卖",
+    "双"
+   ],
+   "p": "Hǎojiǔ bú jiàn!",
+   "v": "Lâu lắm không gặp!"
+  },
+  {
+   "q": "那多点点儿，别＿＿。",
+   "a": "客气",
+   "o": [
+    "菜单",
+    "方便面",
+    "员"
+   ],
+   "p": "Nà duō diǎn diǎnr, bié kèqi.",
+   "v": "Thế thì gọi nhiều vào, đừng ngại."
+  },
+  {
+   "q": "那家饭馆的＿＿很好。",
+   "a": "服务",
+   "o": [
+    "勺子",
+    "蛋糕",
+    "简单"
+   ],
+   "p": "Nà jiā fànguǎn de fúwù hěn hǎo.",
+   "v": "Quán đó phục vụ rất tốt."
+  },
+  {
+   "q": "服务＿＿，再给我们拿一双筷子、一个勺子和一个碗。",
+   "a": "员",
+   "o": [
+    "方便面",
+    "用",
+    "菜单"
+   ],
+   "p": "Fúwùyuán, zài gěi wǒmen ná yì shuāng kuàizi, yí ge sháozi hé yí ge wǎn.",
+   "v": "Em ơi, lấy thêm cho bọn chị một đôi đũa, một cái thìa với một cái bát."
+  },
+  {
+   "q": "来了，我＿＿来！",
+   "a": "马上",
+   "o": [
+    "张",
+    "方便",
+    "饿"
+   ],
+   "p": "Lái le, wǒ mǎshàng lái!",
+   "v": "Đến đây, con ra ngay!"
+  },
+  {
+   "q": "再给我一＿＿筷子。",
+   "a": "双",
+   "o": [
+    "马上",
+    "选",
+    "服务"
+   ],
+   "p": "Zài gěi wǒ yì shuāng kuàizi.",
+   "v": "Lấy thêm cho tôi một đôi đũa."
+  },
+  {
+   "q": "服务员，再给我们拿一双＿＿、一个勺子和一个碗。",
+   "a": "筷子",
+   "o": [
+    "用",
+    "简单",
+    "不用"
+   ],
+   "p": "Fúwùyuán, zài gěi wǒmen ná yì shuāng kuàizi, yí ge sháozi hé yí ge wǎn.",
+   "v": "Em ơi, lấy thêm cho bọn chị một đôi đũa, một cái thìa với một cái bát."
+  },
+  {
+   "q": "请给她一个＿＿。",
+   "a": "勺子",
+   "o": [
+    "不用",
+    "双",
+    "饿"
+   ],
+   "p": "Qǐng gěi tā yí ge sháozi.",
+   "v": "Cho cô ấy xin một cái thìa."
+  },
+  {
+   "q": "再给我们拿一双筷子、一个勺子和一个＿＿。",
+   "a": "碗",
+   "o": [
+    "尝",
+    "渴",
+    "只"
+   ],
+   "p": "Zài gěi wǒmen ná yì shuāng kuàizi, yí ge sháozi hé yí ge wǎn.",
+   "v": "Lấy thêm cho bọn chị một đôi đũa, một cái thìa với một cái bát."
+  },
+  {
+   "q": "我们＿＿筷子吃饭。",
+   "a": "用",
+   "o": [
+    "碗",
+    "张",
+    "马上"
+   ],
+   "p": "Wǒmen yòng kuàizi chī fàn.",
+   "v": "Chúng tôi ăn cơm bằng đũa."
+  },
+  {
+   "q": "这家饭馆的服务很＿＿，菜也都做得很好吃。",
+   "a": "热情",
+   "o": [
+    "张",
+    "双",
+    "外卖"
+   ],
+   "p": "Zhè jiā fànguǎn de fúwù hěn rèqíng, cài yě dōu zuò de hěn hǎochī.",
+   "v": "Quán này phục vụ nhiệt tình lắm, món nào cũng nấu ngon."
+  },
+  {
+   "q": "服务员都＿＿住我们爱吃的菜了。",
+   "a": "记",
+   "o": [
+    "勺子",
+    "不用",
+    "鸡"
+   ],
+   "p": "Fúwùyuán dōu jìzhù wǒmen ài chī de cài le.",
+   "v": "Nhân viên nhớ luôn món bọn chị thích rồi."
+  },
+  {
+   "q": "这个＿＿肉饭太好吃了，我要再来吃一次。",
+   "a": "鸡",
+   "o": [
+    "又",
+    "只",
+    "服务"
+   ],
+   "p": "Zhège jīròu fàn tài hǎochī le, wǒ yào zài lái chī yí cì.",
+   "v": "Cơm gà này ngon quá, em phải quay lại ăn lần nữa."
+  },
+  {
+   "q": "你可以拿走这＿＿菜单，看看下次还吃点儿什么。",
+   "a": "张",
+   "o": [
+    "蛋糕",
+    "渴",
+    "碗"
+   ],
+   "p": "Nǐ kěyǐ názǒu zhè zhāng càidān, kànkan xià cì hái chī diǎnr shénme.",
+   "v": "Cậu cầm tờ menu này về đi, xem lần sau còn ăn món gì."
+  },
+  {
+   "q": "也可以＿＿好了让他们给你送。",
+   "a": "选",
+   "o": [
+    "渴",
+    "饿",
+    "饮料"
+   ],
+   "p": "Yě kěyǐ xuǎn hǎo le ràng tāmen gěi nǐ sòng.",
+   "v": "Chọn xong còn bảo quán giao tận nơi cho em."
+  },
+  {
+   "q": "＿＿拿菜单，在手机上就能看到。",
+   "a": "不用",
+   "o": [
+    "好久",
+    "饿",
+    "张"
+   ],
+   "p": "Búyòng ná càidān, zài shǒujī shàng jiù néng kàndào.",
+   "v": "Không cần cầm menu đâu, xem trên điện thoại là được."
+  },
+  {
+   "q": "我们点＿＿吧。",
+   "a": "外卖",
+   "o": [
+    "又",
+    "员",
+    "渴"
+   ],
+   "p": "Wǒmen diǎn wàimài ba.",
+   "v": "Mình gọi đồ ăn giao tận nơi đi."
+  },
+  {
+   "q": "那真是太＿＿了！",
+   "a": "方便",
+   "o": [
+    "选",
+    "不用",
+    "双"
+   ],
+   "p": "Nà zhēnshi tài fāngbiàn le!",
+   "v": "Thế thì tiện quá!"
+  },
+  {
+   "q": "我可能好几天＿＿吃方便面。",
+   "a": "只",
+   "o": [
+    "饿",
+    "鸡",
+    "简单"
+   ],
+   "p": "Wǒ kěnéng hǎo jǐ tiān zhǐ chī fāngbiànmiàn.",
+   "v": "Có khi mấy ngày liền tôi chỉ ăn mì gói."
+  },
+  {
+   "q": "快要考试的时候，我可能好几天只吃＿＿。",
+   "a": "方便面",
+   "o": [
+    "选",
+    "简单",
+    "尝"
+   ],
+   "p": "Kuàiyào kǎoshì de shíhou, wǒ kěnéng hǎo jǐ tiān zhǐ chī fāngbiànmiàn.",
+   "v": "Gần đến kỳ thi, có khi mấy ngày liền tôi chỉ ăn mì gói."
+  },
+  {
+   "q": "有时候妈妈只做几个＿＿的菜。",
+   "a": "简单",
+   "o": [
+    "又",
+    "饮料",
+    "双"
+   ],
+   "p": "Yǒu shíhou māma zhǐ zuò jǐ ge jiǎndān de cài.",
+   "v": "Có hôm mẹ chỉ nấu vài món đơn giản."
+  },
+  {
+   "q": "早饭我吃一个面包，有时候吃一块＿＿。",
+   "a": "蛋糕",
+   "o": [
+    "尝",
+    "用",
+    "马上"
+   ],
+   "p": "Zǎofàn wǒ chī yí ge miànbāo, yǒu shíhou chī yí kuài dàngāo.",
+   "v": "Bữa sáng tôi ăn một cái bánh mì, có hôm ăn một miếng bánh ngọt."
+  }
+ ]
+}

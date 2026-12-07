@@ -1,0 +1,495 @@
+{
+ "so": 1,
+ "han": "我们去机场接你们",
+ "sub": "27 từ mới",
+ "pool": [
+  {
+   "h": "长",
+   "p": "zhǎng",
+   "v": "lớn lên; (ngoại hình) trông",
+   "hv": "TRƯỞNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "像",
+   "p": "xiàng",
+   "v": "giống",
+   "hv": "TƯỢNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "以为",
+   "p": "yǐwéi",
+   "v": "tưởng (là)",
+   "hv": "DĨ VI",
+   "loai": "động từ"
+  },
+  {
+   "h": "米",
+   "p": "mǐ",
+   "v": "mét",
+   "hv": "MỄ",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "身高",
+   "p": "shēngāo",
+   "v": "chiều cao (cơ thể)",
+   "hv": "THÂN CAO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "瘦",
+   "p": "shòu",
+   "v": "gầy",
+   "hv": "SẤU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "接",
+   "p": "jiē",
+   "v": "đón",
+   "hv": "TIẾP",
+   "loai": "động từ"
+  },
+  {
+   "h": "行李",
+   "p": "xíngli",
+   "v": "hành lý",
+   "hv": "HÀNH LÝ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "箱子",
+   "p": "xiāngzi",
+   "v": "vali, thùng, hòm",
+   "hv": "TƯƠNG TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "号码",
+   "p": "hàomǎ",
+   "v": "số (điện thoại, phòng…)",
+   "hv": "HIỆU MÃ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "丢",
+   "p": "diū",
+   "v": "mất, đánh mất",
+   "hv": "ĐÂU",
+   "loai": "động từ"
+  },
+  {
+   "h": "好像",
+   "p": "hǎoxiàng",
+   "v": "hình như",
+   "hv": "HẢO TƯỢNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "着急",
+   "p": "zháojí",
+   "v": "sốt ruột, cuống",
+   "hv": "TRƯỚC CẤP",
+   "loai": "tính từ"
+  },
+  {
+   "h": "重要",
+   "p": "zhòngyào",
+   "v": "quan trọng",
+   "hv": "TRỌNG YẾU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "护照",
+   "p": "hùzhào",
+   "v": "hộ chiếu",
+   "hv": "HỘ CHIẾU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "服务台",
+   "p": "fúwùtái",
+   "v": "quầy dịch vụ / thông tin",
+   "hv": "PHỤC VỤ ĐÀI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "头发",
+   "p": "tóufa",
+   "v": "tóc",
+   "hv": "ĐẦU PHÁT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "短",
+   "p": "duǎn",
+   "v": "ngắn",
+   "hv": "ĐOẢN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "年轻",
+   "p": "niánqīng",
+   "v": "trẻ",
+   "hv": "NIÊN KHINH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "中间",
+   "p": "zhōngjiān",
+   "v": "ở giữa",
+   "hv": "TRUNG GIAN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "站",
+   "p": "zhàn",
+   "v": "đứng",
+   "hv": "TRẠM",
+   "loai": "động từ"
+  },
+  {
+   "h": "应该",
+   "p": "yīnggāi",
+   "v": "chắc là; nên",
+   "hv": "ỨNG CAI",
+   "loai": "trợ động từ"
+  },
+  {
+   "h": "照片",
+   "p": "zhàopiàn",
+   "v": "ảnh",
+   "hv": "CHIẾU PHIẾN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "不见",
+   "p": "bújiàn",
+   "v": "không thấy đâu",
+   "hv": "BẤT KIẾN",
+   "loai": "động từ"
+  },
+  {
+   "h": "发现",
+   "p": "fāxiàn",
+   "v": "phát hiện, nhận ra",
+   "hv": "PHÁT HIỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "带",
+   "p": "dài",
+   "v": "dẫn; mang theo",
+   "hv": "ĐỚI",
+   "loai": "động từ"
+  },
+  {
+   "h": "帮助",
+   "p": "bāngzhù",
+   "v": "giúp đỡ",
+   "hv": "BANG TRỢ",
+   "loai": "động từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "是＿＿得有点儿像，但是他比同乐高，身高有一米八。",
+   "a": "长",
+   "o": [
+    "重要",
+    "应该",
+    "瘦"
+   ],
+   "p": "Shì zhǎng de yǒudiǎnr xiàng, dànshì tā bǐ Tónglè gāo, shēngāo yǒu yì mǐ bā.",
+   "v": "Ừ trông cũng hơi giống, nhưng cậu ấy cao hơn Đồng Lạc, cao tận một mét tám."
+  },
+  {
+   "q": "他长得很＿＿爸爸。",
+   "a": "像",
+   "o": [
+    "行李",
+    "身高",
+    "年轻"
+   ],
+   "p": "Tā zhǎng de hěn xiàng bàba.",
+   "v": "Bé trông rất giống bố."
+  },
+  {
+   "q": "我＿＿今天是星期六。",
+   "a": "以为",
+   "o": [
+    "瘦",
+    "服务台",
+    "行李"
+   ],
+   "p": "Wǒ yǐwéi jīntiān shì xīngqīliù.",
+   "v": "Tôi cứ tưởng hôm nay là thứ Bảy."
+  },
+  {
+   "q": "他比同乐高，身高有一＿＿八。",
+   "a": "米",
+   "o": [
+    "带",
+    "行李",
+    "号码"
+   ],
+   "p": "Tā bǐ Tónglè gāo, shēngāo yǒu yì mǐ bā.",
+   "v": "Cậu ấy cao hơn Đồng Lạc, cao tận một mét tám."
+  },
+  {
+   "q": "但是他比同乐高，＿＿有一米八。",
+   "a": "身高",
+   "o": [
+    "年轻",
+    "重要",
+    "发现"
+   ],
+   "p": "Dànshì tā bǐ Tónglè gāo, shēngāo yǒu yì mǐ bā.",
+   "v": "Nhưng cậu ấy cao hơn Đồng Lạc, cao tận một mét tám."
+  },
+  {
+   "q": "看起来也比同乐＿＿一点儿。",
+   "a": "瘦",
+   "o": [
+    "带",
+    "号码",
+    "照片"
+   ],
+   "p": "Kànqǐlai yě bǐ Tónglè shòu yìdiǎnr.",
+   "v": "Trông cũng gầy hơn Đồng Lạc một chút."
+  },
+  {
+   "q": "明天我去机场＿＿你。",
+   "a": "接",
+   "o": [
+    "着急",
+    "箱子",
+    "照片"
+   ],
+   "p": "Míngtiān wǒ qù jīchǎng jiē nǐ.",
+   "v": "Mai tôi ra sân bay đón bạn."
+  },
+  {
+   "q": "在哪儿拿＿＿？",
+   "a": "行李",
+   "o": [
+    "短",
+    "瘦",
+    "应该"
+   ],
+   "p": "Zài nǎr ná xíngli?",
+   "v": "Lấy hành lý ở đâu?"
+  },
+  {
+   "q": "你的行李箱是什么样的？是一个红色的＿＿。",
+   "a": "箱子",
+   "o": [
+    "像",
+    "帮助",
+    "应该"
+   ],
+   "p": "Nǐ de xínglixiāng shì shénme yàng de? Shì yí ge hóngsè de xiāngzi.",
+   "v": "Vali của cậu trông thế nào? Là một chiếc vali màu đỏ."
+  },
+  {
+   "q": "你的电话＿＿是多少？",
+   "a": "号码",
+   "o": [
+    "丢",
+    "站",
+    "发现"
+   ],
+   "p": "Nǐ de diànhuà hàomǎ shì duōshao?",
+   "v": "Số điện thoại của bạn là bao nhiêu?"
+  },
+  {
+   "q": "我的护照＿＿了！",
+   "a": "丢",
+   "o": [
+    "米",
+    "号码",
+    "瘦"
+   ],
+   "p": "Wǒ de hùzhào diū le!",
+   "v": "Tôi mất hộ chiếu rồi!"
+  },
+  {
+   "q": "他今天没来，＿＿病了。",
+   "a": "好像",
+   "o": [
+    "丢",
+    "护照",
+    "接"
+   ],
+   "p": "Tā jīntiān méi lái, hǎoxiàng bìng le.",
+   "v": "Hôm nay cậu ấy không đến, hình như ốm rồi."
+  },
+  {
+   "q": "别＿＿，我们拿着护照和机票，去服务台问问吧。",
+   "a": "着急",
+   "o": [
+    "号码",
+    "中间",
+    "不见"
+   ],
+   "p": "Bié zháojí, wǒmen názhe hùzhào hé jīpiào, qù fúwùtái wènwen ba.",
+   "v": "Đừng cuống, mình cầm hộ chiếu với vé máy bay ra quầy dịch vụ hỏi xem."
+  },
+  {
+   "q": "箱子里有不少＿＿的东西。",
+   "a": "重要",
+   "o": [
+    "发现",
+    "像",
+    "帮助"
+   ],
+   "p": "Xiāngzi lǐ yǒu bù shǎo zhòngyào de dōngxi.",
+   "v": "Trong vali có nhiều đồ quan trọng lắm."
+  },
+  {
+   "q": "我们拿着＿＿和机票，去服务台问问吧。",
+   "a": "护照",
+   "o": [
+    "不见",
+    "米",
+    "以为"
+   ],
+   "p": "Wǒmen názhe hùzhào hé jīpiào, qù fúwùtái wènwen ba.",
+   "v": "Mình cầm hộ chiếu với vé máy bay ra quầy dịch vụ hỏi xem."
+  },
+  {
+   "q": "我们去＿＿问问吧。",
+   "a": "服务台",
+   "o": [
+    "帮助",
+    "短",
+    "重要"
+   ],
+   "p": "Wǒmen qù fúwùtái wènwen ba.",
+   "v": "Mình ra quầy dịch vụ hỏi thử đi."
+  },
+  {
+   "q": "她＿＿很长。",
+   "a": "头发",
+   "o": [
+    "帮助",
+    "像",
+    "带"
+   ],
+   "p": "Tā tóufa hěn cháng.",
+   "v": "Cô ấy tóc rất dài."
+  },
+  {
+   "q": "李文是那个穿着黑衣服的＿＿头发的年轻人吗？",
+   "a": "短",
+   "o": [
+    "发现",
+    "中间",
+    "照片"
+   ],
+   "p": "Lǐ Wén shì nàge chuānzhe hēi yīfu de duǎn tóufa de niánqīngrén ma?",
+   "v": "Lý Văn là cậu thanh niên tóc ngắn mặc áo đen kia phải không?"
+  },
+  {
+   "q": "李文是那个穿着黑衣服的短头发的＿＿人吗？",
+   "a": "年轻",
+   "o": [
+    "发现",
+    "中间",
+    "照片"
+   ],
+   "p": "Lǐ Wén shì nàge chuānzhe hēi yīfu de duǎn tóufa de niánqīngrén ma?",
+   "v": "Lý Văn là cậu thanh niên tóc ngắn mặc áo đen kia phải không?"
+  },
+  {
+   "q": "我们站到＿＿去吧，这样他们好找一些。",
+   "a": "中间",
+   "o": [
+    "年轻",
+    "好像",
+    "瘦"
+   ],
+   "p": "Wǒmen zhàn dào zhōngjiān qù ba, zhèyàng tāmen hǎo zhǎo yìxiē.",
+   "v": "Mình ra đứng giữa đi, cho họ dễ tìm hơn."
+  },
+  {
+   "q": "我们＿＿到中间去吧。",
+   "a": "站",
+   "o": [
+    "服务台",
+    "瘦",
+    "短"
+   ],
+   "p": "Wǒmen zhàn dào zhōngjiān qù ba.",
+   "v": "Mình ra đứng giữa đi."
+  },
+  {
+   "q": "没有，他们＿＿快出来了。",
+   "a": "应该",
+   "o": [
+    "帮助",
+    "年轻",
+    "不见"
+   ],
+   "p": "Méiyǒu, tāmen yīnggāi kuài chūlai le.",
+   "v": "Chưa, chắc họ sắp ra rồi."
+  },
+  {
+   "q": "＿＿上的这个人是谁？",
+   "a": "照片",
+   "o": [
+    "长",
+    "丢",
+    "应该"
+   ],
+   "p": "Zhàopiàn shàng de zhège rén shì shéi?",
+   "v": "Người trong ảnh này là ai?"
+  },
+  {
+   "q": "家月发现行李箱＿＿了。",
+   "a": "不见",
+   "o": [
+    "米",
+    "箱子",
+    "照片"
+   ],
+   "p": "Jiāyuè fāxiàn xínglixiāng bújiàn le.",
+   "v": "Gia Nguyệt phát hiện vali không thấy đâu."
+  },
+  {
+   "q": "到家的时候，我＿＿钱包不见了。",
+   "a": "发现",
+   "o": [
+    "箱子",
+    "应该",
+    "头发"
+   ],
+   "p": "Dào jiā de shíhou, wǒ fāxiàn qiánbāo bújiàn le.",
+   "v": "Về đến nhà tôi mới phát hiện ví không thấy đâu."
+  },
+  {
+   "q": "我＿＿她去服务台，帮助她找到了行李箱。",
+   "a": "带",
+   "o": [
+    "箱子",
+    "短",
+    "头发"
+   ],
+   "p": "Wǒ dài tā qù fúwùtái, bāngzhù tā zhǎodào le xínglixiāng.",
+   "v": "Tôi dẫn cô ấy ra quầy dịch vụ, giúp cô ấy tìm lại được vali."
+  },
+  {
+   "q": "我带她去服务台，＿＿她找到了行李箱。",
+   "a": "帮助",
+   "o": [
+    "箱子",
+    "短",
+    "头发"
+   ],
+   "p": "Wǒ dài tā qù fúwùtái, bāngzhù tā zhǎodào le xínglixiāng.",
+   "v": "Tôi dẫn cô ấy ra quầy dịch vụ, giúp cô ấy tìm lại được vali."
+  }
+ ]
+}

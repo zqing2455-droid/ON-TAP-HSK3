@@ -1,0 +1,484 @@
+{
+ "so": 16,
+ "han": "我听说有的熊猫出国了",
+ "sub": "26 từ mới + 1 danh từ riêng",
+ "pool": [
+  {
+   "h": "动物",
+   "p": "dòngwù",
+   "v": "động vật, con vật",
+   "hv": "ĐỘNG VẬT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "动物园",
+   "p": "dòngwùyuán",
+   "v": "vườn thú",
+   "hv": "ĐỘNG VẬT VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "周末",
+   "p": "zhōumò",
+   "v": "cuối tuần",
+   "hv": "CHU MẠT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "脏",
+   "p": "zāng",
+   "v": "bẩn",
+   "hv": "TẠNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "可爱",
+   "p": "kě'ài",
+   "v": "đáng yêu",
+   "hv": "KHẢ ÁI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "脚",
+   "p": "jiǎo",
+   "v": "bàn chân",
+   "hv": "CƯỚC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "照顾",
+   "p": "zhàogù",
+   "v": "chăm sóc",
+   "hv": "CHIẾU CỐ",
+   "loai": "động từ"
+  },
+  {
+   "h": "好像",
+   "p": "hǎoxiàng",
+   "v": "hình như; giống như",
+   "hv": "HẢO TƯỢNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "认得",
+   "p": "rènde",
+   "v": "nhận ra, biết mặt",
+   "hv": "NHẬN ĐẮC",
+   "loai": "động từ"
+  },
+  {
+   "h": "一会儿",
+   "p": "yíhuìr",
+   "v": "lúc thì … (lúc thì …)",
+   "hv": "NHẤT HỘI NHI",
+   "loai": "phó từ"
+  },
+  {
+   "h": "大熊猫",
+   "p": "dàxióngmāo",
+   "v": "gấu trúc",
+   "hv": "ĐẠI HÙNG MIÊU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "奇怪",
+   "p": "qíguài",
+   "v": "lạ, kỳ lạ",
+   "hv": "KỲ QUÁI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "其实",
+   "p": "qíshí",
+   "v": "thật ra",
+   "hv": "KỲ THỰC",
+   "loai": "phó từ"
+  },
+  {
+   "h": "竹子",
+   "p": "zhúzi",
+   "v": "cây tre, trúc",
+   "hv": "TRÚC TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "国宝",
+   "p": "guóbǎo",
+   "v": "quốc bảo",
+   "hv": "QUỐC BẢO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "全",
+   "p": "quán",
+   "v": "toàn bộ, cả",
+   "hv": "TOÀN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "野生",
+   "p": "yěshēng",
+   "v": "hoang dã",
+   "hv": "DÃ SINH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "关于",
+   "p": "guānyú",
+   "v": "về, liên quan đến",
+   "hv": "QUAN VU",
+   "loai": "giới từ"
+  },
+  {
+   "h": "脸",
+   "p": "liǎn",
+   "v": "mặt",
+   "hv": "KIỂM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "嘴",
+   "p": "zuǐ",
+   "v": "miệng, mõm",
+   "hv": "CHUỶ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "张",
+   "p": "zhāng",
+   "v": "há, mở",
+   "hv": "TRƯƠNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "饱",
+   "p": "bǎo",
+   "v": "no",
+   "hv": "BÃO",
+   "loai": "tính từ"
+  },
+  {
+   "h": "身边",
+   "p": "shēnbiān",
+   "v": "bên cạnh (một người)",
+   "hv": "THÂN BIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "半天",
+   "p": "bàntiān",
+   "v": "nửa ngày; rất lâu",
+   "hv": "BÁN THIÊN",
+   "loai": "lượng từ thời gian"
+  },
+  {
+   "h": "大人",
+   "p": "dàren",
+   "v": "người lớn",
+   "hv": "ĐẠI NHÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "喜爱",
+   "p": "xǐ'ài",
+   "v": "yêu thích",
+   "hv": "HỈ ÁI",
+   "loai": "động từ"
+  },
+  {
+   "h": "北京动物园",
+   "p": "Běijīng Dòngwùyuán",
+   "v": "vườn thú Bắc Kinh",
+   "hv": "BẮC KINH ĐỘNG VẬT VIÊN",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "我很喜欢小＿＿。",
+   "a": "动物",
+   "o": [
+    "可爱",
+    "饱",
+    "其实"
+   ],
+   "p": "Wǒ hěn xǐhuan xiǎo dòngwù.",
+   "v": "Tôi rất thích các con vật nhỏ."
+  },
+  {
+   "q": "你怎么又去＿＿了？",
+   "a": "动物园",
+   "o": [
+    "脏",
+    "认得",
+    "奇怪"
+   ],
+   "p": "Nǐ zěnme yòu qù dòngwùyuán le?",
+   "v": "Sao cậu lại đi vườn thú nữa thế?"
+  },
+  {
+   "q": "这个＿＿我带孩子去动物园。",
+   "a": "周末",
+   "o": [
+    "认得",
+    "张",
+    "半天"
+   ],
+   "p": "Zhège zhōumò wǒ dài háizi qù dòngwùyuán.",
+   "v": "Cuối tuần này tôi đưa con đi vườn thú."
+  },
+  {
+   "q": "第一天看见它的时候，它又＿＿又小。",
+   "a": "脏",
+   "o": [
+    "其实",
+    "竹子",
+    "一会儿"
+   ],
+   "p": "Dì-yī tiān kànjiàn tā de shíhou, tā yòu zāng yòu xiǎo.",
+   "v": "Hôm đầu tiên thấy nó, nó vừa bẩn vừa nhỏ xíu."
+  },
+  {
+   "q": "它还特别＿＿，一会儿在你脚边睡觉，一会儿在你身上爬。",
+   "a": "可爱",
+   "o": [
+    "张",
+    "照顾",
+    "大熊猫"
+   ],
+   "p": "Tā hái tèbié kě'ài, yíhuìr zài nǐ jiǎobiān shuìjiào, yíhuìr zài nǐ shēnshang pá.",
+   "v": "Nó còn đáng yêu lắm, lúc thì ngủ bên chân bạn, lúc thì bò lên người bạn."
+  },
+  {
+   "q": "它一会儿在你＿＿边睡觉，一会儿在你身上爬。",
+   "a": "脚",
+   "o": [
+    "关于",
+    "好像",
+    "野生"
+   ],
+   "p": "Tā yíhuìr zài nǐ jiǎobiān shuìjiào, yíhuìr zài nǐ shēnshang pá.",
+   "v": "Nó lúc thì ngủ bên chân bạn, lúc thì bò lên người bạn."
+  },
+  {
+   "q": "我妈妈生病了，我要回家＿＿她。",
+   "a": "照顾",
+   "o": [
+    "北京动物园",
+    "奇怪",
+    "动物"
+   ],
+   "p": "Wǒ māma shēngbìng le, wǒ yào huí jiā zhàogù tā.",
+   "v": "Mẹ tôi ốm, tôi phải về nhà chăm mẹ."
+  },
+  {
+   "q": "它＿＿还没吃饱，站起来张着嘴找吃的呢。",
+   "a": "好像",
+   "o": [
+    "野生",
+    "全",
+    "大熊猫"
+   ],
+   "p": "Tā hǎoxiàng hái méi chībǎo, zhàn qǐlai zhāngzhe zuǐ zhǎo chī de ne.",
+   "v": "Hình như nó chưa ăn no, đang đứng dậy há miệng tìm đồ ăn kìa."
+  },
+  {
+   "q": "我们照顾它，它也＿＿我们了。",
+   "a": "认得",
+   "o": [
+    "嘴",
+    "奇怪",
+    "周末"
+   ],
+   "p": "Wǒmen zhàogù tā, tā yě rènde wǒmen le.",
+   "v": "Bọn cô chăm nó, nó cũng nhận ra bọn cô rồi."
+  },
+  {
+   "q": "妈妈，您帮我和这两只＿＿照一张照片吧。",
+   "a": "大熊猫",
+   "o": [
+    "奇怪",
+    "关于",
+    "可爱"
+   ],
+   "p": "Māma, nín bāng wǒ hé zhè liǎng zhī dàxióngmāo zhào yì zhāng zhàopiàn ba.",
+   "v": "Mẹ ơi, mẹ chụp cho con một tấm với hai con gấu trúc này đi."
+  },
+  {
+   "q": "妈妈，大熊猫这个名字很＿＿，它们跟猫有什么关系？",
+   "a": "奇怪",
+   "o": [
+    "其实",
+    "身边",
+    "张"
+   ],
+   "p": "Māma, dàxióngmāo zhège míngzi hěn qíguài, tāmen gēn māo yǒu shénme guānxi?",
+   "v": "Mẹ ơi, cái tên “gấu mèo lớn” lạ quá, chúng có liên quan gì đến mèo ạ?"
+  },
+  {
+   "q": "它们跟猫没什么关系，＿＿应该叫大猫熊。",
+   "a": "其实",
+   "o": [
+    "照顾",
+    "关于",
+    "身边"
+   ],
+   "p": "Tāmen gēn māo méi shénme guānxi, qíshí yīnggāi jiào dàmāoxióng.",
+   "v": "Chúng chẳng liên quan gì đến mèo, thật ra phải gọi là “mèo gấu lớn” mới đúng."
+  },
+  {
+   "q": "大熊猫为什么只吃＿＿不吃肉？",
+   "a": "竹子",
+   "o": [
+    "张",
+    "奇怪",
+    "好像"
+   ],
+   "p": "Dàxióngmāo wèi shénme zhǐ chī zhúzi bù chī ròu?",
+   "v": "Sao gấu trúc chỉ ăn tre mà không ăn thịt?"
+  },
+  {
+   "q": "大熊猫为什么是中国的＿＿？",
+   "a": "国宝",
+   "o": [
+    "全",
+    "野生",
+    "脏"
+   ],
+   "p": "Dàxióngmāo wèi shénme shì Zhōngguó de guóbǎo?",
+   "v": "Sao gấu trúc là quốc bảo của Trung Quốc?"
+  },
+  {
+   "q": "＿＿世界只有中国有野生大熊猫，中国是大熊猫的家。",
+   "a": "全",
+   "o": [
+    "脸",
+    "动物园",
+    "北京动物园"
+   ],
+   "p": "Quán shìjiè zhǐyǒu Zhōngguó yǒu yěshēng dàxióngmāo, Zhōngguó shì dàxióngmāo de jiā.",
+   "v": "Cả thế giới chỉ Trung Quốc có gấu trúc hoang dã, Trung Quốc là nhà của gấu trúc."
+  },
+  {
+   "q": "全世界只有中国有＿＿大熊猫。",
+   "a": "野生",
+   "o": [
+    "身边",
+    "照顾",
+    "半天"
+   ],
+   "p": "Quán shìjiè zhǐyǒu Zhōngguó yǒu yěshēng dàxióngmāo.",
+   "v": "Cả thế giới chỉ Trung Quốc có gấu trúc hoang dã."
+  },
+  {
+   "q": "＿＿这个问题，我得慢慢给你讲。",
+   "a": "关于",
+   "o": [
+    "脸",
+    "全",
+    "其实"
+   ],
+   "p": "Guānyú zhège wèntí, wǒ děi mànmàn gěi nǐ jiǎng.",
+   "v": "Chuyện này thì mẹ phải từ từ kể con nghe."
+  },
+  {
+   "q": "我看不见它的＿＿，可能是吧。",
+   "a": "脸",
+   "o": [
+    "张",
+    "认得",
+    "可爱"
+   ],
+   "p": "Wǒ kàn bu jiàn tā de liǎn, kěnéng shì ba.",
+   "v": "Mẹ không thấy mặt nó, chắc là vậy."
+  },
+  {
+   "q": "它好像还没吃饱，站起来张着＿＿找吃的呢。",
+   "a": "嘴",
+   "o": [
+    "野生",
+    "全",
+    "关于"
+   ],
+   "p": "Tā hǎoxiàng hái méi chībǎo, zhàn qǐlai zhāngzhe zuǐ zhǎo chī de ne.",
+   "v": "Hình như nó chưa ăn no, đang đứng dậy há miệng tìm đồ ăn kìa."
+  },
+  {
+   "q": "它站起来＿＿着嘴找吃的呢。",
+   "a": "张",
+   "o": [
+    "野生",
+    "半天",
+    "北京动物园"
+   ],
+   "p": "Tā zhàn qǐlai zhāngzhe zuǐ zhǎo chī de ne.",
+   "v": "Nó đứng dậy há miệng tìm đồ ăn kìa."
+  },
+  {
+   "q": "谢谢，我已经吃＿＿了。",
+   "a": "饱",
+   "o": [
+    "脸",
+    "其实",
+    "好像"
+   ],
+   "p": "Xièxie, wǒ yǐjīng chībǎo le.",
+   "v": "Cảm ơn, tôi ăn no rồi."
+  },
+  {
+   "q": "它＿＿那只熊猫半天没动，是不是在睡觉呢？",
+   "a": "身边",
+   "o": [
+    "张",
+    "全",
+    "认得"
+   ],
+   "p": "Tā shēnbiān nà zhī xióngmāo bàntiān méi dòng, shì bu shì zài shuìjiào ne?",
+   "v": "Con nằm cạnh nó nãy giờ chẳng nhúc nhích, có phải đang ngủ không?"
+  },
+  {
+   "q": "它身边那只熊猫＿＿没动，是不是在睡觉呢？",
+   "a": "半天",
+   "o": [
+    "张",
+    "全",
+    "认得"
+   ],
+   "p": "Tā shēnbiān nà zhī xióngmāo bàntiān méi dòng, shì bu shì zài shuìjiào ne?",
+   "v": "Con nằm cạnh nó nãy giờ chẳng nhúc nhích, có phải đang ngủ không?"
+  },
+  {
+   "q": "＿＿和孩子最喜爱的还是大熊猫。",
+   "a": "大人",
+   "o": [
+    "好像",
+    "可爱",
+    "奇怪"
+   ],
+   "p": "Dàren hé háizi zuì xǐ'ài de háishi dàxióngmāo.",
+   "v": "Thứ người lớn lẫn trẻ con thích nhất vẫn là gấu trúc."
+  },
+  {
+   "q": "大人和孩子最＿＿的还是大熊猫。",
+   "a": "喜爱",
+   "o": [
+    "可爱",
+    "奇怪",
+    "全"
+   ],
+   "p": "Dàren hé háizi zuì xǐ'ài de háishi dàxióngmāo.",
+   "v": "Thứ người lớn lẫn trẻ con thích nhất vẫn là gấu trúc."
+  },
+  {
+   "q": "我周末带你们去＿＿看动物吧。",
+   "a": "北京动物园",
+   "o": [
+    "野生",
+    "照顾",
+    "一会儿"
+   ],
+   "p": "Wǒ zhōumò dài nǐmen qù Běijīng Dòngwùyuán kàn dòngwù ba.",
+   "v": "Cuối tuần mẹ đưa hai đứa đi vườn thú Bắc Kinh xem thú nhé."
+  }
+ ]
+}
